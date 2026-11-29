@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:15:04.805Z",
+  "updatedAt": "2026-11-29T21:30:22.886Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -372,6 +372,18 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Statestreet&job=4e5df70b-e432-48e4-9d04-5a6a653dce1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504"
+    },
+    {
+      "id": "97c90c55-ab6d-48f8-bda6-bc5bc8e721e3",
+      "company": "Waters Corporation",
+      "title": "IT Intern - Software Development Platform Engineer",
+      "category": "Software Engineering",
+      "location": "Milford, MA",
+      "season": "Not specified",
+      "posted": "2026-11-25",
+      "age": "4d",
+      "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job"
     },
     {
       "id": "1e656ed9-61ec-47da-859f-edd006c3eddc",
@@ -1399,7 +1411,7 @@
       "company": "Gaig",
       "title": "Data Engineer Developer Intern – Summer 2027",
       "category": "Software Engineering",
-      "location": "Cincinnati, OH (USA)",
+      "location": "Cincinnati, OH",
       "season": "Summer 2027",
       "posted": "2026-11-18",
       "age": "11d",
@@ -1616,7 +1628,7 @@
       "company": "Gaig",
       "title": "Technical Product Management Intern - Summer 2027",
       "category": "Product",
-      "location": "Cincinnati, OH (USA)",
+      "location": "Cincinnati, OH",
       "season": "Summer 2027",
       "posted": "2026-11-17",
       "age": "12d",
@@ -1808,7 +1820,7 @@
       "company": "Gaig",
       "title": "Underwriting/Product Management Intern (Year-Round)",
       "category": "Product",
-      "location": "Cincinnati, OH (USA)",
+      "location": "Cincinnati, OH",
       "season": "Year-round",
       "posted": "2026-11-16",
       "age": "13d",
@@ -2770,7 +2782,7 @@
       "company": "Enovation Controls LLC",
       "title": "Manufacturing Software Engineering Intern - Summer 2027",
       "category": "Software Engineering",
-      "location": "Usa, OK",
+      "location": "Oklahoma",
       "season": "Summer 2027",
       "posted": "2026-11-06",
       "age": "23d",
@@ -2836,6 +2848,18 @@
       "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Match+Group&job=aef0d0e3-eb37-4e96-8706-cb6273058e2d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef"
+    },
+    {
+      "id": "6b11b60a-26fb-48c5-99cf-278e4269ecd3",
+      "company": "Motorolasolutions",
+      "title": "Software Presales Enablement Intern - Summer Internship 2027",
+      "category": "Software Engineering",
+      "location": "Remote, U.S.",
+      "season": "Summer 2027",
+      "posted": "2026-11-06",
+      "age": "23d",
+      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=6b11b60a-26fb-48c5-99cf-278e4269ecd3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Illinois-Remote-Work/Software-Presales-Enablement-Intern---Summer-Internship-2027_R70228"
     },
     {
       "id": "6f691358-857a-4d3d-9dd4-ba2fb052c012",
