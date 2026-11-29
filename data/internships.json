@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:30:08.258Z",
+  "updatedAt": "2026-11-29T22:45:03.762Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -3712,18 +3712,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Zoox&job=b7fed818-5ae2-489f-ac4a-d44c17690f60&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520"
-    },
-    {
-      "id": "661a8e04-8bb7-40f1-ac5f-0e8100a6a0fb",
-      "company": "Zoox",
-      "title": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
-      "category": "Software Engineering",
-      "location": "Foster City, CA",
-      "season": "Summer 2027",
-      "posted": "2026-10-30",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Zoox&job=661a8e04-8bb7-40f1-ac5f-0e8100a6a0fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877"
     }
   ]
 }
