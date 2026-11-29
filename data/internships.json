@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:00:20.911Z",
+  "updatedAt": "2026-11-29T23:15:03.570Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -1167,6 +1167,18 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job"
     },
     {
+      "id": "c7932348-5a7f-4022-b8df-8c9d6bd343b3",
+      "company": "General Dynamics Mission Systems",
+      "title": "Software Test Engineering Intern - Space and Embedded Crypto",
+      "category": "Software Engineering",
+      "location": "Scottsdale, AZ",
+      "season": "Not specified",
+      "posted": "2026-11-19",
+      "age": "10d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=c7932348-5a7f-4022-b8df-8c9d6bd343b3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job"
+    },
+    {
       "id": "ce74a8ab-0d1e-48c1-b356-0cd31aeb0f6c",
       "company": "Gentuity",
       "title": "Software Engineer Co-Op",
@@ -2289,6 +2301,30 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/76780/software-asset-management-intern-administrative/job"
     },
     {
+      "id": "745f208e-3086-4cb4-8561-86959e541b6f",
+      "company": "General Dynamics Mission Systems",
+      "title": "Software/Systems Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Middletown, RI",
+      "season": "Summer 2027",
+      "posted": "2026-11-12",
+      "age": "17d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=745f208e-3086-4cb4-8561-86959e541b6f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75808/software-systems-engineering-intern-%28summer-2027%29/job"
+    },
+    {
+      "id": "9f712fd4-ea9d-4c45-bf7a-73516f3f16ff",
+      "company": "General Dynamics Mission Systems",
+      "title": "Software Asset Management Intern Administrative",
+      "category": "Software Engineering",
+      "location": "Pittsfield, MA",
+      "season": "Not specified",
+      "posted": "2026-11-12",
+      "age": "17d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=9f712fd4-ea9d-4c45-bf7a-73516f3f16ff&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/76780/software-asset-management-intern-administrative/job"
+    },
+    {
       "id": "cef47f6d-5343-4b65-a30b-490fab9a55e6",
       "company": "Muon Space",
       "title": "Software Engineering Intern-Information Systems (Summer 2027)",
@@ -2565,6 +2601,18 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job"
     },
     {
+      "id": "cc35903e-b2c4-406d-a0ba-f768fa63492a",
+      "company": "General Dynamics Mission Systems",
+      "title": "Systems and Software Development Intern",
+      "category": "Software Engineering",
+      "location": "San Antonio, TX",
+      "season": "Not specified",
+      "posted": "2026-11-10",
+      "age": "19d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=cc35903e-b2c4-406d-a0ba-f768fa63492a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job"
+    },
+    {
       "id": "d6b78cc0-d0e3-4c57-adc4-ef117ac7b120",
       "company": "Motorolasolutions",
       "title": "Software System Technologist Intern (Summer 2027 Internship)",
@@ -2802,6 +2850,66 @@
       "posted": "2026-11-09",
       "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=50c86293-3b3c-453a-8ef3-b241a1465ed1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job"
+    },
+    {
+      "id": "3fd4f12e-1715-40d4-9c0f-e1d6a7edd0c0",
+      "company": "General Dynamics Mission Systems",
+      "title": "Ontology Data Analysis and Validation Intern, Summer 2027",
+      "category": "Software Engineering",
+      "location": "Pittsfield, MA",
+      "season": "Summer 2027",
+      "posted": "2026-11-09",
+      "age": "20d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=3fd4f12e-1715-40d4-9c0f-e1d6a7edd0c0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/76095/ontology-data-analysis-and-validation-intern%2c-summer-2027/job"
+    },
+    {
+      "id": "b82ce84d-8519-4c7f-9844-2a466af52367",
+      "company": "General Dynamics Mission Systems",
+      "title": "Ontology and Semantic Engineering Intern, Summer 2027",
+      "category": "Software Engineering",
+      "location": "Pittsfield, MA",
+      "season": "Summer 2027",
+      "posted": "2026-11-09",
+      "age": "20d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=b82ce84d-8519-4c7f-9844-2a466af52367&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/76088/ontology-and-semantic-engineering-intern%2c-summer-2027/job"
+    },
+    {
+      "id": "ed5d1947-dda6-4848-9271-4ecb51c85109",
+      "company": "General Dynamics Mission Systems",
+      "title": "SW Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Manassas, VA",
+      "season": "Summer 2027",
+      "posted": "2026-11-09",
+      "age": "20d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=ed5d1947-dda6-4848-9271-4ecb51c85109&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/79755/sw-engineering-intern-%28summer-2027%29/job"
+    },
+    {
+      "id": "ba07f06e-5cd8-49d2-adcd-e7c330d37e2a",
+      "company": "General Dynamics Mission Systems",
+      "title": "Full-Stack Application Development Intern, Summer 2027",
+      "category": "Software Engineering",
+      "location": "Scottsdale, AZ",
+      "season": "Summer 2027",
+      "posted": "2026-11-09",
+      "age": "20d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=ba07f06e-5cd8-49d2-adcd-e7c330d37e2a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job"
+    },
+    {
+      "id": "e34572ee-5c53-492a-82e3-46f30424f808",
+      "company": "General Dynamics Mission Systems",
+      "title": "Full-Stack Software Engineering Intern, Summer 2027",
+      "category": "Software Engineering",
+      "location": "Scottsdale, AZ",
+      "season": "Summer 2027",
+      "posted": "2026-11-09",
+      "age": "20d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=e34572ee-5c53-492a-82e3-46f30424f808&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job"
     },
     {
@@ -3322,6 +3430,18 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/78349/sw-engineering-intern-%28port-orchard%29/job"
     },
     {
+      "id": "da9b69ca-c393-446d-8b6f-aa115b6d06c9",
+      "company": "General Dynamics Mission Systems",
+      "title": "SW Engineering Intern (Port Orchard)",
+      "category": "Software Engineering",
+      "location": "Port Orchard, WA",
+      "season": "Not specified",
+      "posted": "2026-11-04",
+      "age": "25d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=da9b69ca-c393-446d-8b6f-aa115b6d06c9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/78349/sw-engineering-intern-%28port-orchard%29/job"
+    },
+    {
       "id": "ed8ac274-bda7-4477-8f03-99d901c2e9b2",
       "company": "KEEN Footwear",
       "title": "Associate Footwear Developer Intern ",
@@ -3743,6 +3863,18 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/75769/devops-engineer-intern/job"
     },
     {
+      "id": "ab17193b-98a5-4f52-af7b-478df6634da6",
+      "company": "General Dynamics Mission Systems",
+      "title": "DevOps Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Pittsburgh, PA",
+      "season": "Not specified",
+      "posted": "2026-10-31",
+      "age": "29d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=ab17193b-98a5-4f52-af7b-478df6634da6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75769/devops-engineer-intern/job"
+    },
+    {
       "id": "7b89c1e1-fd17-4d1b-a5d0-a745179064df",
       "company": "Jainglobal",
       "title": "Data Engineer Intern",
@@ -3753,18 +3885,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Jainglobal&job=7b89c1e1-fd17-4d1b-a5d0-a745179064df&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1"
-    },
-    {
-      "id": "8f7050a0-0ee7-4b50-b78a-25d02aa77444",
-      "company": "Zoox",
-      "title": "Software Engineer Intern, Software Systems [Summer 2027]",
-      "category": "Software Engineering",
-      "location": "Foster City, CA",
-      "season": "Summer 2027",
-      "posted": "2026-10-30",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Zoox&job=8f7050a0-0ee7-4b50-b78a-25d02aa77444&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20"
     }
   ]
 }
