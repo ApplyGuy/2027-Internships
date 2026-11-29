@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:45:03.171Z",
+  "updatedAt": "2026-11-29T15:00:03.224Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -3609,18 +3609,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Nintendo&job=182a9af3-fb3b-420b-a6c4-660cfb00d916&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers.nintendo.com/?gh_jid=4473550009"
-    },
-    {
-      "id": "6757a9bf-f187-411f-9f5e-0db53933d2a2",
-      "company": "OTTO Engineering",
-      "title": "Embedded Software Intern - Communications - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Carpentersville, IL",
-      "season": "Summer 2027",
-      "posted": "2026-10-30",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=OTTO+Engineering&job=6757a9bf-f187-411f-9f5e-0db53933d2a2&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://otto-engineering-inc.breezy.hr/p/c0fdaec6842c-embedded-software-intern-communications-summer-2027"
     },
     {
       "id": "f638c97b-3f40-4335-8ed9-45a90709fb7d",
