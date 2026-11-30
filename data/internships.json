@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:00:03.675Z",
+  "updatedAt": "2026-11-30T00:15:02.902Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -912,6 +912,18 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=c80f94da-4615-4557-b19a-ddbf02f3ca31&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923"
+    },
+    {
+      "id": "6fefdaab-eed3-4e16-8618-bd35df9adf6e",
+      "company": "Tmobile",
+      "title": "Summer 2027 Software Engineering Internship",
+      "category": "Software Engineering",
+      "location": "Bellevue Washington",
+      "season": "Summer 2027",
+      "posted": "2026-11-23",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=6fefdaab-eed3-4e16-8618-bd35df9adf6e&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459"
     },
     {
       "id": "b100c55b-dc5d-4a19-a7dc-e741f15ac9a5",
@@ -3772,18 +3784,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Valmont&job=3c92958c-5f19-4e03-8a5b-13829d49f403&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://valmont.wd1.myworkdayjobs.com/valmontcareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223"
-    },
-    {
-      "id": "e8886a9b-8b7b-430c-baad-f82a9a082949",
-      "company": "Firework",
-      "title": "Data Engineer Intern",
-      "category": "Software Engineering",
-      "location": "San Mateo, CA",
-      "season": "Not specified",
-      "posted": "2026-10-31",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Firework&job=e8886a9b-8b7b-430c-baad-f82a9a082949&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09"
     },
     {
       "id": "12d2fdb3-9cbf-4161-8443-72367ccb9f5c",
