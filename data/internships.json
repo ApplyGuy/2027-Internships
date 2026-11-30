@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:45:05.533Z",
+  "updatedAt": "2026-11-30T20:00:05.645Z",
   "jobs": [
     {
       "id": "ea2d33f8-5559-4c9e-950f-57afbba36e17",
@@ -160,7 +160,7 @@
     {
       "id": "b44be02d-95af-4275-8387-2c81a1b4bf6e",
       "company": "Bandwidth",
-      "title": "Software Engineer Intern - Summer 2027",
+      "title": "Software Engineer Intern (Emergency Services) - Summer 2027",
       "category": "Software Engineering",
       "location": "Raleigh, NC",
       "season": "Summer 2027",
@@ -168,6 +168,78 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=b44be02d-95af-4275-8387-2c81a1b4bf6e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430"
+    },
+    {
+      "id": "8f21cc6e-56a9-4c90-ab23-e8e546e6747d",
+      "company": "Bandwidth",
+      "title": "Software Engineer Intern (Numbers) - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Summer 2027",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=8f21cc6e-56a9-4c90-ab23-e8e546e6747d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414440"
+    },
+    {
+      "id": "c4cf3ce6-14b6-4d85-bc4b-880658d5245f",
+      "company": "Bandwidth",
+      "title": "Software Engineer Intern (Programmable Voice) - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Summer 2027",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=c4cf3ce6-14b6-4d85-bc4b-880658d5245f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426"
+    },
+    {
+      "id": "ddacd035-df07-4ae3-8baa-09a40c77d78b",
+      "company": "Bandwidth",
+      "title": "Software Engineer Intern (Trust) - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Summer 2027",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=ddacd035-df07-4ae3-8baa-09a40c77d78b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436"
+    },
+    {
+      "id": "0944624a-5ce6-46dc-ae67-d2986ee15a9b",
+      "company": "Bandwidth",
+      "title": "Software Engineer Intern (Voice) - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Summer 2027",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=0944624a-5ce6-46dc-ae67-d2986ee15a9b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414444"
+    },
+    {
+      "id": "eaa163f4-ad4d-48e3-8b9a-3e33fe1bbd77",
+      "company": "Bandwidth",
+      "title": "Software Engineer Intern (Billing) - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Summer 2027",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=eaa163f4-ad4d-48e3-8b9a-3e33fe1bbd77&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414452"
+    },
+    {
+      "id": "1ca0de9c-2016-4766-b8cc-028b3301ba1b",
+      "company": "Bandwidth",
+      "title": "Software Engineer Intern (Accounts) - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Summer 2027",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=1ca0de9c-2016-4766-b8cc-028b3301ba1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448"
     },
     {
       "id": "f0f67497-d017-4136-a63d-8c5f755c0e0d",
@@ -1671,19 +1743,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004"
     },
     {
-      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Software Systems",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "12d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "applySupported": false
-    },
-    {
       "id": "4736f928-b285-40bb-8347-dbbf40d22b97",
       "company": "Mom's Meals",
       "title": "Software Quality Assurance (QA) Intern",
@@ -1839,19 +1898,6 @@
       "age": "13d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
-    },
-    {
-      "id": "custom:microsoft:3e0836a94e9ca282ffae",
-      "company": "Microsoft",
-      "title": "Research Intern - Firmware Security",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-17",
-      "age": "13d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -2274,19 +2320,6 @@
       "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Martinmarietta&job=50e90128-70fe-4b2e-a6df-864b641ac7b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
-    },
-    {
-      "id": "custom:microsoft:481b7f838d269ee17891",
-      "company": "Microsoft",
-      "title": "Research Intern - MSR Software-Hardware Co-design",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-13",
-      "age": "17d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "applySupported": false
     },
     {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
@@ -3453,19 +3486,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008"
     },
     {
-      "id": "custom:microsoft:e3aa34d4cb5e7cf07496",
-      "company": "Microsoft",
-      "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-05",
-      "age": "25d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-      "applySupported": false
-    },
-    {
       "id": "f22dbe19-f9a4-4449-8735-308ab4d099f4",
       "company": "Nooks",
       "title": "Software Engineer, Intern",
@@ -3740,19 +3760,6 @@
       "age": "27d",
       "url": "https://applyguy.ai/jobs?company=KEEN+Footwear&job=51821903-b78b-4dd6-b122-b43c731aaf3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.keenfootwear.com/careers-list.html?4750047005&gh_jid=4750047005"
-    },
-    {
-      "id": "custom:microsoft:121d306c133509735e49",
-      "company": "Microsoft",
-      "title": "Software Engineer, Teamwork Experiences Internship Opportunities",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-03",
-      "age": "27d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-      "applySupported": false
     },
     {
       "id": "99415abf-ea92-486b-a0ec-29f527511ff0",
