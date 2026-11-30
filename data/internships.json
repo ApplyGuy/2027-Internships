@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-30T02:30:06.944Z",
+  "updatedAt": "2026-11-30T02:45:04.232Z",
   "jobs": [
+    {
+      "id": "d71a08bc-029c-40f3-833f-12b36b00aed8",
+      "company": "Ancestry",
+      "title": "Product Manager Co-op – DNA to Family History (Bridges)",
+      "category": "Product",
+      "location": "Remote, U.S.",
+      "season": "Co-op",
+      "posted": "2026-11-26",
+      "age": "4d",
+      "url": "https://applyguy.ai/jobs?company=Ancestry&job=d71a08bc-029c-40f3-833f-12b36b00aed8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505"
+    },
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
       "company": "Asml",
@@ -96,6 +108,18 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Carrier&job=025acc2f-6c62-4531-86ff-c8fa0b33fd53&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAN05-CCS-Charlotte-5900-Northwoods-Business-Parkway-Charlotte-NC-28269-USA/Software---Controls-Engineering-Intern---Summer_30222979"
+    },
+    {
+      "id": "f0f67497-d017-4136-a63d-8c5f755c0e0d",
+      "company": "Cohere Technology Group LLC",
+      "title": "DoD SkillBridge Intern (CNO Developer)",
+      "category": "Software Engineering",
+      "location": "Remote, U.S.",
+      "season": "Not specified",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Cohere+Technology+Group+LLC&job=f0f67497-d017-4136-a63d-8c5f755c0e0d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://coheretechnology.applytojob.com/apply/SORZIOlpxs"
     },
     {
       "id": "21a98c64-8693-4d8b-8faa-89afbd02c80b",
@@ -1647,6 +1671,19 @@
       "listingUrl": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004"
     },
     {
+      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
+      "company": "Microsoft",
+      "title": "Research Intern - AI Software Systems",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-18",
+      "age": "12d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "applySupported": false
+    },
+    {
       "id": "4736f928-b285-40bb-8347-dbbf40d22b97",
       "company": "Mom's Meals",
       "title": "Software Quality Assurance (QA) Intern",
@@ -1790,6 +1827,19 @@
       "age": "13d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
+    },
+    {
+      "id": "custom:microsoft:3e0836a94e9ca282ffae",
+      "company": "Microsoft",
+      "title": "Research Intern - Firmware Security",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-17",
+      "age": "13d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -2236,6 +2286,19 @@
       "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Martinmarietta&job=50e90128-70fe-4b2e-a6df-864b641ac7b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
+    },
+    {
+      "id": "custom:microsoft:481b7f838d269ee17891",
+      "company": "Microsoft",
+      "title": "Research Intern - MSR Software-Hardware Co-design",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-13",
+      "age": "17d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+      "applySupported": false
     },
     {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
@@ -3402,6 +3465,19 @@
       "listingUrl": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008"
     },
     {
+      "id": "custom:microsoft:e3aa34d4cb5e7cf07496",
+      "company": "Microsoft",
+      "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-05",
+      "age": "25d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+      "applySupported": false
+    },
+    {
       "id": "f22dbe19-f9a4-4449-8735-308ab4d099f4",
       "company": "Nooks",
       "title": "Software Engineer, Intern",
@@ -3424,6 +3500,18 @@
       "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=fd008fba-c81c-4b0c-a451-05f766f37b0c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312"
+    },
+    {
+      "id": "cc6b5bf5-e9f3-40a7-9153-fdffd5746334",
+      "company": "Paypal",
+      "title": "Software Engineer Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "San Jose California United States of America",
+      "season": "Summer 2027",
+      "posted": "2026-11-05",
+      "age": "25d",
+      "url": "https://applyguy.ai/jobs?company=Paypal&job=cc6b5bf5-e9f3-40a7-9153-fdffd5746334&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
     },
     {
       "id": "7509b653-241b-45be-96b9-1cb3269a8db2",
@@ -3640,6 +3728,19 @@
       "age": "27d",
       "url": "https://applyguy.ai/jobs?company=KEEN+Footwear&job=51821903-b78b-4dd6-b122-b43c731aaf3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.keenfootwear.com/careers-list.html?4750047005&gh_jid=4750047005"
+    },
+    {
+      "id": "custom:microsoft:121d306c133509735e49",
+      "company": "Microsoft",
+      "title": "Software Engineer, Teamwork Experiences Internship Opportunities",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-03",
+      "age": "27d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
+      "applySupported": false
     },
     {
       "id": "99415abf-ea92-486b-a0ec-29f527511ff0",
