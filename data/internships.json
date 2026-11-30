@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:45:04.222Z",
+  "updatedAt": "2026-11-30T02:00:12.816Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -482,6 +482,18 @@
       "listingUrl": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005"
     },
     {
+      "id": "4bd6e034-3395-4546-b04f-b621dbb1fe2a",
+      "company": "QinetiQ US",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Virginia",
+      "season": "Not specified",
+      "posted": "2026-11-24",
+      "age": "6d",
+      "url": "https://applyguy.ai/jobs?company=QinetiQ+US&job=4bd6e034-3395-4546-b04f-b621dbb1fe2a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
+    },
+    {
       "id": "9b471173-8475-4729-a496-61d915d4c8c6",
       "company": "QuEra Computing, Inc.",
       "title": "Site Reliability Engineer Co-op",
@@ -576,6 +588,18 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Benchling&job=fb163c72-8083-4ba7-b234-a2864fc89f06&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099"
+    },
+    {
+      "id": "3b56b0ff-bf51-4825-ae8a-968682d5fbb9",
+      "company": "CACI",
+      "title": "Software Development Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Remote, U.S.",
+      "season": "Summer 2027",
+      "posted": "2026-11-23",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=CACI&job=3b56b0ff-bf51-4825-ae8a-968682d5fbb9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Intern---Summer-2027_335425"
     },
     {
       "id": "8dd3925d-d26e-4232-8801-6a95ac9f432f",
@@ -684,6 +708,18 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=First+Resonance&job=38aa02b9-bf54-4da8-b9ef-275e6dd30e44&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7"
+    },
+    {
+      "id": "7b335245-f0b2-4e73-b71b-d500fd4c4943",
+      "company": "gianteagle",
+      "title": "Front End Lead Trainee",
+      "category": "Software Engineering",
+      "location": "Front End Lead Trainee",
+      "season": "Not specified",
+      "posted": "2026-11-23",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=gianteagle&job=7b335245-f0b2-4e73-b71b-d500fd4c4943&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/6504---Sawmill---Market-District/Front-End-Lead-Trainee_397923-1"
     },
     {
       "id": "d987a745-e6d5-4162-89e4-3cc0ae415735",
@@ -1239,6 +1275,18 @@
       "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Data-Engineer---Analyst-enGen-Undergraduate-Intern_J291722"
     },
     {
+      "id": "5fbe7508-ca04-4971-bcc4-17fc5755ec90",
+      "company": "Highmarkhealth",
+      "title": "Summer 2027 Product Management and Development Intern",
+      "category": "Product",
+      "location": "PA Working at Home Pennsylvania",
+      "season": "Summer 2027",
+      "posted": "2026-11-19",
+      "age": "11d",
+      "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=5fbe7508-ca04-4971-bcc4-17fc5755ec90&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159"
+    },
+    {
       "id": "93c08f22-81ea-4d24-8695-4e7bc6442de6",
       "company": "Leidos",
       "title": "Software Developer Intern",
@@ -1708,18 +1756,6 @@
       "listingUrl": "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1"
     },
     {
-      "id": "110d13ae-eef1-4aed-aa15-1ba5fbd86300",
-      "company": "gianteagle",
-      "title": "Front End Lead Trainee",
-      "category": "Software Engineering",
-      "location": "Front End Lead Trainee",
-      "season": "Not specified",
-      "posted": "2026-11-17",
-      "age": "13d",
-      "url": "https://applyguy.ai/jobs?company=gianteagle&job=110d13ae-eef1-4aed-aa15-1ba5fbd86300&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/0059---Morgantown---Supermarket/Front-End-Lead-Trainee_397715"
-    },
-    {
       "id": "ebcb1714-f913-4763-b545-d3d5b9522666",
       "company": "Lumentum",
       "title": "Internship - SW Developer Support - Program Management Office",
@@ -1934,6 +1970,18 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Kla&job=0e98b470-cd3d-402a-9148-5e8ace778e6f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Firmware-Intern_2642154-1"
+    },
+    {
+      "id": "7ba7c4ca-1994-4214-bb65-debac9f97f65",
+      "company": "Michaels",
+      "title": "Intern - Digital Software Engineering",
+      "category": "Software Engineering",
+      "location": "Irving-Irving Corporate Office-3939 West John Carpenter Freeway",
+      "season": "Not specified",
+      "posted": "2026-11-16",
+      "age": "14d",
+      "url": "https://applyguy.ai/jobs?company=Michaels&job=7ba7c4ca-1994-4214-bb65-debac9f97f65&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727"
     },
     {
       "id": "668fe579-1c3e-40aa-80b0-aebf2cb1caac",
@@ -2754,6 +2802,18 @@
       "listingUrl": "https://badgermeter.wd5.myworkdayjobs.com/us_careersite/job/US---WI---Milwaukee-HQ/Product-Management-Intern_4676"
     },
     {
+      "id": "5b04109a-695b-4e56-b2d6-a925e486e018",
+      "company": "Cbrands",
+      "title": "Intern, IT - Marketing Technology Product Management",
+      "category": "Product",
+      "location": "Rochester New York",
+      "season": "Not specified",
+      "posted": "2026-11-09",
+      "age": "21d",
+      "url": "https://applyguy.ai/jobs?company=Cbrands&job=5b04109a-695b-4e56-b2d6-a925e486e018&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://cbrands.wd5.myworkdayjobs.com/cbi_external_careers/job/Rochester-New-York/Intern--IT---Marketing-Technology-Product-Management_R-41678"
+    },
+    {
       "id": "10ce0eb2-e67f-4450-948f-d84edb36e464",
       "company": "CWILL",
       "title": "Order Tracking R&D Trainee - Backend Engineer (Go / PHP) - Bilingual Mandarin",
@@ -3198,6 +3258,18 @@
       "listingUrl": "https://job-boards.greenhouse.io/raft/jobs/6239819004"
     },
     {
+      "id": "8869ba8d-1672-4a22-b08c-ddac9a5393c5",
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Product Management",
+      "category": "Product",
+      "location": "California San Francisco",
+      "season": "Summer 2027",
+      "posted": "2026-11-06",
+      "age": "24d",
+      "url": "https://applyguy.ai/jobs?company=Salesforce&job=8869ba8d-1672-4a22-b08c-ddac9a5393c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659"
+    },
+    {
       "id": "bec10e16-fbae-4a28-a732-16065ae8a32a",
       "company": "Varda Space Industries",
       "title": "Site Reliability Internship - Summer 2027",
@@ -3558,19 +3630,7 @@
       "listingUrl": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008"
     },
     {
-      "id": "1d311762-2bf5-4f92-a0c4-c601bfab4d96",
-      "company": "Sunlife",
-      "title": "Business Operations Software Engineer - 2027 Co-op",
-      "category": "Software Engineering",
-      "location": "Milwaukee Wisconsin",
-      "season": "2027",
-      "posted": "2026-11-03",
-      "age": "27d",
-      "url": "https://applyguy.ai/jobs?company=Sunlife&job=1d311762-2bf5-4f92-a0c4-c601bfab4d96&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://sunlife.wd3.myworkdayjobs.com/campus/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846-1"
-    },
-    {
-      "id": "0de64606-e96c-4f9d-89c5-a21e4be8b4f0",
+      "id": "b06ff391-39e0-4e32-81c6-802d76f1344f",
       "company": "Sunlife",
       "title": "Business Operations Software Engineer 2027 Co-op",
       "category": "Software Engineering",
@@ -3578,8 +3638,20 @@
       "season": "2027",
       "posted": "2026-11-03",
       "age": "27d",
-      "url": "https://applyguy.ai/jobs?company=Sunlife&job=0de64606-e96c-4f9d-89c5-a21e4be8b4f0&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://sunlife.wd3.myworkdayjobs.com/experienced-jobs/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-3"
+      "url": "https://applyguy.ai/jobs?company=Sunlife&job=b06ff391-39e0-4e32-81c6-802d76f1344f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://sunlife.wd3.myworkdayjobs.com/experienced/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-1"
+    },
+    {
+      "id": "782ead7d-b271-4d1f-a242-0bbba1797bd5",
+      "company": "Sunlife",
+      "title": "Business Operations Software Engineer - 2027 Co-op",
+      "category": "Software Engineering",
+      "location": "Milwaukee Wisconsin",
+      "season": "2027",
+      "posted": "2026-11-03",
+      "age": "27d",
+      "url": "https://applyguy.ai/jobs?company=Sunlife&job=782ead7d-b271-4d1f-a242-0bbba1797bd5&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://sunlife.wd3.myworkdayjobs.com/experienced/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846-2"
     },
     {
       "id": "f4a8c527-6464-44dd-84a4-74a78bff0c17",
@@ -3856,6 +3928,18 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Valmont&job=3c92958c-5f19-4e03-8a5b-13829d49f403&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://valmont.wd1.myworkdayjobs.com/valmontcareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223"
+    },
+    {
+      "id": "371e47c6-1cfd-41f6-a4b6-0234be99ec29",
+      "company": "Arango",
+      "title": "Software Engineer Intern - Arango Cookbooks",
+      "category": "Software Engineering",
+      "location": "Remote, U.S.",
+      "season": "Not specified",
+      "posted": "2026-11-01",
+      "age": "29d",
+      "url": "https://applyguy.ai/jobs?company=Arango&job=371e47c6-1cfd-41f6-a4b6-0234be99ec29&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://arangodb.applytojob.com/apply/gzea0EizlE"
     },
     {
       "id": "12d2fdb3-9cbf-4161-8443-72367ccb9f5c",
