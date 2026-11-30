@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:45:04.439Z",
+  "updatedAt": "2026-11-30T06:00:04.032Z",
   "jobs": [
     {
       "id": "d71a08bc-029c-40f3-833f-12b36b00aed8",
@@ -3496,6 +3496,18 @@
       "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Paypal&job=7509b653-241b-45be-96b9-1cb3269a8db2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579"
+    },
+    {
+      "id": "305f56d7-b42b-40e5-a231-cf18ebb35617",
+      "company": "Paypal",
+      "title": "Mobile Engineer Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "San Jose California United States of America",
+      "season": "Summer 2027",
+      "posted": "2026-11-05",
+      "age": "25d",
+      "url": "https://applyguy.ai/jobs?company=Paypal&job=305f56d7-b42b-40e5-a231-cf18ebb35617&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583"
     },
     {
       "id": "15e57902-a8e5-4c65-af8f-e43fb5c057f6",
