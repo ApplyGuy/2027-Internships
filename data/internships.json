@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:15:11.927Z",
+  "updatedAt": "2026-11-30T19:30:07.719Z",
   "jobs": [
     {
       "id": "ea2d33f8-5559-4c9e-950f-57afbba36e17",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Cisco&job=658090a6-7629-4802-8d3e-c6611c5bcd71&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Data-Engineer-I--Intern----United-States_2030131"
+    },
+    {
+      "id": "e98d1bcf-d2cc-499d-8647-ed03c6f1af18",
+      "company": "Dairynet",
+      "title": "Intern, Software Engineering",
+      "category": "Software Engineering",
+      "location": "La Crosse, WI",
+      "season": "Not specified",
+      "posted": "2026-11-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Dairynet&job=e98d1bcf-d2cc-499d-8647-ed03c6f1af18&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://dairynet.wd1.myworkdayjobs.com/dpccareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118"
     },
     {
       "id": "e1faefe0-14b3-4390-aff0-e9726b26449f",
