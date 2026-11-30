@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:00:05.645Z",
+  "updatedAt": "2026-11-30T20:15:06.901Z",
   "jobs": [
     {
       "id": "ea2d33f8-5559-4c9e-950f-57afbba36e17",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=ea2d33f8-5559-4c9e-950f-57afbba36e17&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890"
+    },
+    {
+      "id": "b6cc86f2-18f5-40ae-8963-8970c3d70c91",
+      "company": "Berkshiregrey",
+      "title": "Spring 2027 Software Co-op",
+      "category": "Software Engineering",
+      "location": "Bedford, MA",
+      "season": "Spring 2027",
+      "posted": "2026-11-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Berkshiregrey&job=b6cc86f2-18f5-40ae-8963-8970c3d70c91&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://berkshiregrey.bamboohr.com/careers/765"
     },
     {
       "id": "658090a6-7629-4802-8d3e-c6611c5bcd71",
@@ -36,6 +48,42 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Dairynet&job=e98d1bcf-d2cc-499d-8647-ed03c6f1af18&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://dairynet.wd1.myworkdayjobs.com/dpccareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118"
+    },
+    {
+      "id": "f851f4e7-1421-43cb-ab36-1f3849511180",
+      "company": "RTX",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Portsmouth, RI",
+      "season": "Summer 2027",
+      "posted": "2026-11-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=f851f4e7-1421-43cb-ab36-1f3849511180&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065"
+    },
+    {
+      "id": "945d02f6-1510-448a-bc8e-913b47620bb9",
+      "company": "RTX",
+      "title": "Software Development Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Tewksbury, MA",
+      "season": "Summer 2027",
+      "posted": "2026-11-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=945d02f6-1510-448a-bc8e-913b47620bb9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492"
+    },
+    {
+      "id": "e7824c82-0c52-413a-a601-8e23e12fc41f",
+      "company": "RTX",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "El Segundo, CA",
+      "season": "Summer 2027",
+      "posted": "2026-11-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=e7824c82-0c52-413a-a601-8e23e12fc41f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927"
     },
     {
       "id": "e1faefe0-14b3-4390-aff0-e9726b26449f",
