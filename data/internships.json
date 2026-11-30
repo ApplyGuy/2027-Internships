@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:30:11.649Z",
+  "updatedAt": "2026-11-30T01:45:04.222Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -422,6 +422,18 @@
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662"
     },
     {
+      "id": "11dc8684-e987-40b3-af1a-db1cf512c984",
+      "company": "E 3 Federalsolutions",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Virginia",
+      "season": "Not specified",
+      "posted": "2026-11-24",
+      "age": "6d",
+      "url": "https://applyguy.ai/jobs?company=E+3+Federalsolutions&job=11dc8684-e987-40b3-af1a-db1cf512c984&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
+    },
+    {
       "id": "a28ef2c9-a299-4ed1-a7be-dde69f243b86",
       "company": "Fanatics Collectibles",
       "title": "Summer 2027 Internship - Product Management Intern, Card Tech",
@@ -708,6 +720,18 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Illumio&job=2932b8b1-e13b-4083-a68c-08f647ac9d44&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af"
+    },
+    {
+      "id": "25dc0900-ddc3-435a-a3f5-d0b2d8551c3f",
+      "company": "Itw",
+      "title": "Software or Computer Engineer Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Fairmont",
+      "season": "Summer 2027",
+      "posted": "2026-11-23",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=Itw&job=25dc0900-ddc3-435a-a3f5-d0b2d8551c3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356"
     },
     {
       "id": "b11b8eb8-6fc1-48ef-b860-248f761e99c0",
@@ -1682,6 +1706,18 @@
       "age": "13d",
       "url": "https://applyguy.ai/jobs?company=Gaig&job=1df4eac2-4bf0-4d9b-b419-7167738e21c3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1"
+    },
+    {
+      "id": "110d13ae-eef1-4aed-aa15-1ba5fbd86300",
+      "company": "gianteagle",
+      "title": "Front End Lead Trainee",
+      "category": "Software Engineering",
+      "location": "Front End Lead Trainee",
+      "season": "Not specified",
+      "posted": "2026-11-17",
+      "age": "13d",
+      "url": "https://applyguy.ai/jobs?company=gianteagle&job=110d13ae-eef1-4aed-aa15-1ba5fbd86300&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/0059---Morgantown---Supermarket/Front-End-Lead-Trainee_397715"
     },
     {
       "id": "ebcb1714-f913-4763-b545-d3d5b9522666",
@@ -3520,6 +3556,30 @@
       "age": "27d",
       "url": "https://applyguy.ai/jobs?company=RoboForce&job=99415abf-ea92-486b-a0ec-29f527511ff0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008"
+    },
+    {
+      "id": "1d311762-2bf5-4f92-a0c4-c601bfab4d96",
+      "company": "Sunlife",
+      "title": "Business Operations Software Engineer - 2027 Co-op",
+      "category": "Software Engineering",
+      "location": "Milwaukee Wisconsin",
+      "season": "2027",
+      "posted": "2026-11-03",
+      "age": "27d",
+      "url": "https://applyguy.ai/jobs?company=Sunlife&job=1d311762-2bf5-4f92-a0c4-c601bfab4d96&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://sunlife.wd3.myworkdayjobs.com/campus/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846-1"
+    },
+    {
+      "id": "0de64606-e96c-4f9d-89c5-a21e4be8b4f0",
+      "company": "Sunlife",
+      "title": "Business Operations Software Engineer 2027 Co-op",
+      "category": "Software Engineering",
+      "location": "Sun Life Wellesley",
+      "season": "2027",
+      "posted": "2026-11-03",
+      "age": "27d",
+      "url": "https://applyguy.ai/jobs?company=Sunlife&job=0de64606-e96c-4f9d-89c5-a21e4be8b4f0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://sunlife.wd3.myworkdayjobs.com/experienced-jobs/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-3"
     },
     {
       "id": "f4a8c527-6464-44dd-84a4-74a78bff0c17",
