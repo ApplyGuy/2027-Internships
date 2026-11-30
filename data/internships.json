@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:00:12.816Z",
+  "updatedAt": "2026-11-30T02:15:49.840Z",
   "jobs": [
     {
       "id": "73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b",
@@ -386,6 +386,18 @@
       "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job"
     },
     {
+      "id": "dc19696a-4477-4d94-bc19-3eba30e6a86e",
+      "company": "Whitecap",
+      "title": "Corporate Intern - Product Strategy/Category Management",
+      "category": "Product",
+      "location": "Atlanta_30360",
+      "season": "Not specified",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Whitecap&job=dc19696a-4477-4d94-bc19-3eba30e6a86e&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://whitecap.wd1.myworkdayjobs.com/careers/job/Atlanta_30360/Corporate-Intern---Product-Strategy-Category-Management_WCJR-036680"
+    },
+    {
       "id": "1e656ed9-61ec-47da-859f-edd006c3eddc",
       "company": "Xona Space Systems",
       "title": "Software Engineering (Engineering Productivity) Intern",
@@ -482,7 +494,7 @@
       "listingUrl": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005"
     },
     {
-      "id": "4bd6e034-3395-4546-b04f-b621dbb1fe2a",
+      "id": "fbb9d1ff-0022-496a-925b-72fd0021665c",
       "company": "QinetiQ US",
       "title": "Software Engineer Intern",
       "category": "Software Engineering",
@@ -490,7 +502,7 @@
       "season": "Not specified",
       "posted": "2026-11-24",
       "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=QinetiQ+US&job=4bd6e034-3395-4546-b04f-b621dbb1fe2a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "url": "https://applyguy.ai/jobs?company=QinetiQ+US&job=fbb9d1ff-0022-496a-925b-72fd0021665c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
     },
     {
@@ -1972,6 +1984,18 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Firmware-Intern_2642154-1"
     },
     {
+      "id": "c787524d-01de-4556-97d0-d105ea40da4a",
+      "company": "Michaels",
+      "title": "Intern - Software Engineering",
+      "category": "Software Engineering",
+      "location": "Irving-Irving Corporate Office-3939 West John Carpenter Freeway",
+      "season": "Not specified",
+      "posted": "2026-11-16",
+      "age": "14d",
+      "url": "https://applyguy.ai/jobs?company=Michaels&job=c787524d-01de-4556-97d0-d105ea40da4a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731"
+    },
+    {
       "id": "7ba7c4ca-1994-4214-bb65-debac9f97f65",
       "company": "Michaels",
       "title": "Intern - Digital Software Engineering",
@@ -3258,7 +3282,7 @@
       "listingUrl": "https://job-boards.greenhouse.io/raft/jobs/6239819004"
     },
     {
-      "id": "8869ba8d-1672-4a22-b08c-ddac9a5393c5",
+      "id": "e4e37295-d866-47c0-a303-c2fc8b26dd81",
       "company": "Salesforce",
       "title": "Summer 2027 Intern - Product Management",
       "category": "Product",
@@ -3266,8 +3290,8 @@
       "season": "Summer 2027",
       "posted": "2026-11-06",
       "age": "24d",
-      "url": "https://applyguy.ai/jobs?company=Salesforce&job=8869ba8d-1672-4a22-b08c-ddac9a5393c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659"
+      "url": "https://applyguy.ai/jobs?company=Salesforce&job=e4e37295-d866-47c0-a303-c2fc8b26dd81&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1"
     },
     {
       "id": "bec10e16-fbae-4a28-a732-16065ae8a32a",
