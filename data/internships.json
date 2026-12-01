@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:10:03.681Z",
+  "updatedAt": "2026-12-01T21:20:03.750Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -74,7 +74,7 @@
       "listingUrl": "https://apply.workable.com/enfos-inc/j/CA15908E0A/"
     },
     {
-      "id": "042ff71c-6d0e-49b5-ba48-861c906647f1",
+      "id": "4edb204b-169b-4de6-aa6d-b38fbb265e59",
       "company": "Gnw",
       "title": "Software Engineering Intern",
       "category": "Software Engineering",
@@ -82,8 +82,8 @@
       "season": "Not specified",
       "posted": "2026-12-01",
       "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Gnw&job=042ff71c-6d0e-49b5-ba48-861c906647f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gnw.wd1.myworkdayjobs.com/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367"
+      "url": "https://applyguy.ai/jobs?company=Gnw&job=4edb204b-169b-4de6-aa6d-b38fbb265e59&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gnw.wd1.myworkdayjobs.com/gnw/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1"
     },
     {
       "id": "b8be2010-9ba5-472d-9a44-6ccb62bbe02b",
@@ -1347,18 +1347,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Oscar+Health&job=4c67aba7-c5aa-45d3-bba7-130b73ce7121&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://oscarhealth.com/careers/jobs?gh_jid=8407472"
-    },
-    {
-      "id": "20affc43-78c9-41bc-829a-000f395a7748",
-      "company": "Philips",
-      "title": "Intern – AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Bothell, WA",
-      "season": "Summer 2027",
-      "posted": "2026-11-23",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Philips&job=20affc43-78c9-41bc-829a-000f395a7748&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989"
     },
     {
       "id": "86fb7c7d-f78b-48d8-9c5a-1f74c23790da",
