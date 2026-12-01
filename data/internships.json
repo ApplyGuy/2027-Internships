@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:40:07.259Z",
+  "updatedAt": "2026-12-01T22:50:04.005Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -144,6 +144,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Robinhood&job=63a3c4e7-5de6-4185-bf8a-a5d072e1535a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+    },
+    {
+      "id": "4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54",
+      "company": "Simonsfoundation",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Simonsfoundation&job=4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
     },
     {
       "id": "67c74d90-7b03-4806-91d0-a0b47f96aa51",
@@ -2041,30 +2053,6 @@
       "age": "13d",
       "url": "https://applyguy.ai/jobs?company=KLA&job=7153c2a2-792d-4de5-aada-f0e023865176&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
-    },
-    {
-      "id": "11880bd9-6674-4be6-b919-c2ffe268b4d6",
-      "company": "Lucid Software",
-      "title": "Product Management Internship - Summer 2027",
-      "category": "Product",
-      "location": "Salt Lake City, UT",
-      "season": "Summer 2027",
-      "posted": "2026-11-18",
-      "age": "13d",
-      "url": "https://applyguy.ai/jobs?company=Lucid+Software&job=11880bd9-6674-4be6-b919-c2ffe268b4d6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239814004"
-    },
-    {
-      "id": "cfb8c3e5-1489-4d9c-b00e-8239696ec2ca",
-      "company": "Lucid Software",
-      "title": "Product Management Internship - Summer 2027",
-      "category": "Product",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-18",
-      "age": "13d",
-      "url": "https://applyguy.ai/jobs?company=Lucid+Software&job=cfb8c3e5-1489-4d9c-b00e-8239696ec2ca&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004"
     },
     {
       "id": "4736f928-b285-40bb-8347-dbbf40d22b97",
