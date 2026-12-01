@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:40:03.667Z",
+  "updatedAt": "2026-12-01T10:50:03.327Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -233,7 +233,7 @@
       "listingUrl": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1"
     },
     {
-      "id": "e2d430fb-779c-42ec-9c73-1243fddd1685",
+      "id": "ee733704-89bf-4817-8b09-d44c1bdbe2c0",
       "company": "NVIDIA",
       "title": "Business Operations Innovation Intern, Software and Services Operations – 2027",
       "category": "Software Engineering",
@@ -241,11 +241,11 @@
       "season": "2027",
       "posted": "2026-11-30",
       "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=e2d430fb-779c-42ec-9c73-1243fddd1685&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794"
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=ee733704-89bf-4817-8b09-d44c1bdbe2c0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794"
     },
     {
-      "id": "94cbdd88-10ac-44d6-8b48-813eb110e4a7",
+      "id": "8f8de6c0-a2d2-4e3d-9680-60e6304ae1b1",
       "company": "NVIDIA",
       "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027",
       "category": "Software Engineering",
@@ -253,8 +253,8 @@
       "season": "Summer 2027",
       "posted": "2026-11-30",
       "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=94cbdd88-10ac-44d6-8b48-813eb110e4a7&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=8f8de6c0-a2d2-4e3d-9680-60e6304ae1b1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
     },
     {
       "id": "e7824c82-0c52-413a-a601-8e23e12fc41f",
