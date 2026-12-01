@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:00:07.839Z",
+  "updatedAt": "2026-12-01T13:10:05.850Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Racetrac&job=d71f8572-77f3-41c8-9a96-4ac7475ecfa9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044"
+    },
+    {
+      "id": "63a3c4e7-5de6-4185-bf8a-a5d072e1535a",
+      "company": "Robinhood",
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Menlo Park, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Robinhood&job=63a3c4e7-5de6-4185-bf8a-a5d072e1535a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
     },
     {
       "id": "7a7a11d7-a3e8-4cee-9f0f-719d7016dfa6",
