@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:10:08.395Z",
+  "updatedAt": "2026-12-01T16:20:01.801Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -96,6 +96,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Uber+Freight&job=437ee1e5-49fc-4c07-8039-d31644131284&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008"
+    },
+    {
+      "id": "b52a4522-8274-4eac-bd48-69f4d632f979",
+      "company": "West Bend",
+      "title": "Summer 2027 Intern - IT Software Engineer",
+      "category": "Software Engineering",
+      "location": "West Bend, WI",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=West+Bend&job=b52a4522-8274-4eac-bd48-69f4d632f979&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-thesilverlining.icims.com/jobs/3752/summer-2027-intern---it-software-engineer/job"
     },
     {
       "id": "ea2d33f8-5559-4c9e-950f-57afbba36e17",
