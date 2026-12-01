@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:40:03.609Z",
+  "updatedAt": "2026-12-01T20:50:03.412Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -36,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Asml&job=5ac70816-9ff2-4396-ac91-2703a741082d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214"
+    },
+    {
+      "id": "962a6f06-8ad2-4de7-992e-2b0b7b5876fb",
+      "company": "Blueorigin",
+      "title": "Summer 2027 TeraWave Product Management Internship - MBA",
+      "category": "Product",
+      "location": "Kent, WA",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Blueorigin&job=962a6f06-8ad2-4de7-992e-2b0b7b5876fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200"
     },
     {
       "id": "04dd3c7f-22aa-412e-b231-4d521e396d8c",
