@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:00:14.323Z",
+  "updatedAt": "2026-12-01T05:10:02.685Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -72,6 +72,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Uber+Freight&job=437ee1e5-49fc-4c07-8039-d31644131284&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008"
+    },
+    {
+      "id": "27334154-c32c-4715-a665-c6da70aae4c5",
+      "company": "Walmart",
+      "title": "Summer 2027 Intern:: Software Engineer II",
+      "category": "Software Engineering",
+      "location": "(USA) ISD Office",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Walmart&job=27334154-c32c-4715-a665-c6da70aae4c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1"
     },
     {
       "id": "ea2d33f8-5559-4c9e-950f-57afbba36e17",
