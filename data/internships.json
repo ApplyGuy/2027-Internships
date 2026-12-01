@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:10:04.857Z",
+  "updatedAt": "2026-12-01T08:20:04.176Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -4043,19 +4043,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=KEEN+Footwear&job=51821903-b78b-4dd6-b122-b43c731aaf3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.keenfootwear.com/careers-list.html?4750047005&gh_jid=4750047005"
-    },
-    {
-      "id": "custom:microsoft:121d306c133509735e49",
-      "company": "Microsoft",
-      "title": "Software Engineer, Teamwork Experiences Internship Opportunities",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-03",
-      "age": "28d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-      "applySupported": false
     },
     {
       "id": "99415abf-ea92-486b-a0ec-29f527511ff0",
