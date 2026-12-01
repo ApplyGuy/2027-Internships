@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:10:06.512Z",
+  "updatedAt": "2026-12-01T20:20:03.582Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Caresource&job=04dd3c7f-22aa-412e-b231-4d521e396d8c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137"
+    },
+    {
+      "id": "00f5168b-6cea-4868-b9a9-8ff679d97091",
+      "company": "ENFOS, Inc.",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Durham, NC",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=ENFOS%2C+Inc.&job=00f5168b-6cea-4868-b9a9-8ff679d97091&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://apply.workable.com/enfos-inc/j/CA15908E0A/"
     },
     {
       "id": "b8be2010-9ba5-472d-9a44-6ccb62bbe02b",
