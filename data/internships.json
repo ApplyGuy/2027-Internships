@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:50:04.005Z",
+  "updatedAt": "2026-12-01T23:00:07.639Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -110,6 +110,18 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2"
     },
     {
+      "id": "831ed650-2dc1-486a-9fd8-ab3e338a01a6",
+      "company": "Lnw",
+      "title": "Intern Software Engineering",
+      "category": "Software Engineering",
+      "location": "Las Vegas, NV",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Lnw&job=831ed650-2dc1-486a-9fd8-ab3e338a01a6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982"
+    },
+    {
       "id": "d8541fb9-f81b-4f72-8c48-679aefc754f4",
       "company": "Pae",
       "title": "DOD SkillBridge Intern - Software Engineering",
@@ -144,6 +156,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Robinhood&job=63a3c4e7-5de6-4185-bf8a-a5d072e1535a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+    },
+    {
+      "id": "9e7fba8b-e68f-4d1a-9b2f-a944e113cabe",
+      "company": "RTX",
+      "title": "Software Engineering Co-op (Summer /Fall 2027)",
+      "category": "Software Engineering",
+      "location": "Cedar Rapids, IA",
+      "season": "Fall 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=9e7fba8b-e68f-4d1a-9b2f-a944e113cabe&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer--Fall-2027-_01879739"
     },
     {
       "id": "4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54",
