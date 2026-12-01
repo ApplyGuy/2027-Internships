@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:50:03.412Z",
+  "updatedAt": "2026-12-01T21:00:03.817Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -171,6 +171,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Statestreet&job=67c74d90-7b03-4806-91d0-a0b47f96aa51&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732"
+    },
+    {
+      "id": "bd52d617-bdc0-442a-b51a-d07b7755dbee",
+      "company": "Trimble",
+      "title": "Product Management Intern",
+      "category": "Product",
+      "location": "Westminster, CO",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Trimble&job=bd52d617-bdc0-442a-b51a-d07b7755dbee&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58296"
     },
     {
       "id": "7a7a11d7-a3e8-4cee-9f0f-719d7016dfa6",
@@ -4151,18 +4163,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=7da4010f-7168-452d-9af3-a02d31250762&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676"
-    },
-    {
-      "id": "710f7d98-d8a4-4175-96a4-f43c602aebcc",
-      "company": "Trimble",
-      "title": "Product Management Intern",
-      "category": "Product",
-      "location": "Westminster, CO",
-      "season": "Not specified",
-      "posted": "2026-11-03",
-      "age": "28d",
-      "url": "https://applyguy.ai/jobs?company=Trimble&job=710f7d98-d8a4-4175-96a4-f43c602aebcc&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R57675-1"
     },
     {
       "id": "58480e1d-50a8-487c-abe6-908ee514c750",
