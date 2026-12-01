@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-01T01:00:07.395Z",
+  "updatedAt": "2026-12-01T01:15:04.339Z",
   "jobs": [
+    {
+      "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
+      "company": "Aero",
+      "title": "2027 Data Engineer Grad Intern",
+      "category": "Software Engineering",
+      "location": "Colorado Springs, CO",
+      "season": "2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Aero&job=a41d4fc3-6cc8-402a-8ff2-7b218fec8b02&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343"
+    },
+    {
+      "id": "04dd3c7f-22aa-412e-b231-4d521e396d8c",
+      "company": "Caresource",
+      "title": "2027 Summer Internship Program - Software Engineer",
+      "category": "Software Engineering",
+      "location": "Remote, U.S.",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Caresource&job=04dd3c7f-22aa-412e-b231-4d521e396d8c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137"
+    },
+    {
+      "id": "437ee1e5-49fc-4c07-8039-d31644131284",
+      "company": "Uber Freight",
+      "title": "Software Engineer Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Uber+Freight&job=437ee1e5-49fc-4c07-8039-d31644131284&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008"
+    },
     {
       "id": "ea2d33f8-5559-4c9e-950f-57afbba36e17",
       "company": "Arkbluecross",
