@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:20:02.650Z",
+  "updatedAt": "2026-12-01T05:30:02.130Z",
   "jobs": [
     {
       "id": "a41d4fc3-6cc8-402a-8ff2-7b218fec8b02",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Kla&job=a4674d00-a21a-46e6-94a6-2f5aba3146e8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2"
+    },
+    {
+      "id": "d71f8572-77f3-41c8-9a96-4ac7475ecfa9",
+      "company": "Racetrac",
+      "title": "Software Development Intern",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Racetrac&job=d71f8572-77f3-41c8-9a96-4ac7475ecfa9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044"
     },
     {
       "id": "7a7a11d7-a3e8-4cee-9f0f-719d7016dfa6",
