@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:30:03.418Z",
+  "updatedAt": "2026-12-02T02:40:03.416Z",
   "jobs": [
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -12,18 +12,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Adobe&job=ba06ed18-8532-4353-b849-bfa3dd673dda&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408"
-    },
-    {
-      "id": "0b56150a-9563-4dde-b637-6b512d0f374a",
-      "company": "Tmobile",
-      "title": "Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship",
-      "category": "Software Engineering",
-      "location": "Atlanta, GA",
-      "season": "Summer 2027",
-      "posted": "2026-12-02",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=0b56150a-9563-4dde-b637-6b512d0f374a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368"
     },
     {
       "id": "f077eff6-9f99-4ba1-90f7-77dd3a0367ce",
@@ -300,6 +288,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Tensordyne&job=bcfd1067-c843-4e6a-9f4f-e4ecd50b07ff&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002"
+    },
+    {
+      "id": "0b56150a-9563-4dde-b637-6b512d0f374a",
+      "company": "Tmobile",
+      "title": "Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=0b56150a-9563-4dde-b637-6b512d0f374a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368"
     },
     {
       "id": "bd52d617-bdc0-442a-b51a-d07b7755dbee",
