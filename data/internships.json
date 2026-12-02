@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:50:03.607Z",
+  "updatedAt": "2026-12-02T20:05:06.697Z",
   "jobs": [
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Adobe&job=ba06ed18-8532-4353-b849-bfa3dd673dda&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408"
+    },
+    {
+      "id": "1ee66ced-07ff-414a-bfca-c5aa08b2d1e2",
+      "company": "Firstpremier",
+      "title": "PREMIER Software Development Internship",
+      "category": "Software Engineering",
+      "location": "Sioux Falls, SD",
+      "season": "Not specified",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Firstpremier&job=1ee66ced-07ff-414a-bfca-c5aa08b2d1e2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1"
     },
     {
       "id": "48042fdb-b7b6-4f11-879e-d593af51ec72",
