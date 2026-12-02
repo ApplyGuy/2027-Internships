@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:25:04.058Z",
+  "updatedAt": "2026-12-02T06:40:07.328Z",
   "jobs": [
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -4379,18 +4379,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=ParetoHealth&job=44acc2c1-37d6-471e-b335-bfb2077c2cbd&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006"
-    },
-    {
-      "id": "82519a55-f268-4377-ba9a-e980511b5145",
-      "company": "Roku",
-      "title": "Software Engineer Intern, AI Engineering",
-      "category": "Software Engineering",
-      "location": "San Jose, CA",
-      "season": "Not specified",
-      "posted": "2026-11-02",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Roku&job=82519a55-f268-4377-ba9a-e980511b5145&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://www.weareroku.com/jobs/8258241?gh_jid=8258241"
     }
   ]
 }
