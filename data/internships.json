@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:20:03.184Z",
+  "updatedAt": "2026-12-02T20:30:04.704Z",
   "jobs": [
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -399,18 +399,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Robinhood&job=63a3c4e7-5de6-4185-bf8a-a5d072e1535a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
-    },
-    {
-      "id": "9e7fba8b-e68f-4d1a-9b2f-a944e113cabe",
-      "company": "RTX",
-      "title": "Software Engineering Co-op (Summer /Fall 2027)",
-      "category": "Software Engineering",
-      "location": "Cedar Rapids, IA",
-      "season": "Fall 2027",
-      "posted": "2026-12-01",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=9e7fba8b-e68f-4d1a-9b2f-a944e113cabe&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer--Fall-2027-_01879739"
     },
     {
       "id": "4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54",
@@ -1347,6 +1335,18 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=9b471173-8475-4729-a496-61d915d4c8c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008"
+    },
+    {
+      "id": "9456920c-ba09-4e11-ad07-f414e3c6f6f6",
+      "company": "RTX",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Ft Wayne, IN",
+      "season": "Summer 2027",
+      "posted": "2026-11-24",
+      "age": "8d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=9456920c-ba09-4e11-ad07-f414e3c6f6f6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983"
     },
     {
       "id": "7676e49b-528a-47da-98cf-4002b6608444",
