@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:10:01.976Z",
+  "updatedAt": "2026-12-02T17:20:01.538Z",
   "jobs": [
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -38,6 +38,30 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job"
     },
     {
+      "id": "0a942e01-8761-45f9-954e-8fd7f14f7eda",
+      "company": "General Dynamics Mission Systems",
+      "title": "Network Developer Intern",
+      "category": "Software Engineering",
+      "location": "Scottsdale, AZ",
+      "season": "Not specified",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=0a942e01-8761-45f9-954e-8fd7f14f7eda&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job"
+    },
+    {
+      "id": "ec310b2b-6e2d-4519-a783-03fde46063c2",
+      "company": "General Dynamics Mission Systems",
+      "title": "Enterprise Software Asset Management Data Quality - Intern",
+      "category": "Software Engineering",
+      "location": "Scottsdale, AZ",
+      "season": "Not specified",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=ec310b2b-6e2d-4519-a783-03fde46063c2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job"
+    },
+    {
       "id": "d00286a1-a1ba-432b-b84e-7e01d36c802f",
       "company": "Leidos",
       "title": "Aviation Software Engineer Intern",
@@ -48,6 +72,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=d00286a1-a1ba-432b-b84e-7e01d36c802f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1"
+    },
+    {
+      "id": "0851f0a2-fd2a-488c-a134-8a981c92a02d",
+      "company": "Minitab",
+      "title": "DevOps Software Engineering Intern",
+      "category": "Software Engineering",
+      "location": "State College, PA",
+      "season": "Not specified",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Minitab&job=0851f0a2-fd2a-488c-a134-8a981c92a02d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/minitab/jobs/8222281003"
     },
     {
       "id": "f077eff6-9f99-4ba1-90f7-77dd3a0367ce",
