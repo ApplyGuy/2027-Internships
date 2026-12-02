@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-02T01:00:07.981Z",
+  "updatedAt": "2026-12-02T01:10:18.308Z",
   "jobs": [
+    {
+      "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
+      "company": "Adobe",
+      "title": "2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
+      "category": "Product",
+      "location": "San Jose, CA",
+      "season": "2027",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Adobe&job=ba06ed18-8532-4353-b849-bfa3dd673dda&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408"
+    },
     {
       "id": "0b56150a-9563-4dde-b637-6b512d0f374a",
       "company": "Tmobile",
@@ -278,6 +290,18 @@
       "listingUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732"
     },
     {
+      "id": "bcfd1067-c843-4e6a-9f4f-e4ecd50b07ff",
+      "company": "Tensordyne",
+      "title": "System Software / Embedded Intern, Summer 2027",
+      "category": "Software Engineering",
+      "location": "Sunnyvale, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Tensordyne&job=bcfd1067-c843-4e6a-9f4f-e4ecd50b07ff&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002"
+    },
+    {
       "id": "bd52d617-bdc0-442a-b51a-d07b7755dbee",
       "company": "Trimble",
       "title": "Product Management Intern",
@@ -300,18 +324,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=7a7a11d7-a3e8-4cee-9f0f-719d7016dfa6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120"
-    },
-    {
-      "id": "437ee1e5-49fc-4c07-8039-d31644131284",
-      "company": "Uber Freight",
-      "title": "Software Engineer Intern - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Chicago, IL",
-      "season": "Summer 2027",
-      "posted": "2026-12-01",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Uber+Freight&job=437ee1e5-49fc-4c07-8039-d31644131284&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008"
     },
     {
       "id": "62fcdd72-dd37-4153-96c1-70ab1590351d",
@@ -1260,6 +1272,18 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Benchling&job=fb163c72-8083-4ba7-b234-a2864fc89f06&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099"
+    },
+    {
+      "id": "fd12b227-2946-4b89-8b3d-094658460134",
+      "company": "Bmo",
+      "title": "Software Engineer, Winter 2027 (Co-op/Internship) -4 months",
+      "category": "Software Engineering",
+      "location": "San Ramon, CA",
+      "season": "Winter 2027",
+      "posted": "2026-11-23",
+      "age": "9d",
+      "url": "https://applyguy.ai/jobs?company=Bmo&job=fd12b227-2946-4b89-8b3d-094658460134&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://bmo.wd3.myworkdayjobs.com/privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974"
     },
     {
       "id": "3b56b0ff-bf51-4825-ae8a-968682d5fbb9",
