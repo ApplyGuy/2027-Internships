@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:00:08.749Z",
+  "updatedAt": "2026-12-02T03:10:04.928Z",
   "jobs": [
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Adobe&job=ba06ed18-8532-4353-b849-bfa3dd673dda&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408"
+    },
+    {
+      "id": "3816a0c4-5727-4b0a-9726-defd40759cb4",
+      "company": "Centene",
+      "title": "2027 Machine Learning Engineer Intern (Graduate)",
+      "category": "Software Engineering",
+      "location": "Remote, U.S.",
+      "season": "2027",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Centene&job=3816a0c4-5727-4b0a-9726-defd40759cb4&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/XMLNAME-2027-Machine-Learning-Engineer-Intern--Graduate-_1667724"
     },
     {
       "id": "f077eff6-9f99-4ba1-90f7-77dd3a0367ce",
@@ -156,6 +168,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Lnw&job=831ed650-2dc1-486a-9fd8-ab3e338a01a6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982"
+    },
+    {
+      "id": "c1eb2d34-6abb-4a6a-b8e8-51d7d162ced9",
+      "company": "Mckesson",
+      "title": "Software Engineer Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Longmont, CO",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Mckesson&job=c1eb2d34-6abb-4a6a-b8e8-51d7d162ced9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152742"
     },
     {
       "id": "custom:microsoft:745260beb2bb6c075545",
