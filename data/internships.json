@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:10:05.574Z",
+  "updatedAt": "2026-12-02T16:20:02.588Z",
   "jobs": [
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -12,6 +12,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Adobe&job=ba06ed18-8532-4353-b849-bfa3dd673dda&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408"
+    },
+    {
+      "id": "48042fdb-b7b6-4f11-879e-d593af51ec72",
+      "company": "Gd Ais",
+      "title": "Network Developer Intern",
+      "category": "Software Engineering",
+      "location": "Scottsdale, AZ",
+      "season": "Not specified",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=48042fdb-b7b6-4f11-879e-d593af51ec72&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job"
+    },
+    {
+      "id": "73f7b236-c893-43be-b3b9-1f9ac3cddb74",
+      "company": "Gd Ais",
+      "title": "Enterprise Software Asset Management Data Quality - Intern",
+      "category": "Software Engineering",
+      "location": "Scottsdale, AZ",
+      "season": "Not specified",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=73f7b236-c893-43be-b3b9-1f9ac3cddb74&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job"
     },
     {
       "id": "d00286a1-a1ba-432b-b84e-7e01d36c802f",
