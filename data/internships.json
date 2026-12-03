@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:30:07.190Z",
+  "updatedAt": "2026-12-03T21:40:04.120Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -156,6 +156,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=RTX&job=fb89874f-7c82-461e-b792-634b72bc257a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003"
+    },
+    {
+      "id": "f1a4505e-675e-4128-9fec-6c65a7a4d70d",
+      "company": "Sonatype",
+      "title": "Software Engineer Intern - 2027 Summer",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Sonatype&job=f1a4505e-675e-4128-9fec-6c65a7a4d70d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"
     },
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
@@ -1418,7 +1430,7 @@
       "posted": "2026-11-25",
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job"
+      "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job"
     },
     {
       "id": "dc19696a-4477-4d94-bc19-3eba30e6a86e",
