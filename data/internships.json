@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:20:04.709Z",
+  "updatedAt": "2026-12-03T10:30:06.446Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -2224,6 +2224,18 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=5fbe7508-ca04-4971-bcc4-17fc5755ec90&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159"
+    },
+    {
+      "id": "f1553f91-8fac-44fe-8ece-866d1914d201",
+      "company": "KLA",
+      "title": "Software Application Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Austin, TX",
+      "season": "Not specified",
+      "posted": "2026-11-19",
+      "age": "14d",
+      "url": "https://applyguy.ai/jobs?company=KLA&job=f1553f91-8fac-44fe-8ece-866d1914d201&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Austin-TX/Software-Application-Engineer-Intern_2643260"
     },
     {
       "id": "93c08f22-81ea-4d24-8695-4e7bc6442de6",
