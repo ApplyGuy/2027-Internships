@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:10:04.977Z",
+  "updatedAt": "2026-12-03T18:25:10.243Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -1140,18 +1140,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=IXL+Learning&job=1e428e3f-7e5e-4c85-973e-f3f6cbcb00f7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.ixl.com/company/jobs?gh_jid=8963039002"
-    },
-    {
-      "id": "2ff558f1-6035-4bda-896b-8fc73919dbb1",
-      "company": "Lightmatter",
-      "title": "Firmware Intern – Summer 2027",
-      "category": "Software Engineering",
-      "location": "Boston, MA",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Lightmatter&job=2ff558f1-6035-4bda-896b-8fc73919dbb1&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008"
     },
     {
       "id": "7ab9067e-6800-4941-869a-76b15e2a11bb",
