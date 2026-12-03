@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:20:03.283Z",
+  "updatedAt": "2026-12-03T02:30:04.370Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -156,6 +156,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=14860417-6adf-4f33-9202-eed3bc6e888c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1"
+    },
+    {
+      "id": "342b18c9-c3d8-4da0-b79c-2570879f0cb4",
+      "company": "RTX",
+      "title": "Engineering Intern Summer 2027 – Agile Software Development - Onsite",
+      "category": "Software Engineering",
+      "location": "East Hartford, CT",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=342b18c9-c3d8-4da0-b79c-2570879f0cb4&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359"
     },
     {
       "id": "dafe8637-a828-44c0-a210-77945d9e183d",
@@ -3007,18 +3019,6 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Philips&job=62b359cf-3d3a-4c80-85a2-e1c685dba9d7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Upstream-Product-Management--MBA---PhD----Bedford--MA---Summer-2027_593145"
-    },
-    {
-      "id": "6a3d5f44-1e82-494f-aa02-6aba5f8fc48e",
-      "company": "RTX",
-      "title": "2027 Summer Intern - Software Engineering - Onsite",
-      "category": "Software Engineering",
-      "location": "El Segundo, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-15",
-      "age": "18d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=6a3d5f44-1e82-494f-aa02-6aba5f8fc48e&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E04--2006-E-El-Segundo-Blvd--BLDG-E04/XMLNAME-2027-Summer-Intern---Software-Engineering---Onsite_01885225"
     },
     {
       "id": "45c1d7b2-a65a-4dbe-a37f-7dba90c56467",
