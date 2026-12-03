@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:30:05.582Z",
+  "updatedAt": "2026-12-03T05:40:05.846Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -60,18 +60,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=c471e645-16f5-4f3b-a7b5-a4be699fd2e6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0"
-    },
-    {
-      "id": "a002ccda-40c7-4885-bab5-3b64a046d2c8",
-      "company": "Atomic Semi",
-      "title": "Infrastructure Software Engineering Intern - Summer",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Summer",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=a002ccda-40c7-4885-bab5-3b64a046d2c8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7"
     },
     {
       "id": "91da6bae-d013-478d-8885-65a0fd1d331e",
