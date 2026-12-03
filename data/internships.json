@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:50:04.426Z",
+  "updatedAt": "2026-12-03T23:00:07.529Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -26,16 +26,16 @@
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897"
     },
     {
-      "id": "90beb080-db41-4c9a-aa7e-1d208db11bb8",
-      "company": "CIBC",
+      "id": "c61adf0a-9a22-47c4-8fd1-721ff64e0402",
+      "company": "Cibc",
       "title": "2027 Summer Intern - Software Engineering",
       "category": "Software Engineering",
       "location": "Chicago, IL",
       "season": "Summer 2027",
       "posted": "2026-12-03",
       "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=CIBC&job=90beb080-db41-4c9a-aa7e-1d208db11bb8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1"
+      "url": "https://applyguy.ai/jobs?company=Cibc&job=c61adf0a-9a22-47c4-8fd1-721ff64e0402&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322"
     },
     {
       "id": "8ac23c33-fb8c-4d73-a6cc-4e0f03579e59",
@@ -4162,18 +4162,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Hearst&job=e00892ee-49a3-4b26-b514-4d6eeb59f1d3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/hearst/jobs/4466334009"
-    },
-    {
-      "id": "286effda-50dc-4e8d-9aa4-5ea5bc348648",
-      "company": "Lumbermen's",
-      "title": "Software Developer Internship",
-      "category": "Software Engineering",
-      "location": "Grand Rapids, MI",
-      "season": "Not specified",
-      "posted": "2026-11-05",
-      "age": "28d",
-      "url": "https://applyguy.ai/jobs?company=Lumbermen%27s&job=286effda-50dc-4e8d-9aa4-5ea5bc348648&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008"
     },
     {
       "id": "custom:microsoft:e3aa34d4cb5e7cf07496",
