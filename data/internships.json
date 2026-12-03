@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:10:03.904Z",
+  "updatedAt": "2026-12-03T02:20:03.283Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -180,6 +180,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=89574331-08ac-425c-bced-3c2297842925&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974"
+    },
+    {
+      "id": "97d549b1-15b3-4844-aba4-10c015110ade",
+      "company": "Valstad",
+      "title": "Software Engineering Intern, 3D & Manufacturing Applications",
+      "category": "Software Engineering",
+      "location": "Austin, TX",
+      "season": "Not specified",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Valstad&job=97d549b1-15b3-4844-aba4-10c015110ade&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/valstad/7ff6d452-969f-43a6-9127-d153025e6aea"
+    },
+    {
+      "id": "0bfe7f75-b99d-431b-bfa3-0ee3cf19911e",
+      "company": "Valstad",
+      "title": "Robotics Software Intern, Manipulation & Simulation",
+      "category": "Software Engineering",
+      "location": "Austin, TX",
+      "season": "Not specified",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Valstad&job=0bfe7f75-b99d-431b-bfa3-0ee3cf19911e&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/valstad/8478558b-c5b5-43d2-b9c0-eae7a1fb30d8"
     },
     {
       "id": "28316df1-a51d-4b4e-a225-e6fd4f3fed61",
@@ -426,12 +450,12 @@
       "company": "ENFOS, Inc.",
       "title": "Software Engineer Intern (Summer 2027)",
       "category": "Software Engineering",
-      "location": "Chicago, IL",
+      "location": "Durham, NC",
       "season": "Summer 2027",
       "posted": "2026-12-01",
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=ENFOS%2C+Inc.&job=00f5168b-6cea-4868-b9a9-8ff679d97091&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://apply.workable.com/j/CA15908E0A"
+      "listingUrl": "https://apply.workable.com/enfos-inc/j/CA15908E0A/"
     },
     {
       "id": "210f248e-b516-4a6d-ae33-bf669e527581",
