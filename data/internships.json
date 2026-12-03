@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:40:02.709Z",
+  "updatedAt": "2026-12-03T03:50:03.170Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -156,6 +156,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=14860417-6adf-4f33-9202-eed3bc6e888c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1"
+    },
+    {
+      "id": "b1cefa47-e376-4ca3-a3dc-13868add38af",
+      "company": "rivian-vw-tech",
+      "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
+      "category": "Software Engineering",
+      "location": "Irvine, CA",
+      "season": "2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=b1cefa47-e376-4ca3-a3dc-13868add38af&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6"
+    },
+    {
+      "id": "8b15f905-b2e3-4a57-a6ab-68b191844dec",
+      "company": "rivian-vw-tech",
+      "title": "Software Engineering Intern - Vehicle Controls (May/June - December 2027)",
+      "category": "Software Engineering",
+      "location": "Irvine, CA",
+      "season": "2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=8b15f905-b2e3-4a57-a6ab-68b191844dec&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4"
     },
     {
       "id": "342b18c9-c3d8-4da0-b79c-2570879f0cb4",
@@ -372,6 +396,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Podium&job=8cf05574-d455-4167-ba3e-da389409e79d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/podium81/jobs/8396524"
+    },
+    {
+      "id": "eee4413a-af22-4bbe-b9c0-990c8dceb068",
+      "company": "rivian-vw-tech",
+      "title": "Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027)",
+      "category": "Software Engineering",
+      "location": "Irvine, CA",
+      "season": "2027",
+      "posted": "2026-12-02",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=eee4413a-af22-4bbe-b9c0-990c8dceb068&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4"
     },
     {
       "id": "5cf7a118-86f6-4c70-9ce3-e168e9612675",
