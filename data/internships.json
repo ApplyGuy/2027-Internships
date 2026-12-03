@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:40:04.731Z",
+  "updatedAt": "2026-12-03T10:50:03.227Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -96,6 +96,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=2e4dc60d-8146-4e3e-823c-06aa7b24c595&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475"
+    },
+    {
+      "id": "ac21b9f7-192c-4ef3-b221-a87ad8c78665",
+      "company": "Kla",
+      "title": "Software Application Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Austin, TX",
+      "season": "Not specified",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Kla&job=ac21b9f7-192c-4ef3-b221-a87ad8c78665&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1"
+    },
+    {
+      "id": "b1b437dd-4faf-464c-a129-4908a535b079",
+      "company": "Manulife",
+      "title": "Spring Co-op 2027 - Software Engineering, Security & Operations",
+      "category": "Software Engineering",
+      "location": "Boston, MA",
+      "season": "Spring",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Manulife&job=b1b437dd-4faf-464c-a129-4908a535b079&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1"
     },
     {
       "id": "14860417-6adf-4f33-9202-eed3bc6e888c",
@@ -2226,18 +2250,6 @@
       "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159"
     },
     {
-      "id": "ac21b9f7-192c-4ef3-b221-a87ad8c78665",
-      "company": "Kla",
-      "title": "Software Application Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Not specified",
-      "posted": "2026-11-19",
-      "age": "14d",
-      "url": "https://applyguy.ai/jobs?company=Kla&job=ac21b9f7-192c-4ef3-b221-a87ad8c78665&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1"
-    },
-    {
       "id": "93c08f22-81ea-4d24-8695-4e7bc6442de6",
       "company": "Leidos",
       "title": "Software Developer Intern",
@@ -2706,18 +2718,6 @@
       "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Lumentum&job=ebcb1714-f913-4763-b545-d3d5b9522666&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lumentum.wd5.myworkdayjobs.com/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729"
-    },
-    {
-      "id": "b1b437dd-4faf-464c-a129-4908a535b079",
-      "company": "Manulife",
-      "title": "Spring Co-op 2027 - Software Engineering, Security & Operations",
-      "category": "Software Engineering",
-      "location": "Boston, MA",
-      "season": "Spring",
-      "posted": "2026-11-17",
-      "age": "16d",
-      "url": "https://applyguy.ai/jobs?company=Manulife&job=b1b437dd-4faf-464c-a129-4908a535b079&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1"
     },
     {
       "id": "144b25be-b783-48a6-b3a5-cda298a5eec3",
