@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:50:03.782Z",
+  "updatedAt": "2026-12-03T22:05:05.306Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=GDIT&job=8ac23c33-fb8c-4d73-a6cc-4e0f03579e59&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1"
+    },
+    {
+      "id": "7d0727a2-d25a-407f-ac69-ba92993f14f2",
+      "company": "GoFundMe",
+      "title": "Software Engineer Intern, Summer 2027",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=GoFundMe&job=7d0727a2-d25a-407f-ac69-ba92993f14f2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/gofundme/jobs/8380406"
     },
     {
       "id": "2c8782c9-235a-4edc-8c5a-27e3f272d11b",
@@ -528,18 +540,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Kla&job=a4674d00-a21a-46e6-94a6-2f5aba3146e8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2"
-    },
-    {
-      "id": "f4ef0194-b213-4b00-b5b8-21d612785f48",
-      "company": "Leidos",
-      "title": "Software Engineering & AI Intern",
-      "category": "Software Engineering",
-      "location": "6314 RemoteTeleworker",
-      "season": "Not specified",
-      "posted": "2026-12-01",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Leidos&job=f4ef0194-b213-4b00-b5b8-21d612785f48&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220"
     },
     {
       "id": "831ed650-2dc1-486a-9fd8-ab3e338a01a6",
