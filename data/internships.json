@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:10:03.579Z",
+  "updatedAt": "2026-12-03T14:20:04.128Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -84,30 +84,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=8b15f905-b2e3-4a57-a6ab-68b191844dec&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4"
-    },
-    {
-      "id": "97d549b1-15b3-4844-aba4-10c015110ade",
-      "company": "Valstad",
-      "title": "Software Engineering Intern, 3D & Manufacturing Applications",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Not specified",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Valstad&job=97d549b1-15b3-4844-aba4-10c015110ade&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/valstad/7ff6d452-969f-43a6-9127-d153025e6aea"
-    },
-    {
-      "id": "0bfe7f75-b99d-431b-bfa3-0ee3cf19911e",
-      "company": "Valstad",
-      "title": "Robotics Software Intern, Manipulation & Simulation",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Not specified",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Valstad&job=0bfe7f75-b99d-431b-bfa3-0ee3cf19911e&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/valstad/8478558b-c5b5-43d2-b9c0-eae7a1fb30d8"
     },
     {
       "id": "28316df1-a51d-4b4e-a225-e6fd4f3fed61",
