@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T00:40:05.539Z",
+  "updatedAt": "2026-12-03T00:50:04.728Z",
   "jobs": [
+    {
+      "id": "dafe8637-a828-44c0-a210-77945d9e183d",
+      "company": "Tmobile",
+      "title": "Summer 2027 Software Engineering Internship",
+      "category": "Software Engineering",
+      "location": "Overland Park, KS",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=dafe8637-a828-44c0-a210-77945d9e183d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981"
+    },
+    {
+      "id": "89574331-08ac-425c-bced-3c2297842925",
+      "company": "Tmobile",
+      "title": "Summer 2027 Software Engineering Internship",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=89574331-08ac-425c-bced-3c2297842925&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974"
+    },
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
       "company": "Adobe",
