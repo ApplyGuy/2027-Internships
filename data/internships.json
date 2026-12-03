@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:40:04.968Z",
+  "updatedAt": "2026-12-03T22:50:04.426Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -4391,18 +4391,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=68d7f014-2285-4000-be3b-e140d9bf0b9c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a"
-    },
-    {
-      "id": "99415abf-ea92-486b-a0ec-29f527511ff0",
-      "company": "RoboForce",
-      "title": "Machine Learning Engineer Intern, AI & Robotics",
-      "category": "Software Engineering",
-      "location": "Milpitas, CA",
-      "season": "Not specified",
-      "posted": "2026-11-03",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=RoboForce&job=99415abf-ea92-486b-a0ec-29f527511ff0&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008"
     }
   ]
 }
