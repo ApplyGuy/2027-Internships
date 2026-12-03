@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:50:01.863Z",
+  "updatedAt": "2026-12-03T05:05:11.137Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=8ebe56bb-993e-4f33-b3aa-f0d8d856d435&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897"
+    },
+    {
+      "id": "c3b2ed91-c9d0-4660-bad9-159e79015e59",
+      "company": "Armadin",
+      "title": "Summer 2027 Internship -  Member of Technical Staff -  Frontend",
+      "category": "Software Engineering",
+      "location": "Palo Alto, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Armadin&job=c3b2ed91-c9d0-4660-bad9-159e79015e59&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b"
     },
     {
       "id": "f98a0c14-63cc-4d70-a458-0269f076a481",
@@ -72,18 +84,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=91da6bae-d013-478d-8885-65a0fd1d331e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/fab2/15020e6e-be1c-4455-95a3-aa798474cec4"
-    },
-    {
-      "id": "6f3a1007-679b-430b-9508-c1b0820ed66b",
-      "company": "Atomic Semi",
-      "title": "Automation Software Engineering Intern - Winter",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Winter",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=6f3a1007-679b-430b-9508-c1b0820ed66b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765"
     },
     {
       "id": "464bc2ea-3fe3-428a-9ad2-862c1a3fe6ab",
