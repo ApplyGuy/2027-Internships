@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:50:05.090Z",
+  "updatedAt": "2026-12-03T13:00:04.407Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -24,54 +24,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=8ebe56bb-993e-4f33-b3aa-f0d8d856d435&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897"
-    },
-    {
-      "id": "c471e645-16f5-4f3b-a7b5-a4be699fd2e6",
-      "company": "Atomic Semi",
-      "title": "Fab Software Engineering Intern - Summer",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Summer",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=c471e645-16f5-4f3b-a7b5-a4be699fd2e6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0"
-    },
-    {
-      "id": "91da6bae-d013-478d-8885-65a0fd1d331e",
-      "company": "Atomic Semi",
-      "title": "Embedded Software Engineering Intern - Summer",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Summer",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=91da6bae-d013-478d-8885-65a0fd1d331e&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/fab2/15020e6e-be1c-4455-95a3-aa798474cec4"
-    },
-    {
-      "id": "464bc2ea-3fe3-428a-9ad2-862c1a3fe6ab",
-      "company": "Atomic Semi",
-      "title": "Fab Software Engineering Intern - Winter",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Winter",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=464bc2ea-3fe3-428a-9ad2-862c1a3fe6ab&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/fab2/0c4dc4f4-01c9-4138-a666-e7234cda7e95"
-    },
-    {
-      "id": "2e4dc60d-8146-4e3e-823c-06aa7b24c595",
-      "company": "Atomic Semi",
-      "title": "Automation Software Engineering Intern - Summer",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Summer",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=2e4dc60d-8146-4e3e-823c-06aa7b24c595&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475"
     },
     {
       "id": "f1553f91-8fac-44fe-8ece-866d1914d201",
