@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:50:03.464Z",
+  "updatedAt": "2026-12-03T16:05:06.983Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=14860417-6adf-4f33-9202-eed3bc6e888c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1"
+    },
+    {
+      "id": "551f378c-c31c-499f-8076-dcd8e2de85e1",
+      "company": "Podium Automation",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Podium+Automation&job=551f378c-c31c-499f-8076-dcd8e2de85e1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8"
     },
     {
       "id": "b1cefa47-e376-4ca3-a3dc-13868add38af",
