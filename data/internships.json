@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:30:10.306Z",
+  "updatedAt": "2026-12-03T04:40:03.458Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -24,18 +24,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=8ebe56bb-993e-4f33-b3aa-f0d8d856d435&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897"
-    },
-    {
-      "id": "4c095307-b6db-429b-92d6-a2f3f17677b8",
-      "company": "Arkbluecross",
-      "title": "Enterprise System Team Developer Intern",
-      "category": "Software Engineering",
-      "location": "Little Rock, AR",
-      "season": "Not specified",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=4c095307-b6db-429b-92d6-a2f3f17677b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889"
     },
     {
       "id": "f98a0c14-63cc-4d70-a458-0269f076a481",
@@ -252,6 +240,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=628a0a59-d0d6-4a7c-8ac7-34b8645622b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Undergrad-Intern_R016714"
+    },
+    {
+      "id": "4c095307-b6db-429b-92d6-a2f3f17677b8",
+      "company": "Arkbluecross",
+      "title": "Enterprise System Team Developer Intern",
+      "category": "Software Engineering",
+      "location": "Little Rock, AR",
+      "season": "Not specified",
+      "posted": "2026-12-02",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=4c095307-b6db-429b-92d6-a2f3f17677b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889"
     },
     {
       "id": "7b3b8e4c-7af1-4b5e-adbe-baabc52a5b55",
