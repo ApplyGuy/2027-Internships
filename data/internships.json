@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:20:17.795Z",
+  "updatedAt": "2026-12-03T04:30:10.306Z",
   "jobs": [
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -108,18 +108,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=464bc2ea-3fe3-428a-9ad2-862c1a3fe6ab&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/fab2/0c4dc4f4-01c9-4138-a666-e7234cda7e95"
-    },
-    {
-      "id": "368764b1-62da-4403-8fce-01dc30ca2e4e",
-      "company": "Atomic Semi",
-      "title": "Rust Software Engineering Intern, Chip Design Tools - Winter",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Winter",
-      "posted": "2026-12-03",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Atomic+Semi&job=368764b1-62da-4403-8fce-01dc30ca2e4e&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904"
     },
     {
       "id": "2e4dc60d-8146-4e3e-823c-06aa7b24c595",
@@ -510,12 +498,12 @@
       "company": "ENFOS, Inc.",
       "title": "Software Engineer Intern (Summer 2027)",
       "category": "Software Engineering",
-      "location": "Durham, NC",
+      "location": "Chicago, IL",
       "season": "Summer 2027",
       "posted": "2026-12-01",
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=ENFOS%2C+Inc.&job=00f5168b-6cea-4868-b9a9-8ff679d97091&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://apply.workable.com/enfos-inc/j/CA15908E0A/"
+      "listingUrl": "https://apply.workable.com/j/CA15908E0A"
     },
     {
       "id": "210f248e-b516-4a6d-ae33-bf669e527581",
@@ -588,45 +576,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Mckesson&job=c1eb2d34-6abb-4a6a-b8e8-51d7d162ced9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152742"
-    },
-    {
-      "id": "custom:microsoft:745260beb2bb6c075545",
-      "company": "Microsoft",
-      "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-01",
-      "age": "2d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
-      "applySupported": false
-    },
-    {
-      "id": "custom:microsoft:422cce84ab8a91a0d7ce",
-      "company": "Microsoft",
-      "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-01",
-      "age": "2d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-      "applySupported": false
-    },
-    {
-      "id": "custom:microsoft:108fa5e1c7f83fb391bf",
-      "company": "Microsoft",
-      "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-01",
-      "age": "2d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
-      "applySupported": false
     },
     {
       "id": "d4cfe9cb-43c6-4856-8e07-0f402759bae8",
@@ -2610,19 +2559,6 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
-      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Software Systems",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "15d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "applySupported": false
-    },
-    {
       "id": "4736f928-b285-40bb-8347-dbbf40d22b97",
       "company": "Mom's Meals",
       "title": "Software Quality Assurance (QA) Intern",
@@ -2778,19 +2714,6 @@
       "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
-    },
-    {
-      "id": "custom:microsoft:3e0836a94e9ca282ffae",
-      "company": "Microsoft",
-      "title": "Research Intern - Firmware Security",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-17",
-      "age": "16d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -3201,19 +3124,6 @@
       "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Martinmarietta&job=50e90128-70fe-4b2e-a6df-864b641ac7b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
-    },
-    {
-      "id": "custom:microsoft:481b7f838d269ee17891",
-      "company": "Microsoft",
-      "title": "Research Intern - MSR Software-Hardware Co-design",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-13",
-      "age": "20d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "applySupported": false
     },
     {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
@@ -4342,19 +4252,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Lumbermen%27s&job=286effda-50dc-4e8d-9aa4-5ea5bc348648&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008"
-    },
-    {
-      "id": "custom:microsoft:e3aa34d4cb5e7cf07496",
-      "company": "Microsoft",
-      "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-05",
-      "age": "28d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-      "applySupported": false
     },
     {
       "id": "f22dbe19-f9a4-4449-8735-308ab4d099f4",
