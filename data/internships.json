@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:25:07.847Z",
+  "updatedAt": "2026-12-04T08:40:05.696Z",
   "jobs": [
     {
       "id": "custom:amazon:6a79e5ea2de37eec3407",
@@ -891,18 +891,6 @@
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
     },
     {
-      "id": "e7824c82-0c52-413a-a601-8e23e12fc41f",
-      "company": "RTX",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "El Segundo, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-30",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=e7824c82-0c52-413a-a601-8e23e12fc41f&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927"
-    },
-    {
       "id": "945d02f6-1510-448a-bc8e-913b47620bb9",
       "company": "RTX",
       "title": "Software Development Intern (Summer 2027)",
@@ -1573,18 +1561,6 @@
       "age": "10d",
       "url": "https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=9b471173-8475-4729-a496-61d915d4c8c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008"
-    },
-    {
-      "id": "9456920c-ba09-4e11-ad07-f414e3c6f6f6",
-      "company": "RTX",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "Ft Wayne, IN",
-      "season": "Summer 2027",
-      "posted": "2026-11-24",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=9456920c-ba09-4e11-ad07-f414e3c6f6f6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983"
     },
     {
       "id": "7676e49b-528a-47da-98cf-4002b6608444",
