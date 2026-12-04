@@ -25,7 +25,7 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 - **354** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 4, 2026, 10:35 AM PST**
+- Last refresh: **Dec 4, 2026, 10:40 AM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -38,7 +38,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
-| Amazon | Software Engineering Intern | US, CA, San Francisco | — | Today | [![View original listing](assets/view-listing.svg)](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) |
+| Amazon | Software Engineering Intern | US, CA, San Francisco | — | Today | [![View original listing](assets/view-listing.svg)](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) |
 | Arkbluecross | Data Engineer Intern | Little Rock, AR | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Arkbluecross&job=694755e4-a27d-449a-8b1e-cf30affc220a&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
 | I 3 Corps | Software Engineering Internship | Huntsville, AL | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=I+3+Corps&job=9058d107-4b46-4433-b851-6d1e3d9f5c51&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job) |
 | RTX | Intern Summer 2027 -  Engineering - Agile Software Development - Onsite | East Hartford, CT | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=RTX&job=c29f7563-866d-43c9-9f79-efd3e165da7b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052) |
