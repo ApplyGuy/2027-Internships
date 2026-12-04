@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:25:07.547Z",
+  "updatedAt": "2026-12-04T02:40:06.200Z",
   "jobs": [
     {
       "id": "694755e4-a27d-449a-8b1e-cf30affc220a",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=694755e4-a27d-449a-8b1e-cf30affc220a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896"
+    },
+    {
+      "id": "c29f7563-866d-43c9-9f79-efd3e165da7b",
+      "company": "RTX",
+      "title": "Intern Summer 2027 -  Engineering - Agile Software Development - Onsite",
+      "category": "Software Engineering",
+      "location": "East Hartford, CT",
+      "season": "Summer 2027",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=c29f7563-866d-43c9-9f79-efd3e165da7b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052"
     },
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -216,6 +228,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Sonatype&job=f1a4505e-675e-4128-9fec-6c65a7a4d70d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"
+    },
+    {
+      "id": "7537d70b-fcee-4742-9e50-754719e466fe",
+      "company": "The Hartford",
+      "title": "Tech & Data Program Summer 2027 – Data Engineer Intern (Charlotte)",
+      "category": "Software Engineering",
+      "location": "Charlotte, NC",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=The+Hartford&job=7537d70b-fcee-4742-9e50-754719e466fe&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Charlotte-NC/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Charlotte-_R2626648-1"
     },
     {
       "id": "ba06ed18-8532-4353-b849-bfa3dd673dda",
