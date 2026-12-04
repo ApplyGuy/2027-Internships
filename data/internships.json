@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:40:02.440Z",
+  "updatedAt": "2026-12-04T20:50:04.439Z",
   "jobs": [
     {
       "id": "custom:amazon:0e78409334c6534d105c",
@@ -27,6 +27,18 @@
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896"
     },
     {
+      "id": "acd54c3e-b3e7-462b-9772-be24d8d546be",
+      "company": "Colorfuel",
+      "title": "Software Developer Intern",
+      "category": "Software Engineering",
+      "location": "Minneapolis, MN",
+      "season": "Not specified",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Colorfuel&job=acd54c3e-b3e7-462b-9772-be24d8d546be&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://colorfuel.bamboohr.com/careers/59"
+    },
+    {
       "id": "9058d107-4b46-4433-b851-6d1e3d9f5c51",
       "company": "I 3 Corps",
       "title": "Software Engineering Internship",
@@ -37,6 +49,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=I+3+Corps&job=9058d107-4b46-4433-b851-6d1e3d9f5c51&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job"
+    },
+    {
+      "id": "7dcf5da6-696c-463c-83c9-6776858f6c0d",
+      "company": "Ncr",
+      "title": "Software Engineer Intern  ",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Not specified",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Ncr&job=7dcf5da6-696c-463c-83c9-6776858f6c0d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ncr.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-2"
     },
     {
       "id": "274e8eec-463c-4998-b188-8625df6af94c",
@@ -685,6 +709,45 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Lnw&job=831ed650-2dc1-486a-9fd8-ab3e338a01a6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982"
+    },
+    {
+      "id": "custom:microsoft:745260beb2bb6c075545",
+      "company": "Microsoft",
+      "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "3d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
+      "applySupported": false
+    },
+    {
+      "id": "custom:microsoft:422cce84ab8a91a0d7ce",
+      "company": "Microsoft",
+      "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "3d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
+      "applySupported": false
+    },
+    {
+      "id": "custom:microsoft:108fa5e1c7f83fb391bf",
+      "company": "Microsoft",
+      "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "3d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+      "applySupported": false
     },
     {
       "id": "d4cfe9cb-43c6-4856-8e07-0f402759bae8",
@@ -2416,6 +2479,19 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
+      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
+      "company": "Microsoft",
+      "title": "Research Intern - AI Software Systems",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-18",
+      "age": "16d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "applySupported": false
+    },
+    {
       "id": "4736f928-b285-40bb-8347-dbbf40d22b97",
       "company": "Mom's Meals",
       "title": "Software Quality Assurance (QA) Intern",
@@ -2571,6 +2647,19 @@
       "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
+    },
+    {
+      "id": "custom:microsoft:3e0836a94e9ca282ffae",
+      "company": "Microsoft",
+      "title": "Research Intern - Firmware Security",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-17",
+      "age": "17d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -2933,6 +3022,19 @@
       "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Martinmarietta&job=50e90128-70fe-4b2e-a6df-864b641ac7b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
+    },
+    {
+      "id": "custom:microsoft:481b7f838d269ee17891",
+      "company": "Microsoft",
+      "title": "Research Intern - MSR Software-Hardware Co-design",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-13",
+      "age": "21d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+      "applySupported": false
     },
     {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
@@ -4039,6 +4141,19 @@
       "listingUrl": "https://job-boards.greenhouse.io/hearst/jobs/4466334009"
     },
     {
+      "id": "custom:microsoft:e3aa34d4cb5e7cf07496",
+      "company": "Microsoft",
+      "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-05",
+      "age": "29d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+      "applySupported": false
+    },
+    {
       "id": "f22dbe19-f9a4-4449-8735-308ab4d099f4",
       "company": "Nooks",
       "title": "Software Engineer, Intern",
@@ -4169,18 +4284,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Vizient&job=3005f74f-4f27-4523-9168-c8d6920e378c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://vizient.wd1.myworkdayjobs.com/vizient_careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R"
-    },
-    {
-      "id": "75c35577-4b5c-46a4-8c4a-91549aa8f6e4",
-      "company": "Palantir Technologies",
-      "title": "Software Engineer, Internship - Connectivity Platform and Product",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "season": "Not specified",
-      "posted": "2026-11-04",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=75c35577-4b5c-46a4-8c4a-91549aa8f6e4&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743"
     }
   ]
 }
