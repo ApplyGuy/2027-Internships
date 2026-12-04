@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:40:03.965Z",
+  "updatedAt": "2026-12-04T22:50:03.595Z",
   "jobs": [
     {
       "id": "custom:amazon:0e78409334c6534d105c",
@@ -2285,6 +2285,18 @@
       "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Megger&job=6eaa9613-bad5-40a6-9b58-0a2a019265f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://megger.wd3.myworkdayjobs.com/meggercareers/job/Dallas-United-States/Product-Manager-Intern_JR100870"
+    },
+    {
+      "id": "595dd77c-b497-4f59-b145-0d511f789e32",
+      "company": "Neogen",
+      "title": "Software or Firmware Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Oakdale, MN",
+      "season": "Not specified",
+      "posted": "2026-11-19",
+      "age": "15d",
+      "url": "https://applyguy.ai/jobs?company=Neogen&job=595dd77c-b497-4f59-b145-0d511f789e32&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale-MN/Software-or-Firmware-Engineer-Intern_REQ-11064"
     },
     {
       "id": "16b3380c-357a-4fd0-b627-4e991011ca77",
