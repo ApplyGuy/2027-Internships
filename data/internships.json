@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:40:02.245Z",
+  "updatedAt": "2026-12-04T03:50:03.032Z",
   "jobs": [
     {
       "id": "694755e4-a27d-449a-8b1e-cf30affc220a",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=694755e4-a27d-449a-8b1e-cf30affc220a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896"
+    },
+    {
+      "id": "274e8eec-463c-4998-b188-8625df6af94c",
+      "company": "REGENT",
+      "title": "Product Strategy Intern",
+      "category": "Product",
+      "location": "North Kingstown, RI",
+      "season": "Not specified",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=REGENT&job=274e8eec-463c-4998-b188-8625df6af94c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1"
     },
     {
       "id": "c29f7563-866d-43c9-9f79-efd3e165da7b",
@@ -1439,7 +1451,7 @@
       "posted": "2026-11-25",
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job"
+      "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job"
     },
     {
       "id": "dc19696a-4477-4d94-bc19-3eba30e6a86e",
