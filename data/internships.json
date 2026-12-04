@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:40:04.512Z",
+  "updatedAt": "2026-12-04T07:50:03.244Z",
   "jobs": [
     {
       "id": "custom:amazon:6a79e5ea2de37eec3407",
@@ -421,18 +421,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Minitab&job=0851f0a2-fd2a-488c-a134-8a981c92a02d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/minitab/jobs/8222281003"
-    },
-    {
-      "id": "7a0dc866-700c-46ab-b496-cf383482cd25",
-      "company": "Northrop Grumman",
-      "title": "2027 Intern Software Engineer",
-      "category": "Software Engineering",
-      "location": "Melbourne, FL",
-      "season": "2027",
-      "posted": "2026-12-02",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=7a0dc866-700c-46ab-b496-cf383482cd25&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255"
     },
     {
       "id": "8cf05574-d455-4167-ba3e-da389409e79d",
