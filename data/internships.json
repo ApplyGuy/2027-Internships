@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:40:02.197Z",
+  "updatedAt": "2026-12-04T09:50:01.374Z",
   "jobs": [
     {
       "id": "custom:amazon:6a79e5ea2de37eec3407",
@@ -4217,30 +4217,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Figma&job=9ddac4a0-e1f9-42bc-b9ac-a50ee4111848&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004"
-    },
-    {
-      "id": "e37ae627-3b67-4309-84fd-1e83b65d0cd4",
-      "company": "Gd Ais",
-      "title": "SW Engineering Intern (Port Orchard)",
-      "category": "Software Engineering",
-      "location": "Port Orchard, WA",
-      "season": "Not specified",
-      "posted": "2026-11-04",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=e37ae627-3b67-4309-84fd-1e83b65d0cd4&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/78349/sw-engineering-intern-%28port-orchard%29/job"
-    },
-    {
-      "id": "da9b69ca-c393-446d-8b6f-aa115b6d06c9",
-      "company": "General Dynamics Mission Systems",
-      "title": "SW Engineering Intern (Port Orchard)",
-      "category": "Software Engineering",
-      "location": "Port Orchard, WA",
-      "season": "Not specified",
-      "posted": "2026-11-04",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=da9b69ca-c393-446d-8b6f-aa115b6d06c9&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/78349/sw-engineering-intern-%28port-orchard%29/job"
     },
     {
       "id": "75c35577-4b5c-46a4-8c4a-91549aa8f6e4",
