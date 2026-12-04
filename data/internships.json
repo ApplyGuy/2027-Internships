@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:40:02.401Z",
+  "updatedAt": "2026-12-04T14:50:02.484Z",
   "jobs": [
     {
       "id": "custom:amazon:6a79e5ea2de37eec3407",
@@ -1707,18 +1707,6 @@
       "listingUrl": "https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7"
     },
     {
-      "id": "7b335245-f0b2-4e73-b71b-d500fd4c4943",
-      "company": "gianteagle",
-      "title": "Front End Lead Trainee",
-      "category": "Software Engineering",
-      "location": "Front End Lead Trainee",
-      "season": "Not specified",
-      "posted": "2026-11-23",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=gianteagle&job=7b335245-f0b2-4e73-b71b-d500fd4c4943&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/6504---Sawmill---Market-District/Front-End-Lead-Trainee_397923-1"
-    },
-    {
       "id": "d987a745-e6d5-4162-89e4-3cc0ae415735",
       "company": "Illumio",
       "title": "Product Manager Intern",
@@ -1765,18 +1753,6 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Itw&job=25dc0900-ddc3-435a-a3f5-d0b2d8551c3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356"
-    },
-    {
-      "id": "f0b6c22e-a6fe-441a-a2d7-070aae4e639a",
-      "company": "Motorolasolutions",
-      "title": "Mission Critical Networks Software Engineer - Summer 2027 Internship",
-      "category": "Software Engineering",
-      "location": "Schaumburg, IL",
-      "season": "Summer 2027",
-      "posted": "2026-11-23",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=f0b6c22e-a6fe-441a-a2d7-070aae4e639a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631"
     },
     {
       "id": "4c67aba7-c5aa-45d3-bba7-130b73ce7121",
@@ -1909,6 +1885,18 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=d0809bff-c76f-4a7b-aa2e-e03ce20cb869&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210"
+    },
+    {
+      "id": "515e1176-2fab-4c7a-ad4f-cde5d0b2d469",
+      "company": "gianteagle",
+      "title": "Front End Lead Trainee",
+      "category": "Software Engineering",
+      "location": "Front End Lead Trainee",
+      "season": "Not specified",
+      "posted": "2026-11-21",
+      "age": "13d",
+      "url": "https://applyguy.ai/jobs?company=gianteagle&job=515e1176-2fab-4c7a-ad4f-cde5d0b2d469&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/5830---Beachwood---Supermarket/Front-End-Lead-Trainee_397905"
     },
     {
       "id": "c056117c-c6f6-489f-9f28-bbd30e4c95e0",
