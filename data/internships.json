@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:30:07.612Z",
+  "updatedAt": "2026-12-04T17:40:03.973Z",
   "jobs": [
     {
       "id": "custom:amazon:6a79e5ea2de37eec3407",
@@ -61,6 +61,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=RTX&job=c29f7563-866d-43c9-9f79-efd3e165da7b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052"
+    },
+    {
+      "id": "b5556b0a-8e41-43b9-b2b9-9a18603d488b",
+      "company": "The Hartford",
+      "title": "Tech & Data Program Summer 2027 - Data Engineer Intern (Chicago)",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=The+Hartford&job=b5556b0a-8e41-43b9-b2b9-9a18603d488b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Chicago-IL/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Chicago-_R2626650-1"
     },
     {
       "id": "8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd",
@@ -1801,30 +1813,6 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Rockwellautomation&job=441a80ce-e2e4-406e-b377-acdb9ee652ec&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1"
-    },
-    {
-      "id": "7c47180c-8757-422f-a55f-44c3a549260a",
-      "company": "Saabusa",
-      "title": "Software Engineer Co-Op (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "East Syracuse, NY",
-      "season": "Summer 2027",
-      "posted": "2026-11-23",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Saabusa&job=7c47180c-8757-422f-a55f-44c3a549260a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer-Co-Op--Summer-2027-_R-03264-1"
-    },
-    {
-      "id": "0304e789-bdfd-4b9f-a0c3-7001106129c7",
-      "company": "Saabusa",
-      "title": "Software Engineering Co-Op (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "East Syracuse, NY",
-      "season": "Summer 2027",
-      "posted": "2026-11-23",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Saabusa&job=0304e789-bdfd-4b9f-a0c3-7001106129c7&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1"
     },
     {
       "id": "796a5ea2-5822-4188-81c1-81c9a805510f",
