@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:20:17.717Z",
+  "updatedAt": "2026-12-04T16:30:11.603Z",
   "jobs": [
     {
       "id": "custom:amazon:6a79e5ea2de37eec3407",
@@ -25,6 +25,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=694755e4-a27d-449a-8b1e-cf30affc220a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896"
+    },
+    {
+      "id": "9058d107-4b46-4433-b851-6d1e3d9f5c51",
+      "company": "I 3 Corps",
+      "title": "Software Engineering Internship",
+      "category": "Software Engineering",
+      "location": "Huntsville, AL",
+      "season": "Not specified",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=I+3+Corps&job=9058d107-4b46-4433-b851-6d1e3d9f5c51&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job"
     },
     {
       "id": "274e8eec-463c-4998-b188-8625df6af94c",
