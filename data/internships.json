@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:40:04.639Z",
+  "updatedAt": "2026-12-05T17:50:05.297Z",
   "jobs": [
     {
       "id": "4db6e7df-c80e-4680-8086-081ae0e3d171",
@@ -880,19 +880,6 @@
       "applySupported": false
     },
     {
-      "id": "custom:microsoft:422cce84ab8a91a0d7ce",
-      "company": "Microsoft",
-      "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-01",
-      "age": "4d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-      "applySupported": false
-    },
-    {
       "id": "custom:microsoft:108fa5e1c7f83fb391bf",
       "company": "Microsoft",
       "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
@@ -903,6 +890,19 @@
       "age": "4d",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
       "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+      "applySupported": false
+    },
+    {
+      "id": "custom:microsoft:422cce84ab8a91a0d7ce",
+      "company": "Microsoft",
+      "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-01",
+      "age": "4d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
       "applySupported": false
     },
     {
