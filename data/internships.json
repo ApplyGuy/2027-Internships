@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:10:06.081Z",
+  "updatedAt": "2026-12-05T00:25:07.861Z",
   "jobs": [
     {
       "id": "custom:amazon:0e78409334c6534d105c",
@@ -1120,6 +1120,18 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=d8083bd7-289e-48a2-92a1-66182eef8752&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965"
+    },
+    {
+      "id": "27334154-c32c-4715-a665-c6da70aae4c5",
+      "company": "Walmart",
+      "title": "Summer 2027 Intern:: Software Engineer II",
+      "category": "Software Engineering",
+      "location": "(USA) ISD Office",
+      "season": "Summer 2027",
+      "posted": "2026-11-30",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Walmart&job=27334154-c32c-4715-a665-c6da70aae4c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1"
     },
     {
       "id": "83733e59-a4e4-4436-ab13-f4305d3f16ee",
@@ -4127,19 +4139,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Hearst&job=e00892ee-49a3-4b26-b514-4d6eeb59f1d3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/hearst/jobs/4466334009"
-    },
-    {
-      "id": "custom:microsoft:e3aa34d4cb5e7cf07496",
-      "company": "Microsoft",
-      "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-05",
-      "age": "30d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-      "applySupported": false
     },
     {
       "id": "fd008fba-c81c-4b0c-a451-05f766f37b0c",
