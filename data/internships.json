@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-06T09:10:02.934Z",
+  "updatedAt": "2026-12-06T09:20:08.941Z",
   "jobs": [
+    {
+      "id": "4486cf36-37bb-4b24-9d31-06a44dcd27eb",
+      "company": "Rockwellautomation",
+      "title": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
+      "category": "Software Engineering",
+      "location": "United States of America Mayfield Heights",
+      "season": "2027",
+      "posted": "2026-12-06",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Rockwellautomation&job=4486cf36-37bb-4b24-9d31-06a44dcd27eb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1"
+    },
     {
       "id": "4db6e7df-c80e-4680-8086-081ae0e3d171",
       "company": "Cranecompany",
