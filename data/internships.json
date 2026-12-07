@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-07T17:40:04.494Z",
+  "updatedAt": "2026-12-07T17:50:07.225Z",
   "jobs": [
+    {
+      "id": "120b1b2c-5713-4d5a-81b3-06845edcca7a",
+      "company": "Ally",
+      "title": "Summer 2027 Internship – Technology – Software Engineering",
+      "category": "Software Engineering",
+      "location": "Charlotte, NC",
+      "season": "Summer 2027",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Ally&job=120b1b2c-5713-4d5a-81b3-06845edcca7a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501"
+    },
     {
       "id": "d29c4b6f-84ae-4b4f-a64b-b2a8ba880800",
       "company": "Oclc",
