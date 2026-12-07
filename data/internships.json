@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:40:03.765Z",
+  "updatedAt": "2026-12-07T11:50:03.641Z",
   "jobs": [
     {
       "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
@@ -314,18 +314,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=TerraPower+LLC.&job=fa0c1189-c538-47e8-bccd-57d0e396c338&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"
-    },
-    {
-      "id": "b5556b0a-8e41-43b9-b2b9-9a18603d488b",
-      "company": "The Hartford",
-      "title": "Tech & Data Program Summer 2027 - Data Engineer Intern (Chicago)",
-      "category": "Software Engineering",
-      "location": "Chicago, IL",
-      "season": "Summer 2027",
-      "posted": "2026-12-04",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=The+Hartford&job=b5556b0a-8e41-43b9-b2b9-9a18603d488b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Chicago-IL/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Chicago-_R2626650-1"
     },
     {
       "id": "e0f906bb-c625-4bed-a8aa-9b808bc7291a",
