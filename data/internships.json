@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-07T19:35:06.232Z",
+  "updatedAt": "2026-12-07T19:40:03.024Z",
   "jobs": [
+    {
+      "id": "a07febee-5a42-45ee-8e88-adec2502be8d",
+      "company": "Aero",
+      "title": "2027 Cloud Solutions Engineer / Site Reliability Grad Intern",
+      "category": "Software Engineering",
+      "location": "El Segundo, CA",
+      "season": "2027",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Aero&job=a07febee-5a42-45ee-8e88-adec2502be8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Grad-Intern_R017397"
+    },
     {
       "id": "120b1b2c-5713-4d5a-81b3-06845edcca7a",
       "company": "Ally",
@@ -12,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Ally&job=120b1b2c-5713-4d5a-81b3-06845edcca7a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501"
+    },
+    {
+      "id": "e1919feb-4253-4281-891e-629030438bae",
+      "company": "Asml",
+      "title": "Internship/Co-op: Data Engineer",
+      "category": "Software Engineering",
+      "location": "San Diego, CA",
+      "season": "Co-op",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Asml&job=e1919feb-4253-4281-891e-629030438bae&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239"
     },
     {
       "id": "d29c4b6f-84ae-4b4f-a64b-b2a8ba880800",
