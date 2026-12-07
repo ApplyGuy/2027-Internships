@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:30:10.382Z",
+  "updatedAt": "2026-12-07T09:40:04.906Z",
   "jobs": [
     {
       "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
@@ -25,6 +25,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=RTX&job=64b217d9-2a0c-4944-9722-b2b336fdef26&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
+    },
+    {
+      "id": "529db883-a036-4876-ae83-1bd0e6289cf9",
+      "company": "U.S. Bank",
+      "title": "Mainframe Software Engineer Apprentice",
+      "category": "Software Engineering",
+      "location": "Hopkins, MN",
+      "season": "Apprenticeship",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=529db883-a036-4876-ae83-1bd0e6289cf9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168"
     },
     {
       "id": "4486cf36-37bb-4b24-9d31-06a44dcd27eb",
