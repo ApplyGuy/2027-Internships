@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-07T03:05:17.645Z",
+  "updatedAt": "2026-12-07T03:10:12.664Z",
   "jobs": [
+    {
+      "id": "64b217d9-2a0c-4944-9722-b2b336fdef26",
+      "company": "RTX",
+      "title": "Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote",
+      "category": "Software Engineering",
+      "location": "EAST HARTFORD ETC 400 Main St BLDG ETC, CT",
+      "season": "Summer 2027",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=64b217d9-2a0c-4944-9722-b2b336fdef26&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
+    },
     {
       "id": "4486cf36-37bb-4b24-9d31-06a44dcd27eb",
       "company": "Rockwellautomation",
