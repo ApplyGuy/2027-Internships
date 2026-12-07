@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:00:09.536Z",
+  "updatedAt": "2026-12-07T15:10:01.935Z",
   "jobs": [
     {
       "id": "64b217d9-2a0c-4944-9722-b2b336fdef26",
@@ -1141,18 +1141,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=8f8de6c0-a2d2-4e3d-9680-60e6304ae1b1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
-    },
-    {
-      "id": "945d02f6-1510-448a-bc8e-913b47620bb9",
-      "company": "RTX",
-      "title": "Software Development Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "Tewksbury, MA",
-      "season": "Summer 2027",
-      "posted": "2026-11-30",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=945d02f6-1510-448a-bc8e-913b47620bb9&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492"
     },
     {
       "id": "49938ba7-a3cd-4fb3-a164-33286ae49680",
