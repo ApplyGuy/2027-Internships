@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:20:03.740Z",
+  "updatedAt": "2026-12-07T23:30:06.871Z",
   "jobs": [
     {
       "id": "a07febee-5a42-45ee-8e88-adec2502be8d",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Aero&job=a07febee-5a42-45ee-8e88-adec2502be8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Grad-Intern_R017397"
+    },
+    {
+      "id": "8ff977b8-d8da-4d69-b68c-f71c640a3ef5",
+      "company": "Aireon",
+      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
+      "category": "Product",
+      "location": "McLean, VA",
+      "season": "Summer 2027",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Aireon&job=8ff977b8-d8da-4d69-b68c-f71c640a3ef5&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-aireon.icims.com/jobs/5358/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
       "id": "120b1b2c-5713-4d5a-81b3-06845edcca7a",
@@ -36,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Asml&job=e1919feb-4253-4281-891e-629030438bae&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239"
+    },
+    {
+      "id": "bd35bbc0-2835-48f4-9a52-670f337d9610",
+      "company": "CodeRabbit",
+      "title": "Software Engineer - Intern",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=CodeRabbit&job=bd35bbc0-2835-48f4-9a52-670f337d9610&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a"
     },
     {
       "id": "53da5b91-270e-44f9-a3af-fa3ddb79d49c",
