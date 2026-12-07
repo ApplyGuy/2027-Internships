@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:40:04.710Z",
+  "updatedAt": "2026-12-07T22:50:04.337Z",
   "jobs": [
     {
       "id": "a07febee-5a42-45ee-8e88-adec2502be8d",
@@ -72,6 +72,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"
+    },
+    {
+      "id": "dabd87d4-97b6-4ba8-9260-1b3636286ab2",
+      "company": "Iridium Communications Inc.",
+      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
+      "category": "Product",
+      "location": "McLean, VA",
+      "season": "Summer 2027",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
       "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
@@ -326,18 +338,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=I+3+Corps&job=9058d107-4b46-4433-b851-6d1e3d9f5c51&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job"
-    },
-    {
-      "id": "df66b537-0431-484f-ab2c-728150892424",
-      "company": "Ncr",
-      "title": "Software Engineer Intern  ",
-      "category": "Software Engineering",
-      "location": "Atlanta, GA",
-      "season": "Not specified",
-      "posted": "2026-12-04",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Ncr&job=df66b537-0431-484f-ab2c-728150892424&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3"
     },
     {
       "id": "5affe960-6a59-417b-8e48-01e923b3c743",
