@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:10:06.157Z",
+  "updatedAt": "2026-12-08T18:25:10.338Z",
   "jobs": [
     {
       "id": "29b512fb-1217-451f-85e5-bd697ff86a35",
@@ -2487,6 +2487,18 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Sec&job=0ea0e2d4-3ad1-4e0f-884b-64f9f1bbb9d0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022"
+    },
+    {
+      "id": "e91b74a7-d737-413b-98e3-66fcb13811bf",
+      "company": "Symbotic",
+      "title": "Intern- Software Engineer, Front-End",
+      "category": "Software Engineering",
+      "location": "USA Austin, TX",
+      "season": "Not specified",
+      "posted": "2026-11-20",
+      "age": "18d",
+      "url": "https://applyguy.ai/jobs?company=Symbotic&job=e91b74a7-d737-413b-98e3-66fcb13811bf&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1"
     },
     {
       "id": "d27aafad-cd5f-4ad3-969b-05b946ac8814",
