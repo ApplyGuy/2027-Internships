@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:50:03.865Z",
+  "updatedAt": "2026-12-08T23:00:09.548Z",
   "jobs": [
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
@@ -109,6 +109,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=c94e2a5e-576d-45cb-abb3-bcd61e68c301&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704"
+    },
+    {
+      "id": "d34437ca-31f3-41d2-abd5-9e078549d349",
+      "company": "Mercury",
+      "title": "Software Engineering Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "season": "Summer 2027",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Mercury&job=d34437ca-31f3-41d2-abd5-9e078549d349&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
     },
     {
       "id": "29b512fb-1217-451f-85e5-bd697ff86a35",
