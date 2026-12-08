@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:10:03.845Z",
+  "updatedAt": "2026-12-08T21:20:10.557Z",
   "jobs": [
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
@@ -109,6 +109,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=9e99c7ed-f80b-4036-beaf-72007da5d601&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
+    },
+    {
+      "id": "e1d6d0d5-7ba5-4152-9d31-015917def2bb",
+      "company": "Trimble",
+      "title": "Software Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Dayton, OH",
+      "season": "Not specified",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Trimble&job=e1d6d0d5-7ba5-4152-9d31-015917def2bb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745"
     },
     {
       "id": "6890eb6f-ea6e-416f-84f6-0d349b652639",
@@ -277,19 +289,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
@@ -2969,31 +2968,6 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
-      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Software Systems",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "20d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "applySupported": false
-    },
-    {
-      "id": "4736f928-b285-40bb-8347-dbbf40d22b97",
-      "company": "Mom's Meals",
-      "title": "Software Quality Assurance (QA) Intern",
-      "category": "Software Engineering",
-      "location": "Ankeny, IA",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=Mom%27s+Meals&job=4736f928-b285-40bb-8347-dbbf40d22b97&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/momsmeals/77331b7f-4efc-488d-a6af-584788e3d1b0"
-    },
-    {
       "id": "998a9c04-c407-4353-a8f5-13548afc5b21",
       "company": "Mytra",
       "title": "Software Engineer Intern",
@@ -3125,19 +3099,6 @@
       "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
-    },
-    {
-      "id": "custom:microsoft:3e0836a94e9ca282ffae",
-      "company": "Microsoft",
-      "title": "Research Intern - Firmware Security",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-17",
-      "age": "21d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -3500,19 +3461,6 @@
       "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Martinmarietta&job=50e90128-70fe-4b2e-a6df-864b641ac7b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
-    },
-    {
-      "id": "custom:microsoft:481b7f838d269ee17891",
-      "company": "Microsoft",
-      "title": "Research Intern - MSR Software-Hardware Co-design",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-13",
-      "age": "25d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "applySupported": false
     },
     {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
@@ -3885,6 +3833,18 @@
       "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Rockwellautomation&job=1fcb9053-cd55-40a8-b192-059151de0117&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1"
+    },
+    {
+      "id": "b0a273a0-91eb-478b-a4b2-358ff5323658",
+      "company": "RTX",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Cedar Rapids, IA",
+      "season": "Summer 2027",
+      "posted": "2026-11-11",
+      "age": "27d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=b0a273a0-91eb-478b-a4b2-358ff5323658&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055"
     },
     {
       "id": "63a86ed7-0a2e-4087-8907-e4f29f30c4a3",
