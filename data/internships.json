@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-08T16:30:05.012Z",
+  "updatedAt": "2026-12-08T16:40:02.551Z",
   "jobs": [
+    {
+      "id": "3db503ed-52b9-4927-80b2-25a234d1cd4f",
+      "company": "NVIDIA",
+      "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
+      "category": "Product",
+      "location": "Santa Clara, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=3db503ed-52b9-4927-80b2-25a234d1cd4f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334"
+    },
     {
       "id": "2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c",
       "company": "NVIDIA",
@@ -12,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440"
+    },
+    {
+      "id": "21e15db4-bf42-4a1d-a8c1-d6b346f90cb4",
+      "company": "Oclc",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Dublin, OH",
+      "season": "Not specified",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Oclc&job=21e15db4-bf42-4a1d-a8c1-d6b346f90cb4&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996"
     },
     {
       "id": "2f929e04-aefb-4bf2-be67-49d57250d901",
@@ -192,18 +216,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Nebo&job=d9a201f3-9bb3-4d63-9a11-6c488d01b235&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://neboagency.applytojob.com/apply/LjpaOqetOU"
-    },
-    {
-      "id": "e2c85e90-f3ba-4509-9d09-f6fd187b3585",
-      "company": "Oclc",
-      "title": "Software Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Dublin, OH",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Oclc&job=e2c85e90-f3ba-4509-9d09-f6fd187b3585&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989"
     },
     {
       "id": "2a14fc7b-b235-4e91-a769-9b2fd4409f8d",
