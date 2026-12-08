@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:50:21.452Z",
+  "updatedAt": "2026-12-08T19:05:09.657Z",
   "jobs": [
     {
       "id": "29b512fb-1217-451f-85e5-bd697ff86a35",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=9e99c7ed-f80b-4036-beaf-72007da5d601&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
+    },
+    {
+      "id": "6890eb6f-ea6e-416f-84f6-0d349b652639",
+      "company": "Uhaul",
+      "title": "Software Development Spring Internship",
+      "category": "Software Engineering",
+      "location": "Phoenix, AZ",
+      "season": "Spring",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Uhaul&job=6890eb6f-ea6e-416f-84f6-0d349b652639&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uhaul.wd1.myworkdayjobs.com/uhauljobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023"
     },
     {
       "id": "5dbd8b6c-2998-464c-83d5-0837f254f2cd",
@@ -4217,18 +4229,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Pivotal&job=31ead8d0-1098-4d0f-88ab-75a47a689733&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4"
-    },
-    {
-      "id": "7b4c8573-eb05-458a-9c10-410c3456a4ad",
-      "company": "Uhaul",
-      "title": "Software Development Spring Internship",
-      "category": "Software Engineering",
-      "location": "Phoenix, AZ",
-      "season": "Spring",
-      "posted": "2026-11-09",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Uhaul&job=7b4c8573-eb05-458a-9c10-410c3456a4ad&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://uhaul.wd1.myworkdayjobs.com/uhauljobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R259167"
     },
     {
       "id": "00f1ff2b-611d-40d5-a78e-1ba49f3fb7ce",
