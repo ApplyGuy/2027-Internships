@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:20:04.069Z",
+  "updatedAt": "2026-12-08T22:30:04.225Z",
   "jobs": [
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
@@ -85,6 +85,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Jbtm&job=48d0b977-c59e-436a-a79d-e72f09f896fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"
+    },
+    {
+      "id": "c94e2a5e-576d-45cb-abb3-bcd61e68c301",
+      "company": "Leidos",
+      "title": "Data Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Fort Belvoir, VA",
+      "season": "Not specified",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Leidos&job=c94e2a5e-576d-45cb-abb3-bcd61e68c301&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704"
     },
     {
       "id": "29b512fb-1217-451f-85e5-bd697ff86a35",
@@ -914,18 +926,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Lifetime&job=65507964-facf-41a0-8a25-3b3389c35c74&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180"
-    },
-    {
-      "id": "b1b437dd-4faf-464c-a129-4908a535b079",
-      "company": "Manulife",
-      "title": "Spring Co-op 2027 - Software Engineering, Security & Operations",
-      "category": "Software Engineering",
-      "location": "Boston, MA",
-      "season": "Spring",
-      "posted": "2026-12-03",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=Manulife&job=b1b437dd-4faf-464c-a129-4908a535b079&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1"
     },
     {
       "id": "afcebef8-7a14-4d99-9e4e-72974d2690ce",
