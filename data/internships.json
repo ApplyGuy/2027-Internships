@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-08T04:30:06.432Z",
+  "updatedAt": "2026-12-08T04:40:01.927Z",
   "jobs": [
+    {
+      "id": "7237b015-11c9-4039-8ed9-328de37f6359",
+      "company": "NVIDIA",
+      "title": "Product Management MBA Intern, Nemotron - Summer 2027",
+      "category": "Product",
+      "location": "Santa Clara, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=7237b015-11c9-4039-8ed9-328de37f6359&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440"
+    },
     {
       "id": "9e99c7ed-f80b-4036-beaf-72007da5d601",
       "company": "Smartsheet Job Ads",
