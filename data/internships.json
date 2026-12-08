@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:50:08.094Z",
+  "updatedAt": "2026-12-08T22:02:56.645Z",
   "jobs": [
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
@@ -39,6 +39,18 @@
       "listingUrl": "https://ats.rippling.com/fieldpulse/jobs/b51c77e1-3904-493b-b23f-cbe84f3bc01e"
     },
     {
+      "id": "cc08a2f1-7f3e-457d-bbbc-7e33c7dbdff0",
+      "company": "Geico",
+      "title": "TDP Software and AI Internship",
+      "category": "Software Engineering",
+      "location": "Bethesda, MD",
+      "season": "Not specified",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Geico&job=cc08a2f1-7f3e-457d-bbbc-7e33c7dbdff0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://geico.wd1.myworkdayjobs.com/external/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024"
+    },
+    {
       "id": "1ff8bcb9-96ed-4a14-b82d-0a96c2966bbf",
       "company": "Innovative Defense Technologies",
       "title": "AI Software Engineer Intern - JobID-0364",
@@ -61,6 +73,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Innovative+Defense+Technologies&job=b94942b0-cf62-42fa-be13-18cb6a79fc0a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://idtus.pinpointhq.com/jobs/630417"
+    },
+    {
+      "id": "48d0b977-c59e-436a-a79d-e72f09f896fb",
+      "company": "Jbtm",
+      "title": "Software/Controls Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Sandusky, OH",
+      "season": "Not specified",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Jbtm&job=48d0b977-c59e-436a-a79d-e72f09f896fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"
     },
     {
       "id": "29b512fb-1217-451f-85e5-bd697ff86a35",
@@ -2040,7 +2064,7 @@
       "posted": "2026-11-25",
       "age": "13d",
       "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job"
+      "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job"
     },
     {
       "id": "dc19696a-4477-4d94-bc19-3eba30e6a86e",
