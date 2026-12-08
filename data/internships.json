@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:40:04.230Z",
+  "updatedAt": "2026-12-08T22:50:03.865Z",
   "jobs": [
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
@@ -49,6 +49,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Geico&job=cc08a2f1-7f3e-457d-bbbc-7e33c7dbdff0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://geico.wd1.myworkdayjobs.com/external/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024"
+    },
+    {
+      "id": "84e4002c-533b-4d83-aca4-118f19e21a9d",
+      "company": "HRL Laboratories",
+      "title": "GNC Embedded Software Engineer Co-Op/Intern",
+      "category": "Software Engineering",
+      "location": "Malibu, CA",
+      "season": "Co-op",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=HRL+Laboratories&job=84e4002c-533b-4d83-aca4-118f19e21a9d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"
     },
     {
       "id": "1ff8bcb9-96ed-4a14-b82d-0a96c2966bbf",
@@ -169,6 +181,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=9e99c7ed-f80b-4036-beaf-72007da5d601&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
+    },
+    {
+      "id": "91a34f80-e0a5-4c7c-8ad5-5f2cd1ec73b2",
+      "company": "The American Housing Corporation",
+      "title": "Software Engineering Internship (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Austin, TX",
+      "season": "Summer 2027",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=The+American+Housing+Corporation&job=91a34f80-e0a5-4c7c-8ad5-5f2cd1ec73b2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b"
     },
     {
       "id": "e1d6d0d5-7ba5-4152-9d31-015917def2bb",
