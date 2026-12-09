@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:30:09.109Z",
+  "updatedAt": "2026-12-09T16:40:02.018Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -1273,18 +1273,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=GoFundMe&job=0fc7d53c-577c-49dd-a8ef-ccc0ff62ebf3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/gofundme/jobs/8438752"
-    },
-    {
-      "id": "d00286a1-a1ba-432b-b84e-7e01d36c802f",
-      "company": "Leidos",
-      "title": "Aviation Software Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Huntsville, AL",
-      "season": "Not specified",
-      "posted": "2026-12-02",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Leidos&job=d00286a1-a1ba-432b-b84e-7e01d36c802f&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1"
     },
     {
       "id": "0851f0a2-fd2a-488c-a134-8a981c92a02d",
