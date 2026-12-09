@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-09T01:35:09.604Z",
+  "updatedAt": "2026-12-09T01:40:15.724Z",
   "jobs": [
+    {
+      "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
+      "company": "Aero",
+      "title": "2027 Data Engineer Undergrad Intern",
+      "category": "Software Engineering",
+      "location": "Chantilly, VA",
+      "season": "2027",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Aero&job=3e85066d-373b-4367-ba18-ca05f61493b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396"
+    },
     {
       "id": "f087ed45-d193-4ab7-ac94-2b673dcbe8aa",
       "company": "Tmobile",
@@ -301,6 +313,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Viavisolutions&job=5dbd8b6c-2998-464c-83d5-0837f254f2cd&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464"
+    },
+    {
+      "id": "0937b856-9761-485a-a88b-a870fc26e677",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "category": "Software Engineering",
+      "location": "Mountain View, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-08",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Waymo&job=0937b856-9761-485a-a88b-a870fc26e677&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
     },
     {
       "id": "6d52bcd0-cd66-4ad7-ad10-560ef95e250b",
