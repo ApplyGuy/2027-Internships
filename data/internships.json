@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:40:03.629Z",
+  "updatedAt": "2026-12-09T05:50:05.430Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -36,18 +36,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=f087ed45-d193-4ab7-ac94-2b673dcbe8aa&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602"
-    },
-    {
-      "id": "b07d54dc-c9af-4459-8737-046afe98793f",
-      "company": "Tmobile",
-      "title": "Summer 2027 Software Engineering Internship",
-      "category": "Software Engineering",
-      "location": "Atlanta, GA",
-      "season": "Summer 2027",
-      "posted": "2026-12-09",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=b07d54dc-c9af-4459-8737-046afe98793f&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978"
     },
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
@@ -301,6 +289,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=The+American+Housing+Corporation&job=91a34f80-e0a5-4c7c-8ad5-5f2cd1ec73b2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b"
+    },
+    {
+      "id": "b07d54dc-c9af-4459-8737-046afe98793f",
+      "company": "Tmobile",
+      "title": "Summer 2027 Software Engineering Internship",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Summer 2027",
+      "posted": "2026-12-08",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=b07d54dc-c9af-4459-8737-046afe98793f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978"
     },
     {
       "id": "26f469ae-29b3-49f4-b587-b7eb0b759ef6",
@@ -1166,18 +1166,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Sonatype&job=f1a4505e-675e-4128-9fec-6c65a7a4d70d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"
-    },
-    {
-      "id": "7537d70b-fcee-4742-9e50-754719e466fe",
-      "company": "The Hartford",
-      "title": "Tech & Data Program Summer 2027 – Data Engineer Intern (Charlotte)",
-      "category": "Software Engineering",
-      "location": "Charlotte, NC",
-      "season": "Summer 2027",
-      "posted": "2026-12-03",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=The+Hartford&job=7537d70b-fcee-4742-9e50-754719e466fe&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Charlotte-NC/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Charlotte-_R2626648-1"
     },
     {
       "id": "628a0a59-d0d6-4a7c-8ac7-34b8645622b5",
