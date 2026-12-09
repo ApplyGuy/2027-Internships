@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:35:05.860Z",
+  "updatedAt": "2026-12-09T19:40:07.205Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Aero&job=3e85066d-373b-4367-ba18-ca05f61493b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396"
+    },
+    {
+      "id": "2615a03d-f31a-4c62-b858-7b0cf6e265d3",
+      "company": "Asml",
+      "title": "Internship - DevOps AI Engineer",
+      "category": "Software Engineering",
+      "location": "Wilton, CT",
+      "season": "Not specified",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Asml&job=2615a03d-f31a-4c62-b858-7b0cf6e265d3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311"
     },
     {
       "id": "df560867-4394-4a10-b1ee-5e6663d4d74c",
@@ -1407,18 +1419,6 @@
       "listingUrl": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200"
     },
     {
-      "id": "04dd3c7f-22aa-412e-b231-4d521e396d8c",
-      "company": "Caresource",
-      "title": "2027 Summer Internship Program - Software Engineer",
-      "category": "Software Engineering",
-      "location": "Remote, U.S.",
-      "season": "Summer 2027",
-      "posted": "2026-12-01",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Caresource&job=04dd3c7f-22aa-412e-b231-4d521e396d8c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137"
-    },
-    {
       "id": "00f5168b-6cea-4868-b9a9-8ff679d97091",
       "company": "ENFOS, Inc.",
       "title": "Software Engineer Intern (Summer 2027)",
@@ -2281,6 +2281,18 @@
       "age": "15d",
       "url": "https://applyguy.ai/jobs?company=SharkNinja&job=b94005fd-b511-4238-9f85-003b6795f43e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006"
+    },
+    {
+      "id": "586e5b04-6071-4139-a32d-31e8bd4cdad8",
+      "company": "Aero",
+      "title": "2027 Machine Learning Engineer Undergrad Intern",
+      "category": "Software Engineering",
+      "location": "El Segundo, CA",
+      "season": "2027",
+      "posted": "2026-11-23",
+      "age": "16d",
+      "url": "https://applyguy.ai/jobs?company=Aero&job=586e5b04-6071-4139-a32d-31e8bd4cdad8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineer-Undergrad-Intern_R016667"
     },
     {
       "id": "4c84f770-b25b-45e5-8071-51d46797761e",
