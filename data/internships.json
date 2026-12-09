@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:40:05.195Z",
+  "updatedAt": "2026-12-09T09:50:04.343Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -4271,30 +4271,6 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/79755/sw-engineering-intern-%28summer-2027%29/job"
     },
     {
-      "id": "4b9a7bb7-30e5-430c-81c5-0ce6c8f8e04b",
-      "company": "Gd Ais",
-      "title": "Full-Stack Application Development Intern, Summer 2027",
-      "category": "Software Engineering",
-      "location": "Scottsdale, AZ",
-      "season": "Summer 2027",
-      "posted": "2026-11-09",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=4b9a7bb7-30e5-430c-81c5-0ce6c8f8e04b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job"
-    },
-    {
-      "id": "50c86293-3b3c-453a-8ef3-b241a1465ed1",
-      "company": "Gd Ais",
-      "title": "Full-Stack Software Engineering Intern, Summer 2027",
-      "category": "Software Engineering",
-      "location": "Scottsdale, AZ",
-      "season": "Summer 2027",
-      "posted": "2026-11-09",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=50c86293-3b3c-453a-8ef3-b241a1465ed1&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job"
-    },
-    {
       "id": "3fd4f12e-1715-40d4-9c0f-e1d6a7edd0c0",
       "company": "General Dynamics Mission Systems",
       "title": "Ontology Data Analysis and Validation Intern, Summer 2027",
@@ -4329,30 +4305,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=ed5d1947-dda6-4848-9271-4ecb51c85109&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/79755/sw-engineering-intern-%28summer-2027%29/job"
-    },
-    {
-      "id": "ba07f06e-5cd8-49d2-adcd-e7c330d37e2a",
-      "company": "General Dynamics Mission Systems",
-      "title": "Full-Stack Application Development Intern, Summer 2027",
-      "category": "Software Engineering",
-      "location": "Scottsdale, AZ",
-      "season": "Summer 2027",
-      "posted": "2026-11-09",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=ba07f06e-5cd8-49d2-adcd-e7c330d37e2a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job"
-    },
-    {
-      "id": "e34572ee-5c53-492a-82e3-46f30424f808",
-      "company": "General Dynamics Mission Systems",
-      "title": "Full-Stack Software Engineering Intern, Summer 2027",
-      "category": "Software Engineering",
-      "location": "Scottsdale, AZ",
-      "season": "Summer 2027",
-      "posted": "2026-11-09",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=e34572ee-5c53-492a-82e3-46f30424f808&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job"
     },
     {
       "id": "d52a3d90-ece0-4623-bb7c-e8159c2c23a8",
