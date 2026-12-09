@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:10:04.734Z",
+  "updatedAt": "2026-12-09T18:25:12.469Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Aero&job=3e85066d-373b-4367-ba18-ca05f61493b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396"
+    },
+    {
+      "id": "df560867-4394-4a10-b1ee-5e6663d4d74c",
+      "company": "Cowboy Space Corp.",
+      "title": "Intern, Software Engineering, 2027",
+      "category": "Software Engineering",
+      "location": "San Carlos, CA",
+      "season": "2027",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Cowboy+Space+Corp.&job=df560867-4394-4a10-b1ee-5e6663d4d74c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/cowboyspace/56d1d7e4-fa7e-4c25-aa8b-6828447fc64a"
     },
     {
       "id": "5032871b-6f8e-489f-a2db-bf4a206dca4b",
