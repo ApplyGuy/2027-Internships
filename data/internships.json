@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:25:12.469Z",
+  "updatedAt": "2026-12-09T18:40:26.886Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -4205,18 +4205,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=b82ce84d-8519-4c7f-9844-2a466af52367&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/76088/ontology-and-semantic-engineering-intern%2c-summer-2027/job"
-    },
-    {
-      "id": "d52a3d90-ece0-4623-bb7c-e8159c2c23a8",
-      "company": "Lila Sciences",
-      "title": "Co-op, Software, Applied AI Platform Engineer",
-      "category": "Software Engineering",
-      "location": "San Francisco, CA",
-      "season": "Co-op",
-      "posted": "2026-11-09",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Lila+Sciences&job=d52a3d90-ece0-4623-bb7c-e8159c2c23a8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009"
     },
     {
       "id": "31ead8d0-1098-4d0f-88ab-75a47a689733",
