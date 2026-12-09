@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:50:08.611Z",
+  "updatedAt": "2026-12-09T02:10:05.220Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Aero&job=3e85066d-373b-4367-ba18-ca05f61493b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396"
+    },
+    {
+      "id": "076f6b5c-832a-4a82-8e09-6bc87dfc3d3f",
+      "company": "Raveaerospace",
+      "title": "Intern - Software Release Management",
+      "category": "Software Engineering",
+      "location": "Brea, CA",
+      "season": "Not specified",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=076f6b5c-832a-4a82-8e09-6bc87dfc3d3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://apply.workable.com/raveaerospace/j/8991373FD4/"
     },
     {
       "id": "f087ed45-d193-4ab7-ac94-2b673dcbe8aa",
@@ -217,6 +229,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=373000be-3595-41d1-b700-d46111b2919d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/dSKQcHdS6PLRyAvgVVe7wr/intern---product-management-in-brea-at-rave-aerospace-llc"
+    },
+    {
+      "id": "35c5a706-6256-460d-aa63-7292cf68b6a6",
+      "company": "Raveaerospace",
+      "title": "Intern - Product Management",
+      "category": "Product",
+      "location": "Brea, CA",
+      "season": "Not specified",
+      "posted": "2026-12-08",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=35c5a706-6256-460d-aa63-7292cf68b6a6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://apply.workable.com/raveaerospace/j/3DB5554B06/"
     },
     {
       "id": "2f929e04-aefb-4bf2-be67-49d57250d901",
