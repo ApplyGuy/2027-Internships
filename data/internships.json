@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:40:01.579Z",
+  "updatedAt": "2026-12-09T23:50:01.994Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -86,6 +86,18 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job"
     },
     {
+      "id": "647c0036-7402-40ed-8702-694449d791e9",
+      "company": "General Dynamics Mission Systems",
+      "title": "Software Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Dedham, MA",
+      "season": "Not specified",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=647c0036-7402-40ed-8702-694449d791e9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job"
+    },
+    {
       "id": "c3cdd6e3-8001-4ff3-aebe-1b36e294c239",
       "company": "General Dynamics Mission Systems",
       "title": "Software Intern Engineer for Crypto and Cross Domain Solutions",
@@ -96,6 +108,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=c3cdd6e3-8001-4ff3-aebe-1b36e294c239&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job"
+    },
+    {
+      "id": "23d0fd52-978a-4399-8e85-bd2fa809ea57",
+      "company": "GreenLancer Energy, Inc.",
+      "title": "Software Engineer Intern - Summer 2027 Internship",
+      "category": "Software Engineering",
+      "location": "Detroit, MI",
+      "season": "Summer 2027",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=GreenLancer+Energy%2C+Inc.&job=23d0fd52-978a-4399-8e85-bd2fa809ea57&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
     },
     {
       "id": "c6b0f124-65d5-4052-9e2b-b0b8e0ceb89d",
