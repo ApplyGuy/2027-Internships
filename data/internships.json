@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:10:06.232Z",
+  "updatedAt": "2026-12-09T21:20:10.871Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=c3cdd6e3-8001-4ff3-aebe-1b36e294c239&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job"
+    },
+    {
+      "id": "7725a8b5-f1e3-4303-a822-e017e46a21da",
+      "company": "Motorolasolutions",
+      "title": "Audio Software Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Plantation, FL",
+      "season": "Summer 2027",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=7725a8b5-f1e3-4303-a822-e017e46a21da&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567"
     },
     {
       "id": "8ee7c780-5beb-4ea2-9330-41cf1c631e11",
@@ -2402,18 +2414,6 @@
       "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Electric+Power+Engineers&job=486de34a-846c-4cd1-bc35-1a6031b315fc&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-epeconsulting.icims.com/jobs/2449/product-management-intern/job"
-    },
-    {
-      "id": "6acdd1fc-712e-44f7-bc61-b49908cb3bff",
-      "company": "Exowatt",
-      "title": "Software & AI Spring Intern (Austin, TX)",
-      "category": "Software Engineering",
-      "location": "Austin, TX",
-      "season": "Spring",
-      "posted": "2026-11-23",
-      "age": "16d",
-      "url": "https://applyguy.ai/jobs?company=Exowatt&job=6acdd1fc-712e-44f7-bc61-b49908cb3bff&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf"
     },
     {
       "id": "caf2a375-b99c-4d78-a9c4-aa515abcc5ef",
