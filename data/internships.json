@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:20:02.725Z",
+  "updatedAt": "2026-12-09T23:30:07.341Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Aero&job=3e85066d-373b-4367-ba18-ca05f61493b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396"
+    },
+    {
+      "id": "745fbc62-978b-46b3-bcaf-ff0b08f42c30",
+      "company": "Aireon",
+      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
+      "category": "Product",
+      "location": "McLean, VA",
+      "season": "Summer 2027",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Aireon&job=745fbc62-978b-46b3-bcaf-ff0b08f42c30&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-aireon.icims.com/jobs/5357/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
       "id": "2615a03d-f31a-4c62-b858-7b0cf6e265d3",
@@ -565,18 +577,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=a07febee-5a42-45ee-8e88-adec2502be8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Grad-Intern_R017397"
-    },
-    {
-      "id": "8ff977b8-d8da-4d69-b68c-f71c640a3ef5",
-      "company": "Aireon",
-      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
-      "category": "Product",
-      "location": "McLean, VA",
-      "season": "Summer 2027",
-      "posted": "2026-12-07",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Aireon&job=8ff977b8-d8da-4d69-b68c-f71c640a3ef5&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-aireon.icims.com/jobs/5358/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
       "id": "e1919feb-4253-4281-891e-629030438bae",
