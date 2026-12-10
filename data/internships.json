@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:50:03.316Z",
+  "updatedAt": "2026-12-10T06:10:07.219Z",
   "jobs": [
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
@@ -349,18 +349,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
       "applySupported": false
-    },
-    {
-      "id": "97b524bf-f016-46ea-b5a4-0bdf751e2414",
-      "company": "FieldPulse",
-      "title": "AI Product Manager Internship ",
-      "category": "Product",
-      "location": "Dallas, TX",
-      "season": "Not specified",
-      "posted": "2026-12-08",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=FieldPulse&job=97b524bf-f016-46ea-b5a4-0bdf751e2414&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3"
     },
     {
       "id": "2e5c666f-1750-40b7-a612-f4ea0fa883c6",
@@ -745,6 +733,18 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Cranecompany&job=99beaa7d-e98c-4b6e-a5d2-74b947de3588&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cranecompany.wd5.myworkdayjobs.com/careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045"
+    },
+    {
+      "id": "97b524bf-f016-46ea-b5a4-0bdf751e2414",
+      "company": "FieldPulse",
+      "title": "AI Product Manager Internship ",
+      "category": "Product",
+      "location": "Dallas, TX",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=FieldPulse&job=97b524bf-f016-46ea-b5a4-0bdf751e2414&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3"
     },
     {
       "id": "2c3f725f-4a4c-4a64-affd-76f905c36fce",
