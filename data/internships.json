@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:50:06.209Z",
+  "updatedAt": "2026-12-10T20:10:05.645Z",
   "jobs": [
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Cisco&job=9de0c3bd-217e-48b9-92af-178c06d645ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710"
+    },
+    {
+      "id": "79ac3a25-d25d-44fd-92b6-0d199c92887a",
+      "company": "Draper",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Cambridge, MA",
+      "season": "Summer 2027",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Draper&job=79ac3a25-d25d-44fd-92b6-0d199c92887a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://draper.wd5.myworkdayjobs.com/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
     },
     {
       "id": "5a7afaf6-cbfd-40a3-9e27-91b486fa4e0a",
