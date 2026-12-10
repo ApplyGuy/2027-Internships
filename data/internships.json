@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:20:03.993Z",
+  "updatedAt": "2026-12-10T23:30:09.537Z",
   "jobs": [
     {
       "id": "a2f57994-613d-43ee-b4cf-bcde25daa544",
@@ -84,6 +84,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Formfactor&job=5a7afaf6-cbfd-40a3-9e27-91b486fa4e0a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://formfactor.wd1.myworkdayjobs.com/ffi-careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588"
+    },
+    {
+      "id": "cc2ee44f-ff82-45ea-9c5b-c474ae1aea6b",
+      "company": "Gd Ais",
+      "title": "Software Test Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Dedham, MA",
+      "season": "Not specified",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=cc2ee44f-ff82-45ea-9c5b-c474ae1aea6b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job"
     },
     {
       "id": "b576fe46-35a6-436c-b671-8e5ef5cc70e6",
