@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-10T21:20:04.321Z",
+  "updatedAt": "2026-12-10T21:30:21.731Z",
   "jobs": [
+    {
+      "id": "a2f57994-613d-43ee-b4cf-bcde25daa544",
+      "company": "AeroVironment",
+      "title": "Software Quality Assurance Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Melbourne, FL",
+      "season": "Not specified",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=AeroVironment&job=a2f57994-613d-43ee-b4cf-bcde25daa544&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586"
+    },
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
       "company": "Cisco",
@@ -86,6 +98,18 @@
       "listingUrl": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859"
     },
     {
+      "id": "38dc34be-dad0-4a8d-83a8-58476a4389ac",
+      "company": "Humble Robotics",
+      "title": "Autonomy Engineer, Data - 2027 Internship",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "season": "2027",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Humble+Robotics&job=38dc34be-dad0-4a8d-83a8-58476a4389ac&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb"
+    },
+    {
       "id": "4999cb05-4ac1-4f9e-947d-bbf8c9528fd4",
       "company": "Jci",
       "title": "Software Engineering Intern",
@@ -120,6 +144,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=bc35b68f-eaf6-47d5-8cd4-c4fac150afc9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553"
+    },
+    {
+      "id": "3d7f749e-68e1-4b67-8552-5b684ac3f57f",
+      "company": "Nosearch",
+      "title": "Associate Product Analyst - Intern/Co-op Conversion 2027 (Hester)",
+      "category": "Product",
+      "location": "Charlotte, NC",
+      "season": "2027",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Nosearch&job=3d7f749e-68e1-4b67-8552-5b684ac3f57f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://dukeenergy.wd1.myworkdayjobs.com/nosearch/job/Charlotte-NC/Associate-Product-Analyst---Intern-Co-op-Conversion-2027--Hester-_R42735"
     },
     {
       "id": "f0e64c13-372b-4893-8700-836630fe7edb",
@@ -1478,6 +1514,18 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=8b15f905-b2e3-4a57-a6ab-68b191844dec&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4"
+    },
+    {
+      "id": "fb89874f-7c82-461e-b792-634b72bc257a",
+      "company": "RTX",
+      "title": "Part Time Co-op – Software Engineer  (Remote)",
+      "category": "Software Engineering",
+      "location": "Richardson, TX",
+      "season": "Co-op",
+      "posted": "2026-12-03",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=fb89874f-7c82-461e-b792-634b72bc257a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003"
     },
     {
       "id": "f1a4505e-675e-4128-9fec-6c65a7a4d70d",
