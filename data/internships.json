@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:25:04.909Z",
+  "updatedAt": "2026-12-10T08:40:00.923Z",
   "jobs": [
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
@@ -4197,30 +4197,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Addepar&job=ef09c094-5350-4558-b0a6-79616f2872ce&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002"
-    },
-    {
-      "id": "e36a7df1-5541-4b02-a33d-2082e5c1cf3c",
-      "company": "Gd Ais",
-      "title": "Systems and Software Development Intern",
-      "category": "Software Engineering",
-      "location": "San Antonio, TX",
-      "season": "Not specified",
-      "posted": "2026-11-10",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=e36a7df1-5541-4b02-a33d-2082e5c1cf3c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job"
-    },
-    {
-      "id": "cc35903e-b2c4-406d-a0ba-f768fa63492a",
-      "company": "General Dynamics Mission Systems",
-      "title": "Systems and Software Development Intern",
-      "category": "Software Engineering",
-      "location": "San Antonio, TX",
-      "season": "Not specified",
-      "posted": "2026-11-10",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=cc35903e-b2c4-406d-a0ba-f768fa63492a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job"
     },
     {
       "id": "5e0b4dab-a9af-48e5-a48f-f3c0ef5fdd68",
