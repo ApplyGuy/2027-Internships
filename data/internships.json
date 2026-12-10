@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:35:08.833Z",
+  "updatedAt": "2026-12-10T01:40:05.944Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -252,6 +252,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=b34c5770-710d-41f8-a979-27d85385e0c9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"
+    },
+    {
+      "id": "52bf93f2-4afb-4e37-91ce-5fdf7f4a2805",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "category": "Software Engineering",
+      "location": "Mountain View, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-09",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Waymo&job=52bf93f2-4afb-4e37-91ce-5fdf7f4a2805&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers.withwaymo.com/jobs?gh_jid=8465430"
     },
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
