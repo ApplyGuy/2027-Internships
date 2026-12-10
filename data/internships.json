@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:10:04.480Z",
+  "updatedAt": "2026-12-10T00:25:13.094Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -3002,6 +3002,18 @@
       "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Ptc&job=ad78419b-d5da-45f5-8a85-3dd738ac7ea7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015"
+    },
+    {
+      "id": "300f0162-50fb-4e80-9601-95df164635bf",
+      "company": "Signetjewelers",
+      "title": "Application Management Software Intern",
+      "category": "Software Engineering",
+      "location": "Akron, OH",
+      "season": "Not specified",
+      "posted": "2026-11-19",
+      "age": "21d",
+      "url": "https://applyguy.ai/jobs?company=Signetjewelers&job=300f0162-50fb-4e80-9601-95df164635bf&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/Support-Center---Akron-OH/Application-Management-Software-Intern_REQ_84419"
     },
     {
       "id": "53e4c027-6da1-4b0c-a4ef-dd66b69a9430",
