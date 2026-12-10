@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:20:04.395Z",
+  "updatedAt": "2026-12-10T15:30:07.626Z",
   "jobs": [
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
@@ -1457,9 +1457,9 @@
     {
       "id": "e2b18894-4d32-43c0-a96b-a55a1592ed3c",
       "company": "gianteagle",
-      "title": "Front End Lead Trainee - Bid",
+      "title": "Front End Lead Trainee",
       "category": "Software Engineering",
-      "location": "Front End Lead Trainee, Bid",
+      "location": "Front End Lead Trainee",
       "season": "Not specified",
       "posted": "2026-12-02",
       "age": "8d",
@@ -1813,18 +1813,6 @@
       "age": "10d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=8f8de6c0-a2d2-4e3d-9680-60e6304ae1b1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
-    },
-    {
-      "id": "e7824c82-0c52-413a-a601-8e23e12fc41f",
-      "company": "RTX",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "El Segundo, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-30",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=e7824c82-0c52-413a-a601-8e23e12fc41f&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927"
     },
     {
       "id": "49938ba7-a3cd-4fb3-a164-33286ae49680",
@@ -2762,18 +2750,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
       "applySupported": false
-    },
-    {
-      "id": "488e8ebc-ba2e-4c12-bc72-084059d2fa25",
-      "company": "gianteagle",
-      "title": "Front End Lead Trainee",
-      "category": "Software Engineering",
-      "location": "Front End Lead Trainee",
-      "season": "Not specified",
-      "posted": "2026-11-20",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=gianteagle&job=488e8ebc-ba2e-4c12-bc72-084059d2fa25&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/5878---Howe-Ave---Supermarket/Front-End-Lead-Trainee_397855"
     },
     {
       "id": "042e4928-0086-46c1-8a23-752e66be5771",
