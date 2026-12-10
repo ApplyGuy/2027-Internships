@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:00:05.991Z",
+  "updatedAt": "2026-12-10T23:10:05.457Z",
   "jobs": [
     {
       "id": "a2f57994-613d-43ee-b4cf-bcde25daa544",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Draper&job=79ac3a25-d25d-44fd-92b6-0d199c92887a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://draper.wd5.myworkdayjobs.com/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
+    },
+    {
+      "id": "220d0653-c91c-48a2-9655-36648852428e",
+      "company": "ENFOS",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=ENFOS&job=220d0653-c91c-48a2-9655-36648852428e&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/enfos/jobs/4547269009"
     },
     {
       "id": "5a7afaf6-cbfd-40a3-9e27-91b486fa4e0a",
