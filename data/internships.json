@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:00:09.187Z",
+  "updatedAt": "2026-12-10T17:20:03.504Z",
   "jobs": [
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
@@ -38,6 +38,18 @@
       "listingUrl": "https://formfactor.wd1.myworkdayjobs.com/ffi-careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588"
     },
     {
+      "id": "4999cb05-4ac1-4f9e-947d-bbf8c9528fd4",
+      "company": "Jci",
+      "title": "Software Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Glendale-Wisconsin-United States of America",
+      "season": "Not specified",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Jci&job=4999cb05-4ac1-4f9e-947d-bbf8c9528fd4&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jci.wd5.myworkdayjobs.com/jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196"
+    },
+    {
       "id": "e15f6f62-5863-4639-91ac-e2d97a9cc89e",
       "company": "Leidos",
       "title": "Software Engineering Intern",
@@ -60,6 +72,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=bc35b68f-eaf6-47d5-8cd4-c4fac150afc9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553"
+    },
+    {
+      "id": "e42aa36c-c3c2-450e-9ad2-1b8c4947a720",
+      "company": "RTX",
+      "title": "Software Engineering Intern (E2D-IN-1)",
+      "category": "Software Engineering",
+      "location": "Sterling, VA",
+      "season": "Not specified",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=e42aa36c-c3c2-450e-9ad2-1b8c4947a720&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020"
     },
     {
       "id": "de810b5b-ef2f-49b0-bb7f-d231da131c87",
