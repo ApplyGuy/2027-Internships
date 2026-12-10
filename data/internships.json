@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:50:01.994Z",
+  "updatedAt": "2026-12-10T00:10:04.480Z",
   "jobs": [
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -9,7 +9,7 @@
       "location": "Chantilly, VA",
       "season": "2027",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=3e85066d-373b-4367-ba18-ca05f61493b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396"
     },
@@ -21,7 +21,7 @@
       "location": "McLean, VA",
       "season": "Summer 2027",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Aireon&job=745fbc62-978b-46b3-bcaf-ff0b08f42c30&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-aireon.icims.com/jobs/5357/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
@@ -33,7 +33,7 @@
       "location": "Wilton, CT",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Asml&job=2615a03d-f31a-4c62-b858-7b0cf6e265d3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311"
     },
@@ -45,7 +45,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.businessolver.com/careers/openings/?gh_jid=8360510"
     },
@@ -57,7 +57,7 @@
       "location": "San Carlos, CA",
       "season": "2027",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Cowboy+Space+Corp.&job=df560867-4394-4a10-b1ee-5e6663d4d74c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/cowboyspace/56d1d7e4-fa7e-4c25-aa8b-6828447fc64a"
     },
@@ -69,7 +69,7 @@
       "location": "Dedham, MA",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=8dfc6c60-88af-48ba-b863-5844fc35f6f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job"
     },
@@ -81,7 +81,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=5032871b-6f8e-489f-a2db-bf4a206dca4b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job"
     },
@@ -93,7 +93,7 @@
       "location": "Dedham, MA",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=647c0036-7402-40ed-8702-694449d791e9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job"
     },
@@ -105,7 +105,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=c3cdd6e3-8001-4ff3-aebe-1b36e294c239&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job"
     },
@@ -117,9 +117,21 @@
       "location": "Detroit, MI",
       "season": "Summer 2027",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=GreenLancer+Energy%2C+Inc.&job=23d0fd52-978a-4399-8e85-bd2fa809ea57&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
+    },
+    {
+      "id": "832f0e1b-6b61-40a0-8d86-ebfae3ac5cd1",
+      "company": "Hypercubic",
+      "title": "Founding Software Engineer (Backend) - Intern",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "season": "Not specified",
+      "posted": "2026-12-09",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Hypercubic&job=832f0e1b-6b61-40a0-8d86-ebfae3ac5cd1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f"
     },
     {
       "id": "c6b0f124-65d5-4052-9e2b-b0b8e0ceb89d",
@@ -129,7 +141,7 @@
       "location": "McLean, VA",
       "season": "Summer 2027",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=c6b0f124-65d5-4052-9e2b-b0b8e0ceb89d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5357/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
@@ -141,7 +153,7 @@
       "location": "Lawton, OK",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=a8dd2fdc-9cc7-4b31-b44c-dd133b36d605&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Lawton-OK/Software-Engineering-Intern_R-00198836"
     },
@@ -153,7 +165,7 @@
       "location": "Plantation, FL",
       "season": "Summer 2027",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=7725a8b5-f1e3-4303-a822-e017e46a21da&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567"
     },
@@ -165,7 +177,7 @@
       "location": "Dublin, OH",
       "season": "Summer",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Oclc&job=8ee7c780-5beb-4ea2-9330-41cf1c631e11&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983"
     },
@@ -177,7 +189,7 @@
       "location": "Dublin, OH",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Oclc&job=4fbcf233-6c83-47c3-b1a0-f9be406908ce&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995"
     },
@@ -189,7 +201,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Rakuten&job=36a5aeb0-a88b-4ddf-8ed4-d14efe48fb43&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171"
     },
@@ -201,7 +213,7 @@
       "location": "Brea, CA",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=52d989d0-a133-454d-b900-cdf04912c05e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/qANBypXRuvceXbc2scBBas/intern---software-release-management-in-brea-at-rave-aerospace-llc"
     },
@@ -213,7 +225,7 @@
       "location": "Brea, CA",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=076f6b5c-832a-4a82-8e09-6bc87dfc3d3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/raveaerospace/j/8991373FD4/"
     },
@@ -225,7 +237,7 @@
       "location": "Tewksbury, MA",
       "season": "Summer 2027",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=f18f81bc-d1cd-4c63-9c00-eebf21b6b7ea&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751"
     },
@@ -237,7 +249,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-09",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=b34c5770-710d-41f8-a979-27d85385e0c9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"
     },
@@ -249,7 +261,7 @@
       "location": "US, CA, San Francisco",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
       "applySupported": false
@@ -262,7 +274,7 @@
       "location": "Dallas, TX",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=FieldPulse&job=97b524bf-f016-46ea-b5a4-0bdf751e2414&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3"
     },
@@ -274,7 +286,7 @@
       "location": "Dallas, TX",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=FieldPulse&job=2e5c666f-1750-40b7-a612-f4ea0fa883c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/fieldpulse/jobs/b51c77e1-3904-493b-b23f-cbe84f3bc01e"
     },
@@ -286,7 +298,7 @@
       "location": "Bethesda, MD",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Geico&job=cc08a2f1-7f3e-457d-bbbc-7e33c7dbdff0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://geico.wd1.myworkdayjobs.com/external/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024"
     },
@@ -298,7 +310,7 @@
       "location": "Salina, KS",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Geoprobe+Systems%C2%AE&job=e0d2429f-f04d-4f42-a2f5-2841d8d17161&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/geoprobe/j/C17B5D6E69/"
     },
@@ -310,7 +322,7 @@
       "location": "Malibu, CA",
       "season": "Co-op",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=HRL+Laboratories&job=84e4002c-533b-4d83-aca4-118f19e21a9d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"
     },
@@ -322,7 +334,7 @@
       "location": "Arlington, VA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Innovative+Defense+Technologies&job=1ff8bcb9-96ed-4a14-b82d-0a96c2966bbf&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://idtus.pinpointhq.com/jobs/630426"
     },
@@ -334,7 +346,7 @@
       "location": "Mount Laurel, NJ",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Innovative+Defense+Technologies&job=b94942b0-cf62-42fa-be13-18cb6a79fc0a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://idtus.pinpointhq.com/jobs/630417"
     },
@@ -346,7 +358,7 @@
       "location": "Sandusky, OH",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Jbtm&job=48d0b977-c59e-436a-a79d-e72f09f896fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"
     },
@@ -358,7 +370,7 @@
       "location": "Fort Belvoir, VA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=c94e2a5e-576d-45cb-abb3-bcd61e68c301&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704"
     },
@@ -370,7 +382,7 @@
       "location": "New York City, NY",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Mercury&job=d34437ca-31f3-41d2-abd5-9e078549d349&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
     },
@@ -382,7 +394,7 @@
       "location": "Santa Clara, CA",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=29b512fb-1217-451f-85e5-bd697ff86a35&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334"
     },
@@ -394,7 +406,7 @@
       "location": "Santa Clara, CA",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440"
     },
@@ -406,7 +418,7 @@
       "location": "Brea, CA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=373000be-3595-41d1-b700-d46111b2919d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/dSKQcHdS6PLRyAvgVVe7wr/intern---product-management-in-brea-at-rave-aerospace-llc"
     },
@@ -418,7 +430,7 @@
       "location": "Brea, CA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=35c5a706-6256-460d-aa63-7292cf68b6a6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/raveaerospace/j/3DB5554B06/"
     },
@@ -430,7 +442,7 @@
       "location": "San Diego, CA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Samsung+Semiconductor&job=2f929e04-aefb-4bf2-be67-49d57250d901&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003"
     },
@@ -442,7 +454,7 @@
       "location": "Sunnyvale, CA",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Scout+AI&job=38ff9178-422b-4579-862e-90ee76f99760&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"
     },
@@ -454,7 +466,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=7674e95c-982a-41ed-a382-4270f5489495&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
     },
@@ -466,7 +478,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=9e99c7ed-f80b-4036-beaf-72007da5d601&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
     },
@@ -478,7 +490,7 @@
       "location": "Austin, TX",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=The+American+Housing+Corporation&job=91a34f80-e0a5-4c7c-8ad5-5f2cd1ec73b2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b"
     },
@@ -490,7 +502,7 @@
       "location": "Frisco, TX",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=f087ed45-d193-4ab7-ac94-2b673dcbe8aa&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602"
     },
@@ -502,7 +514,7 @@
       "location": "Atlanta, GA",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=b07d54dc-c9af-4459-8737-046afe98793f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978"
     },
@@ -514,7 +526,7 @@
       "location": "Frisco Texas",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=26f469ae-29b3-49f4-b587-b7eb0b759ef6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319"
     },
@@ -526,7 +538,7 @@
       "location": "Dayton, OH",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=e1d6d0d5-7ba5-4152-9d31-015917def2bb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745"
     },
@@ -538,7 +550,7 @@
       "location": "Phoenix, AZ",
       "season": "Spring",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Uhaul&job=6890eb6f-ea6e-416f-84f6-0d349b652639&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://uhaul.wd1.myworkdayjobs.com/uhauljobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023"
     },
@@ -550,7 +562,7 @@
       "location": "Indianapolis, IN",
       "season": "Summer",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Viavisolutions&job=5dbd8b6c-2998-464c-83d5-0837f254f2cd&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464"
     },
@@ -562,7 +574,7 @@
       "location": "Mountain View, CA",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Waymo&job=0937b856-9761-485a-a88b-a870fc26e677&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
     },
@@ -574,7 +586,7 @@
       "location": "Palo Alto, CA",
       "season": "Not specified",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Woven+by+Toyota&job=6d52bcd0-cd66-4ad7-ad10-560ef95e250b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
     },
@@ -586,7 +598,7 @@
       "location": "Lincolnshire, IL",
       "season": "Summer 2027",
       "posted": "2026-12-08",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=zebra&job=a6e0402a-89a5-46c3-978b-d9f75fd0bf31&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265"
     },
@@ -598,7 +610,7 @@
       "location": "El Segundo, CA",
       "season": "2027",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=a07febee-5a42-45ee-8e88-adec2502be8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Grad-Intern_R017397"
     },
@@ -610,7 +622,7 @@
       "location": "San Diego, CA",
       "season": "Co-op",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Asml&job=e1919feb-4253-4281-891e-629030438bae&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239"
     },
@@ -622,7 +634,7 @@
       "location": "San Francisco, CA",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=CodeRabbit&job=bd35bbc0-2835-48f4-9a52-670f337d9610&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a"
     },
@@ -634,7 +646,7 @@
       "location": "Dallas, TX",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Copart&job=53da5b91-270e-44f9-a3af-fa3ddb79d49c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116"
     },
@@ -646,7 +658,7 @@
       "location": "Saddle Brook, NJ",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Cranecompany&job=99beaa7d-e98c-4b6e-a5d2-74b947de3588&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cranecompany.wd5.myworkdayjobs.com/careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045"
     },
@@ -658,7 +670,7 @@
       "location": "Cedar Park, TX",
       "season": "Summer 2027",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Fireflyspace&job=2c3f725f-4a4c-4a64-affd-76f905c36fce&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491"
     },
@@ -670,7 +682,7 @@
       "location": "San Francisco, CA",
       "season": "Summer 2027",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"
     },
@@ -682,7 +694,7 @@
       "location": "Atlanta, GA",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Nebo&job=d9a201f3-9bb3-4d63-9a11-6c488d01b235&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://neboagency.applytojob.com/apply/LjpaOqetOU"
     },
@@ -694,7 +706,7 @@
       "location": "San Francisco, CA",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Pinterest&job=2a14fc7b-b235-4e91-a769-9b2fd4409f8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
     },
@@ -706,7 +718,7 @@
       "location": "Draper, UT",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Proofpoint&job=f1abd64f-ecfc-46e9-832a-34506454fb81&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093"
     },
@@ -718,7 +730,7 @@
       "location": "Brea, CA",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=1ba4a51b-ea40-4761-a322-0b48c8cfa77e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/638fGs7EeJi722DLM7kJVf/intern---software-engineering-in-brea-at-rave-aerospace-llc"
     },
@@ -730,7 +742,7 @@
       "location": "Laramie, WY",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=1cc50935-a5da-4115-9cc4-480bc6d77ce4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/gRmQCeDEdoy3xpgNvK982k/intern---software-engineering-(test-automation)-in-laramie-at-rave-aerospace-llc"
     },
@@ -742,7 +754,7 @@
       "location": "Laramie, WY",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=7570d910-694b-430c-9dbc-a1d0d6d8aa79&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/raveaerospace/j/CB75F1E391/"
     },
@@ -754,7 +766,7 @@
       "location": "Brea, CA",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=3a5cc3fa-a13c-40ec-8a3b-1ec200f40a4f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/"
     },
@@ -766,7 +778,7 @@
       "location": "EAST HARTFORD ETC 400 Main St BLDG ETC, CT",
       "season": "Summer 2027",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=64b217d9-2a0c-4944-9722-b2b336fdef26&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
     },
@@ -778,7 +790,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=1537e19a-778e-4da4-a713-ed0b4d4411fa&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"
     },
@@ -790,7 +802,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=fcb34496-710d-410c-a4c0-a13ea35d5c88&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673"
     },
@@ -802,7 +814,7 @@
       "location": "Lexington, MA",
       "season": "Summer 2027",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Takeda&job=f091041d-51b4-4862-9bbc-9363eac6f08b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752"
     },
@@ -814,7 +826,7 @@
       "location": "Colorado Springs, CO",
       "season": "Not specified",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Trace3&job=5c091719-5e57-41a5-a172-fbf436a97ec1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690"
     },
@@ -826,7 +838,7 @@
       "location": "Hopkins, MN",
       "season": "Apprenticeship",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=529db883-a036-4876-ae83-1bd0e6289cf9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168"
     },
@@ -838,7 +850,7 @@
       "location": "Mountain View, CA",
       "season": "Summer 2027",
       "posted": "2026-12-07",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Waymo&job=a2516a0c-749d-49d4-9434-f532a6c5a6c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers.withwaymo.com/jobs?gh_jid=8458009"
     },
@@ -850,7 +862,7 @@
       "location": "United States of America Mayfield Heights",
       "season": "2027",
       "posted": "2026-12-06",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Rockwellautomation&job=4486cf36-37bb-4b24-9d31-06a44dcd27eb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1"
     },
@@ -862,7 +874,7 @@
       "location": "Lynnwood, WA",
       "season": "Not specified",
       "posted": "2026-12-05",
-      "age": "4d",
+      "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Cranecompany&job=4db6e7df-c80e-4680-8086-081ae0e3d171&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
     },
@@ -874,7 +886,7 @@
       "location": "New York City, NY",
       "season": "Not specified",
       "posted": "2026-12-05",
-      "age": "4d",
+      "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Iheartmedia&job=f621a902-97af-4529-9947-2e4a244f7683&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://iheartmedia.wd5.myworkdayjobs.com/external_ihm/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3"
     },
@@ -886,7 +898,7 @@
       "location": "Milpitas, CA",
       "season": "Not specified",
       "posted": "2026-12-05",
-      "age": "4d",
+      "age": "5d",
       "url": "https://applyguy.ai/jobs?company=KLA&job=02dc95bd-d007-4ee5-a14d-8b5c9879f5d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Engineering-Intern_2643462"
     },
@@ -898,7 +910,7 @@
       "location": "New York",
       "season": "Summer",
       "posted": "2026-12-05",
-      "age": "4d",
+      "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Seven+Research&job=0a0987d8-66bb-46c4-8b4a-be72fb802ea0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"
     },
@@ -910,7 +922,7 @@
       "location": "Tukwila, WA",
       "season": "Not specified",
       "posted": "2026-12-05",
-      "age": "4d",
+      "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Starfish+Space+Inc.&job=92f7cd7d-f4e9-4f17-93ce-518e5790bdfe&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e"
     },
@@ -922,7 +934,7 @@
       "location": "Manchester, NH",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Air+Combat+Effectiveness+Consulting+Group%2C+LLC&job=8176cebc-e2ef-465a-bc4f-82fdd953e5e7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712568"
     },
@@ -934,7 +946,7 @@
       "location": "Little Rock, AR",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=694755e4-a27d-449a-8b1e-cf30affc220a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896"
     },
@@ -946,7 +958,7 @@
       "location": "San Jose, CA",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Bloomenergy&job=2043a1fd-e27e-4ec6-8903-b61463fa5846&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612"
     },
@@ -958,7 +970,7 @@
       "location": "Minneapolis, MN",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Colorfuel&job=acd54c3e-b3e7-462b-9772-be24d8d546be&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://colorfuel.bamboohr.com/careers/59"
     },
@@ -970,7 +982,7 @@
       "location": "Huntsville, AL",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=I+3+Corps&job=9058d107-4b46-4433-b851-6d1e3d9f5c51&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job"
     },
@@ -982,7 +994,7 @@
       "location": "North Kingstown, RI",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=REGENT&job=274e8eec-463c-4998-b188-8625df6af94c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1"
     },
@@ -994,7 +1006,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Rescale&job=de2e3eac-feff-4bf4-94db-e1a0cbf52419&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912"
     },
@@ -1006,7 +1018,7 @@
       "location": "Minneapolis, MN",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Tactile+Medical&job=f597831a-4dde-43e9-95e6-a63b14e242db&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"
     },
@@ -1018,7 +1030,7 @@
       "location": "Minneapolis, MN",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Tactile+Medical&job=cceee013-1d6e-446f-9342-b29a6d56337e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"
     },
@@ -1030,7 +1042,7 @@
       "location": "Addison, TX",
       "season": "Summer 2027",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Tanium&job=2b5fcc10-7803-4eb1-b331-84655529bd3b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/tanium/jobs/8181019"
     },
@@ -1042,7 +1054,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=TerraPower+LLC.&job=39957204-bf6a-40fd-bc0c-777468e1ae8e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"
     },
@@ -1054,7 +1066,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=TerraPower+LLC.&job=a9fbf2d7-42f9-4894-b96c-4e878281e707&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"
     },
@@ -1066,7 +1078,7 @@
       "location": "Bellevue, WA",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=TerraPower+LLC.&job=fa0c1189-c538-47e8-bccd-57d0e396c338&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"
     },
@@ -1078,7 +1090,7 @@
       "location": "Atlanta, GA",
       "season": "Summer 2027",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=e0f906bb-c625-4bed-a8aa-9b808bc7291a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169"
     },
@@ -1090,7 +1102,7 @@
       "location": "Bellevue, WA",
       "season": "Summer 2027",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=6000dd11-43d1-4235-b7bd-db7cc74adf6f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
     },
@@ -1102,7 +1114,7 @@
       "location": "Rosemont, IL",
       "season": "Not specified",
       "posted": "2026-12-04",
-      "age": "5d",
+      "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Usfoods&job=82997c7e-2d78-48f7-bdd8-9f8e79ba8cd1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersexternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
     },
@@ -1114,7 +1126,7 @@
       "location": "Greensboro, NC",
       "season": "Not specified",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Archgroup&job=8c33ff5a-181c-4a40-8caa-bafdfe5bb2dd&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134"
     },
@@ -1126,7 +1138,7 @@
       "location": "Little Rock, AR",
       "season": "Not specified",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=8ebe56bb-993e-4f33-b3aa-f0d8d856d435&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897"
     },
@@ -1138,7 +1150,7 @@
       "location": "Chicago, IL",
       "season": "Summer 2027",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Cibc&job=c61adf0a-9a22-47c4-8fd1-721ff64e0402&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322"
     },
@@ -1150,7 +1162,7 @@
       "location": "San Francisco, CA",
       "season": "Summer 2027",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=GoFundMe&job=7d0727a2-d25a-407f-ac69-ba92993f14f2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/gofundme/jobs/8380406"
     },
@@ -1162,7 +1174,7 @@
       "location": "Tampa, FL",
       "season": "Not specified",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Jabil&job=2c8782c9-235a-4edc-8c5a-27e3f272d11b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637"
     },
@@ -1174,7 +1186,7 @@
       "location": "Austin, TX",
       "season": "Not specified",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=KLA&job=f1553f91-8fac-44fe-8ece-866d1914d201&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Austin-TX/Software-Application-Engineer-Intern_2643260"
     },
@@ -1186,7 +1198,7 @@
       "location": "Boise, ID",
       "season": "Not specified",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Micron&job=afcebef8-7a14-4d99-9e4e-72974d2690ce&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941"
     },
@@ -1198,7 +1210,7 @@
       "location": "Mukilteo, WA",
       "season": "Not specified",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Pacific+Defense&job=5a843404-3ded-471b-a104-7cc01eede16e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense"
     },
@@ -1210,7 +1222,7 @@
       "location": "Tinley Park WHQ, IL",
       "season": "Not specified",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Panduit&job=3d462fcd-c71a-47cc-b386-0814e00d1636&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438"
     },
@@ -1222,7 +1234,7 @@
       "location": "New York City, NY",
       "season": "Summer 2027",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Podium+Automation&job=551f378c-c31c-499f-8076-dcd8e2de85e1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8"
     },
@@ -1234,7 +1246,7 @@
       "location": "Irvine, CA",
       "season": "2027",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=b1cefa47-e376-4ca3-a3dc-13868add38af&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6"
     },
@@ -1246,7 +1258,7 @@
       "location": "Irvine, CA",
       "season": "2027",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=8b15f905-b2e3-4a57-a6ab-68b191844dec&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4"
     },
@@ -1258,7 +1270,7 @@
       "location": "Richardson, TX",
       "season": "Co-op",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=fb89874f-7c82-461e-b792-634b72bc257a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003"
     },
@@ -1270,7 +1282,7 @@
       "location": "Atlanta, GA",
       "season": "Summer 2027",
       "posted": "2026-12-03",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Sonatype&job=f1a4505e-675e-4128-9fec-6c65a7a4d70d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"
     },
@@ -1282,7 +1294,7 @@
       "location": "El Segundo, CA",
       "season": "2027",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=628a0a59-d0d6-4a7c-8ac7-34b8645622b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Undergrad-Intern_R016714"
     },
@@ -1294,7 +1306,7 @@
       "location": "Little Rock, AR",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=4c095307-b6db-429b-92d6-a2f3f17677b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889"
     },
@@ -1306,7 +1318,7 @@
       "location": "Bay Area, CA",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Diamond+Foundry&job=7b3b8e4c-7af1-4b5e-adbe-baabc52a5b55&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85"
     },
@@ -1318,7 +1330,7 @@
       "location": "Sioux Falls, SD",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Firstpremier&job=1ee66ced-07ff-414a-bfca-c5aa08b2d1e2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1"
     },
@@ -1330,7 +1342,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=48042fdb-b7b6-4f11-879e-d593af51ec72&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job"
     },
@@ -1342,7 +1354,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=73f7b236-c893-43be-b3b9-1f9ac3cddb74&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job"
     },
@@ -1354,7 +1366,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=0a942e01-8761-45f9-954e-8fd7f14f7eda&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job"
     },
@@ -1366,7 +1378,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=ec310b2b-6e2d-4519-a783-03fde46063c2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job"
     },
@@ -1378,7 +1390,7 @@
       "location": "Front End Lead Trainee, Bid",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=gianteagle&job=e2b18894-4d32-43c0-a96b-a55a1592ed3c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/0070---Donaldsons-Crossroads---Supermarket/Front-End-Lead-Trainee---Bid_398297"
     },
@@ -1390,7 +1402,7 @@
       "location": "San Francisco, CA",
       "season": "Summer 2027",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=GoFundMe&job=0fc7d53c-577c-49dd-a8ef-ccc0ff62ebf3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/gofundme/jobs/8438752"
     },
@@ -1402,7 +1414,7 @@
       "location": "State College, PA",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Minitab&job=0851f0a2-fd2a-488c-a134-8a981c92a02d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/minitab/jobs/8222281003"
     },
@@ -1414,7 +1426,7 @@
       "location": "Lehi, UT",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Podium&job=8cf05574-d455-4167-ba3e-da389409e79d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/podium81/jobs/8396524"
     },
@@ -1426,7 +1438,7 @@
       "location": "Irvine, CA",
       "season": "2027",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=eee4413a-af22-4bbe-b9c0-990c8dceb068&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4"
     },
@@ -1438,7 +1450,7 @@
       "location": "East Hartford, CT",
       "season": "Summer 2027",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=342b18c9-c3d8-4da0-b79c-2570879f0cb4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359"
     },
@@ -1450,7 +1462,7 @@
       "location": "Raleigh, NC",
       "season": "Not specified",
       "posted": "2026-12-02",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Veradigm&job=f077eff6-9f99-4ba1-90f7-77dd3a0367ce&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252"
     },
@@ -1462,7 +1474,7 @@
       "location": "Colorado Springs, CO",
       "season": "2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=a41d4fc3-6cc8-402a-8ff2-7b218fec8b02&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343"
     },
@@ -1474,7 +1486,7 @@
       "location": "San Jose, CA",
       "season": "Not specified",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Asml&job=ac611450-3088-41a1-ab36-d77eac1c286c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390"
     },
@@ -1486,7 +1498,7 @@
       "location": "San Diego, CA",
       "season": "Not specified",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Asml&job=5ac70816-9ff2-4396-ac91-2703a741082d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214"
     },
@@ -1498,7 +1510,7 @@
       "location": "Kent, WA",
       "season": "Summer 2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Blueorigin&job=962a6f06-8ad2-4de7-992e-2b0b7b5876fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200"
     },
@@ -1510,7 +1522,7 @@
       "location": "Chicago, IL",
       "season": "Summer 2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=ENFOS%2C+Inc.&job=00f5168b-6cea-4868-b9a9-8ff679d97091&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/j/CA15908E0A"
     },
@@ -1522,7 +1534,7 @@
       "location": "Massachusetts, MA",
       "season": "2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Insulet&job=210f248e-b516-4a6d-ae33-bf669e527581&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170"
     },
@@ -1534,7 +1546,7 @@
       "location": "Milpitas, CA",
       "season": "Not specified",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Kla&job=a4674d00-a21a-46e6-94a6-2f5aba3146e8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2"
     },
@@ -1546,7 +1558,7 @@
       "location": "Menlo Park, CA",
       "season": "Summer 2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Moloco&job=d4cfe9cb-43c6-4856-8e07-0f402759bae8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/moloco/jobs/8220103003"
     },
@@ -1558,7 +1570,7 @@
       "location": "Menlo Park, CA",
       "season": "Summer 2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Moloco&job=6ffdc20e-573f-4fea-9f32-21f38cfc7d04&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/moloco/jobs/8220100003"
     },
@@ -1570,7 +1582,7 @@
       "location": "Houston, TX",
       "season": "Not specified",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=d8541fb9-f81b-4f72-8c48-679aefc754f4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161"
     },
@@ -1582,7 +1594,7 @@
       "location": "Atlanta, GA",
       "season": "Not specified",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Racetrac&job=d71f8572-77f3-41c8-9a96-4ac7475ecfa9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044"
     },
@@ -1594,7 +1606,7 @@
       "location": "Menlo Park, CA",
       "season": "Summer 2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Robinhood&job=63a3c4e7-5de6-4185-bf8a-a5d072e1535a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
     },
@@ -1606,7 +1618,7 @@
       "location": "New York City, NY",
       "season": "Not specified",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Simonsfoundation&job=4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
     },
@@ -1618,7 +1630,7 @@
       "location": "Quincy, MA",
       "season": "2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Statestreet&job=67c74d90-7b03-4806-91d0-a0b47f96aa51&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732"
     },
@@ -1630,7 +1642,7 @@
       "location": "Westminster, CO",
       "season": "Not specified",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=bd52d617-bdc0-442a-b51a-d07b7755dbee&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58296"
     },
@@ -1642,7 +1654,7 @@
       "location": "West Bend, WI",
       "season": "Summer 2027",
       "posted": "2026-12-01",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=West+Bend&job=b52a4522-8274-4eac-bd48-69f4d632f979&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-thesilverlining.icims.com/jobs/3752/summer-2027-intern---it-software-engineer/job"
     },
@@ -1654,7 +1666,7 @@
       "location": "Little Rock, AR",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=ea2d33f8-5559-4c9e-950f-57afbba36e17&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890"
     },
@@ -1666,7 +1678,7 @@
       "location": "New York City, NY",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Blacksmith&job=2f4a032a-940f-4072-8e64-e760921b9f8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374"
     },
@@ -1678,7 +1690,7 @@
       "location": "Louisiana",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Coco&job=e689adec-d6a8-4d9e-b659-45bb06acc640&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a"
     },
@@ -1690,7 +1702,7 @@
       "location": "La Crosse, WI",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Dairynet&job=e98d1bcf-d2cc-499d-8647-ed03c6f1af18&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://dairynet.wd1.myworkdayjobs.com/dpccareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118"
     },
@@ -1702,7 +1714,7 @@
       "location": "Mandan, ND",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=National+Information+Solutions+Cooperative+%28NISC%29&job=de1645e1-55c1-4dfe-be2a-c5e6d484c8af&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/nisc/jobs/8430969"
     },
@@ -1714,7 +1726,7 @@
       "location": "San Francisco, CA",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Netic&job=9e802ace-85ef-43f5-8cf7-17943f08d4d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1"
     },
@@ -1726,7 +1738,7 @@
       "location": "Santa Clara, CA",
       "season": "Summer 2027",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=8f8de6c0-a2d2-4e3d-9680-60e6304ae1b1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
     },
@@ -1738,7 +1750,7 @@
       "location": "El Segundo, CA",
       "season": "Summer 2027",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=e7824c82-0c52-413a-a601-8e23e12fc41f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927"
     },
@@ -1750,7 +1762,7 @@
       "location": "Akron, OH",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Signetjewelers&job=49938ba7-a3cd-4fb3-a164-33286ae49680&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1"
     },
@@ -1762,7 +1774,7 @@
       "location": "Akron, OH",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Signetjewelers&job=23b95c13-ae53-4c8e-a868-212073eeb4fa&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731"
     },
@@ -1774,7 +1786,7 @@
       "location": "San Francisco, CA",
       "season": "Summer 2027",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Stand+Insurance&job=53e02c09-0c24-4660-9853-8103691f74e9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58"
     },
@@ -1786,7 +1798,7 @@
       "location": "Main Office",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Stbancorp&job=e1faefe0-14b3-4390-aff0-e9726b26449f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://stbancorp.wd5.myworkdayjobs.com/st_bank_careers/job/Main-Office/Intern-Systems-Product-Management_R-1809"
     },
@@ -1798,7 +1810,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Talentmanagementsolution&job=33f14b29-62aa-4900-8200-b7d0db2e9ea6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://talentmanagementsolution.wd3.myworkdayjobs.com/jonassoftwareusa/job/Remote---USA/Software-Engineer---Intern_R55584"
     },
@@ -1810,7 +1822,7 @@
       "location": "Dayton, OH",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=e88f2636-7cb8-4d4d-9f5f-4e7688561150&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163"
     },
@@ -1822,7 +1834,7 @@
       "location": "Portsmouth, NH",
       "season": "Not specified",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=d8083bd7-289e-48a2-92a1-66182eef8752&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965"
     },
@@ -1834,7 +1846,7 @@
       "location": "Foster City, CA",
       "season": "Summer 2027",
       "posted": "2026-11-30",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Zoox&job=83733e59-a4e4-4436-ab13-f4305d3f16ee&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d"
     },
@@ -1846,7 +1858,7 @@
       "location": "Lake Oswego, OR",
       "season": "Not specified",
       "posted": "2026-11-29",
-      "age": "10d",
+      "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=af5dd310-b577-43b1-a5e3-b60c3df0645f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214"
     },
@@ -1858,7 +1870,7 @@
       "location": "Remote, U.S.",
       "season": "Co-op",
       "posted": "2026-11-26",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Ancestry&job=d71a08bc-029c-40f3-833f-12b36b00aed8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505"
     },
@@ -1870,7 +1882,7 @@
       "location": "San Diego, CA",
       "season": "Not specified",
       "posted": "2026-11-26",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Asml&job=73e33ff3-cc6b-4c08-bf9e-d9d44b6d7f3b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478"
     },
@@ -1882,7 +1894,7 @@
       "location": "San Francisco, CA",
       "season": "Summer 2027",
       "posted": "2026-11-26",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=ATOMS+Careers+page&job=ba255edc-6722-45ae-883e-ac51d715c3a8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002"
     },
@@ -1894,7 +1906,7 @@
       "location": "Los Angeles, CA",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Apex+Technology%2C+Inc.&job=3faab9e7-37fc-44f9-a64c-e8f4a466b9ed&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915"
     },
@@ -1906,7 +1918,7 @@
       "location": "Los Angeles, CA",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Apex+Technology%2C+Inc.&job=082548df-ab53-460e-9c30-4b2c68f29189&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3"
     },
@@ -1918,7 +1930,7 @@
       "location": "Raleigh, NC",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=b44be02d-95af-4275-8387-2c81a1b4bf6e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430"
     },
@@ -1930,7 +1942,7 @@
       "location": "Raleigh, NC",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=8f21cc6e-56a9-4c90-ab23-e8e546e6747d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414440"
     },
@@ -1942,7 +1954,7 @@
       "location": "Raleigh, NC",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=c4cf3ce6-14b6-4d85-bc4b-880658d5245f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426"
     },
@@ -1954,7 +1966,7 @@
       "location": "Raleigh, NC",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=ddacd035-df07-4ae3-8baa-09a40c77d78b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436"
     },
@@ -1966,7 +1978,7 @@
       "location": "Raleigh, NC",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=0944624a-5ce6-46dc-ae67-d2986ee15a9b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414444"
     },
@@ -1978,7 +1990,7 @@
       "location": "Raleigh, NC",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=eaa163f4-ad4d-48e3-8b9a-3e33fe1bbd77&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414452"
     },
@@ -1990,7 +2002,7 @@
       "location": "Raleigh, NC",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=1ca0de9c-2016-4766-b8cc-028b3301ba1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448"
     },
@@ -2002,7 +2014,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Cohere+Technology+Group+LLC&job=f0f67497-d017-4136-a63d-8c5f755c0e0d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://coheretechnology.applytojob.com/apply/SORZIOlpxs"
     },
@@ -2014,7 +2026,7 @@
       "location": "Kent, WA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Digital+Control+Inc.&job=21a98c64-8693-4d8b-8faa-89afbd02c80b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/joECwE3UKLuR3bn7TRoLa5/software-engineering-intern-in-kent-at-digital-control-inc."
     },
@@ -2026,7 +2038,7 @@
       "location": "Pleasant Grove, UT",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Inscipher+Careers&job=c7e5a977-c66a-411e-9390-abb9ff1fb3e6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/inscipher-careers/jobs/a79113bc-e11e-47a3-9d4e-8847e5ff4c9c"
     },
@@ -2038,7 +2050,7 @@
       "location": "San Mateo, CA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=IXL+Learning&job=1e428e3f-7e5e-4c85-973e-f3f6cbcb00f7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.ixl.com/company/jobs?gh_jid=8963039002"
     },
@@ -2050,7 +2062,7 @@
       "location": "Golden, CO",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Lunaroutpost&job=7ab9067e-6800-4941-869a-76b15e2a11bb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lunaroutpost.bamboohr.com/careers/420"
     },
@@ -2062,7 +2074,7 @@
       "location": "Covington, OH",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Mariastechnology&job=6bdfeee7-fc85-4a13-953e-b899ea6a36ae&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://mariastechnology.bamboohr.com/careers/25"
     },
@@ -2074,7 +2086,7 @@
       "location": "Covington, OH",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Mariastechnology&job=36100991-01d6-42b3-bf00-f9d397b099de&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://mariastechnology.bamboohr.com/careers/27"
     },
@@ -2086,7 +2098,7 @@
       "location": "Santa Clara, CA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=NeuroSpark&job=120e3eb1-5d57-49aa-92ca-e678dec74bae&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/neurospark/jobs/d6274edb-bd4d-4286-baea-faafb196df42"
     },
@@ -2098,7 +2110,7 @@
       "location": "Huntington Beach, CA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Nikkiso+Clean+Energy+%26amp%3B+Industrial+Gases&job=1c8e5e8e-49ca-4ae1-a560-47c03b91ff7e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-nikkiso.icims.com/jobs/4528/product-management-intern/job"
     },
@@ -2110,7 +2122,7 @@
       "location": "Santa Clara, CA",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=d627a43c-72b0-469e-8d73-6b3459668534&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639"
     },
@@ -2122,7 +2134,7 @@
       "location": "Santa Clara, CA",
       "season": "Summer 2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=76b9112b-2d10-478d-a17d-33a627a53beb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178"
     },
@@ -2134,7 +2146,7 @@
       "location": "Reston, VA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=P+3+It&job=8d7c9b13-cb38-4540-a8ae-aa95a7bcd733&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://p3it.bamboohr.com/careers/37"
     },
@@ -2146,7 +2158,7 @@
       "location": "Missoula, MT",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Pathlabs&job=fb9abccc-c2a6-43a7-b425-a53a956565e7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://pathlabs.applytojob.com/apply/qW73dwA0iS"
     },
@@ -2158,7 +2170,7 @@
       "location": "Chicago, IL",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Prospect+Equities&job=7fa8feac-a5c4-4b67-af24-e6a239ff7968&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://prospectequities.applytojob.com/apply/XTbzSAcNtg"
     },
@@ -2170,7 +2182,7 @@
       "location": "Boston, MA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=bf41237f-ef72-4519-8245-06da27478831&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008"
     },
@@ -2182,7 +2194,7 @@
       "location": "Austin, TX",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=e583fb68-acfb-4880-a952-7726b564ced1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004"
     },
@@ -2194,7 +2206,7 @@
       "location": "Austin, TX",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=4bc5914e-17bb-4d32-b3d6-4bb1d4d4b963&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004"
     },
@@ -2206,7 +2218,7 @@
       "location": "Boston, MA",
       "season": "2027",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Statestreet&job=4e5df70b-e432-48e4-9d04-5a6a653dce1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504"
     },
@@ -2218,7 +2230,7 @@
       "location": "Milford, MA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job"
     },
@@ -2230,7 +2242,7 @@
       "location": "Atlanta_30360",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Whitecap&job=dc19696a-4477-4d94-bc19-3eba30e6a86e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://whitecap.wd1.myworkdayjobs.com/careers/job/Atlanta_30360/Corporate-Intern---Product-Strategy-Category-Management_WCJR-036680"
     },
@@ -2242,7 +2254,7 @@
       "location": "Burlingame, CA",
       "season": "Not specified",
       "posted": "2026-11-25",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Xona+Space+Systems&job=1e656ed9-61ec-47da-859f-edd006c3eddc&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab"
     },
@@ -2254,7 +2266,7 @@
       "location": "Los Angeles, CA",
       "season": "Summer 2027",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Apex+Technology%2C+Inc.&job=7f563e31-5092-4ac9-a7d3-ae49c54340d0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d"
     },
@@ -2266,7 +2278,7 @@
       "location": "Fairborn, OH",
       "season": "Summer 2027",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Aptima+Inc.+%28All+Jobs%29&job=c7391438-5da5-4844-8fdd-eb9c564d653f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662"
     },
@@ -2278,7 +2290,7 @@
       "location": "Virginia",
       "season": "Not specified",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=E+3+Federalsolutions&job=11dc8684-e987-40b3-af1a-db1cf512c984&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
     },
@@ -2290,7 +2302,7 @@
       "location": "New York City, NY",
       "season": "Summer 2027",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Fanatics+Collectibles&job=a28ef2c9-a299-4ed1-a7be-dde69f243b86&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009"
     },
@@ -2302,7 +2314,7 @@
       "location": "Bossier City, LA",
       "season": "Summer 2027",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=GDIT&job=da39ebc9-0423-40a1-a38c-0d1b8c5af7c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023"
     },
@@ -2314,7 +2326,7 @@
       "location": "Cincinnati, OH",
       "season": "Not specified",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=PatientPoint+-+Invite+Only&job=074bf93c-68dd-408c-91a4-a93cf27d86e2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005"
     },
@@ -2326,7 +2338,7 @@
       "location": "Virginia",
       "season": "Not specified",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=QinetiQ+US&job=fbb9d1ff-0022-496a-925b-72fd0021665c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
     },
@@ -2338,7 +2350,7 @@
       "location": "Boston, MA",
       "season": "Co-op",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=9b471173-8475-4729-a496-61d915d4c8c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008"
     },
@@ -2350,7 +2362,7 @@
       "location": "Palo Alto, CA",
       "season": "Winter 2027",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=7676e49b-528a-47da-98cf-4002b6608444&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766"
     },
@@ -2362,7 +2374,7 @@
       "location": "Needham, MA",
       "season": "Summer 2027",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=SharkNinja&job=a4d2b81d-1935-4119-afa0-26f2528458db&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006"
     },
@@ -2374,7 +2386,7 @@
       "location": "Needham, MA",
       "season": "Summer 2027",
       "posted": "2026-11-24",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=SharkNinja&job=b94005fd-b511-4238-9f85-003b6795f43e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006"
     },
@@ -2386,7 +2398,7 @@
       "location": "El Segundo, CA",
       "season": "2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=586e5b04-6071-4139-a32d-31e8bd4cdad8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineer-Undergrad-Intern_R016667"
     },
@@ -2398,7 +2410,7 @@
       "location": "Greensboro, NC",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=apexanalytix&job=4c84f770-b25b-45e5-8071-51d46797761e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19"
     },
@@ -2410,7 +2422,7 @@
       "location": "San Francisco, CA",
       "season": "Summer 2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Benchling&job=fb163c72-8083-4ba7-b234-a2864fc89f06&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099"
     },
@@ -2422,7 +2434,7 @@
       "location": "Austin, TX",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Cadence&job=8dd3925d-d26e-4232-8801-6a95ac9f432f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cadence.wd1.myworkdayjobs.com/univ_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251"
     },
@@ -2434,7 +2446,7 @@
       "location": "Silver Spring, MD",
       "season": "Summer",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Capital+Technology+Group&job=e346e3a9-6849-4412-8ad2-12eb1c3f99d5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007"
     },
@@ -2446,7 +2458,7 @@
       "location": "Austin, TX",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Contoro+Inc.&job=7112537c-5602-4efc-bc7a-1b991fc2e8be&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434"
     },
@@ -2458,7 +2470,7 @@
       "location": "Cary, NC",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=CWILL&job=ed6022fe-7cee-41dd-a022-bb0fb23f782f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/j/D6136D8314"
     },
@@ -2470,7 +2482,7 @@
       "location": "Cary, NC",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Cwill+Us&job=4f56a884-063e-460b-838e-07f735070afe&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/cwill-us/j/D6136D8314/"
     },
@@ -2482,7 +2494,7 @@
       "location": "Austin, TX",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Electric+Power+Engineers&job=486de34a-846c-4cd1-bc35-1a6031b315fc&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-epeconsulting.icims.com/jobs/2449/product-management-intern/job"
     },
@@ -2494,7 +2506,7 @@
       "location": "Los Angeles, CA",
       "season": "Summer 2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=First+Resonance&job=caf2a375-b99c-4d78-a9c4-aa515abcc5ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741"
     },
@@ -2506,7 +2518,7 @@
       "location": "Los Angeles, CA",
       "season": "Summer 2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=First+Resonance&job=38aa02b9-bf54-4da8-b9ef-275e6dd30e44&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7"
     },
@@ -2518,7 +2530,7 @@
       "location": "Sunnyvale, CA",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Illumio&job=d987a745-e6d5-4162-89e4-3cc0ae415735&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3"
     },
@@ -2530,7 +2542,7 @@
       "location": "Sunnyvale, CA",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Illumio&job=36c605b9-6728-409e-80b1-033f6bb1f502&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101"
     },
@@ -2542,7 +2554,7 @@
       "location": "Sunnyvale, CA",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Illumio&job=2932b8b1-e13b-4083-a68c-08f647ac9d44&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af"
     },
@@ -2554,7 +2566,7 @@
       "location": "Fairmont",
       "season": "Summer 2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Itw&job=25dc0900-ddc3-435a-a3f5-d0b2d8551c3f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356"
     },
@@ -2566,7 +2578,7 @@
       "location": "New York City, NY",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Oscar+Health&job=4c67aba7-c5aa-45d3-bba7-130b73ce7121&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://oscarhealth.com/careers/jobs?gh_jid=8407472"
     },
@@ -2578,7 +2590,7 @@
       "location": "Milwaukee, WI",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Rockwellautomation&job=441a80ce-e2e4-406e-b377-acdb9ee652ec&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1"
     },
@@ -2590,7 +2602,7 @@
       "location": "6555 Excellence Way, TX",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Sec&job=796a5ea2-5822-4188-81c1-81c9a805510f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374"
     },
@@ -2602,7 +2614,7 @@
       "location": "645 Clyde Avenue, CA",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Sec&job=2e861fc2-9b0c-41ad-980d-226d3b0e1744&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018"
     },
@@ -2614,7 +2626,7 @@
       "location": "Dallas, TX",
       "season": "Summer 2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=d8f4d88e-d23a-4fa8-9049-a4bfd7e62163&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503"
     },
@@ -2626,7 +2638,7 @@
       "location": "Centennial, CO",
       "season": "Summer 2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Sierraspace&job=c922f322-ab75-4bb4-a8dd-88ca41f36266&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sierraspace.wd1.myworkdayjobs.com/sierra_space_external_career_site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1"
     },
@@ -2638,7 +2650,7 @@
       "location": "Lexington, MA",
       "season": "Summer 2027",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Takeda&job=770c5951-53d4-4ec0-a34e-4756404244b0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Digital-Complaint-System-Developer_R0193480"
     },
@@ -2650,7 +2662,7 @@
       "location": "Lake Oswego, OR",
       "season": "Not specified",
       "posted": "2026-11-23",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Trimble&job=d0809bff-c76f-4a7b-aa2e-e03ce20cb869&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210"
     },
@@ -2662,7 +2674,7 @@
       "location": "Home Teleworkers, AZ",
       "season": "Not specified",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Aaaie&job=c056117c-c6f6-489f-9f28-bbd30e4c95e0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004"
     },
@@ -2674,7 +2686,7 @@
       "location": "El Segundo, CA",
       "season": "2027",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=d5ea1f95-61a3-45c6-be7d-df8505ab66e0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175"
     },
@@ -2686,7 +2698,7 @@
       "location": "US, WA, Seattle",
       "season": "2027",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
       "applySupported": false
@@ -2699,7 +2711,7 @@
       "location": "Front End Lead Trainee",
       "season": "Not specified",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=gianteagle&job=488e8ebc-ba2e-4c12-bc72-084059d2fa25&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/5878---Howe-Ave---Supermarket/Front-End-Lead-Trainee_397855"
     },
@@ -2711,7 +2723,7 @@
       "location": "Victor, NY",
       "season": "Co-op",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Gorbel&job=042e4928-0086-46c1-8a23-752e66be5771&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1"
     },
@@ -2723,7 +2735,7 @@
       "location": "New York City, NY",
       "season": "Summer 2027",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=iCapital&job=1bcb0ccf-0ef0-49e6-a9f0-a73e9aeeb12c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002"
     },
@@ -2735,7 +2747,7 @@
       "location": "Newark, CA",
       "season": "Summer 2027",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=34bdd557-878b-4f63-b152-4363c30b9602&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007"
     },
@@ -2747,7 +2759,7 @@
       "location": "6555 Excellence Way, TX",
       "season": "Not specified",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Sec&job=0ea0e2d4-3ad1-4e0f-884b-64f9f1bbb9d0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022"
     },
@@ -2759,7 +2771,7 @@
       "location": "USA Austin, TX",
       "season": "Not specified",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Symbotic&job=e91b74a7-d737-413b-98e3-66fcb13811bf&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1"
     },
@@ -2771,7 +2783,7 @@
       "location": "Troy, MI",
       "season": "Co-op",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Valeo&job=d27aafad-cd5f-4ad3-969b-05b946ac8814&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/Systems-Engineering-Co-Op--Software-_REQ2026071241"
     },
@@ -2783,7 +2795,7 @@
       "location": "(USA) Together Building AR Bentonville Home Office",
       "season": "Summer 2027",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Walmart&job=26e85a80-e0d5-4e72-8e70-57729ca999fe&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166"
     },
@@ -2795,7 +2807,7 @@
       "location": "Chelmsford, MA",
       "season": "Not specified",
       "posted": "2026-11-20",
-      "age": "19d",
+      "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Zoll&job=331db4d0-0b15-4006-bdc8-c0b1c220a39b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://zoll.wd5.myworkdayjobs.com/zollmedicalcorp/job/Chelmsford-MA/Software-Automation-Intern_R20929"
     },
@@ -2807,7 +2819,7 @@
       "location": "Seattle, WA",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Amperity&job=1b2ec54f-5f84-4d9e-82d5-b0f9eae8b0fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://amperity.com/careers?gh_jid=8393990#openpositions"
     },
@@ -2819,7 +2831,7 @@
       "location": "San Jose, CA",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Cadence&job=8c8297d7-6de2-4866-abe6-0da950569c34&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cadence.wd1.myworkdayjobs.com/univ_careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254"
     },
@@ -2831,7 +2843,7 @@
       "location": "Global Ministry Center",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Compassion&job=3b4ebf57-4970-4b52-834c-2ba54157a826&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/USA---Global-Ministry-Center/XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840"
     },
@@ -2843,7 +2855,7 @@
       "location": "Durham, NC",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=ENFOS&job=0cfc7720-225b-4b73-a77b-8c828ea5dcd3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/enfos/jobs/4469165009"
     },
@@ -2855,7 +2867,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=2fdf224c-0eca-4533-b33c-4596f7ea0468&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job"
     },
@@ -2867,7 +2879,7 @@
       "location": "Scottsdale, AZ",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=c7932348-5a7f-4022-b8df-8c9d6bd343b3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job"
     },
@@ -2879,7 +2891,7 @@
       "location": "PA Working at Home Pennsylvania",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=5fbe7508-ca04-4971-bcc4-17fc5755ec90&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159"
     },
@@ -2891,7 +2903,7 @@
       "location": "Fort Belvoir, VA",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=93c08f22-81ea-4d24-8695-4e7bc6442de6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1"
     },
@@ -2903,7 +2915,7 @@
       "location": "Newark, CA",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=dbbc9d6b-ff79-4b3a-9a31-e9fdb3c11234&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007"
     },
@@ -2915,7 +2927,7 @@
       "location": "Newark, CA",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=acdb71b0-4089-4cf2-a22a-a792bc7722b4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007"
     },
@@ -2927,7 +2939,7 @@
       "location": "Newark, CA",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=2940a455-e399-477d-9e5d-5e8cb2190d8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007"
     },
@@ -2939,7 +2951,7 @@
       "location": "Newark, CA",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=2db1d6ed-ef79-4fa3-9091-abe4eee00de0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007"
     },
@@ -2951,7 +2963,7 @@
       "location": "Dallas, TX",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Megger&job=6eaa9613-bad5-40a6-9b58-0a2a019265f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://megger.wd3.myworkdayjobs.com/meggercareers/job/Dallas-United-States/Product-Manager-Intern_JR100870"
     },
@@ -2963,7 +2975,7 @@
       "location": "Oakdale, MN",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Neogen&job=595dd77c-b497-4f59-b145-0d511f789e32&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale-MN/Software-or-Firmware-Engineer-Intern_REQ-11064"
     },
@@ -2975,7 +2987,7 @@
       "location": "Palo Alto, CA",
       "season": "Summer 2027",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Pivotal&job=16b3380c-357a-4fd0-b627-4e991011ca77&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d"
     },
@@ -2987,7 +2999,7 @@
       "location": "Boston, MA",
       "season": "Not specified",
       "posted": "2026-11-19",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Ptc&job=ad78419b-d5da-45f5-8a85-3dd738ac7ea7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015"
     },
@@ -2999,7 +3011,7 @@
       "location": "El Segundo, CA",
       "season": "2027",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=53e4c027-6da1-4b0c-a4ef-dd66b69a9430&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260"
     },
@@ -3011,7 +3023,7 @@
       "location": "Austin, Plaza on the Lake, TX",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Analogdevices&job=81760078-46f6-4ce7-aa4f-c4c05f60db2c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548"
     },
@@ -3023,7 +3035,7 @@
       "location": "MA, Framingham",
       "season": "Co-op",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Boseallaboutme&job=b204499b-4a89-41e0-9f22-9736fbd72314&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387"
     },
@@ -3035,7 +3047,7 @@
       "location": "Austin, TX",
       "season": "2027",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Cirrus+Logic&job=5dccff2b-d2d6-42f3-b96d-bd851566b84c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61"
     },
@@ -3047,7 +3059,7 @@
       "location": "Dallas, TX",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Copart&job=d14451b9-e272-4fe6-a114-27e746cc61ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1"
     },
@@ -3059,7 +3071,7 @@
       "location": "Cary, NC",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=CWILL&job=feb81dd3-4f85-464a-8123-b7743ee47bdb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/d6XArGo3RK5F5RDNeLe84b/hybrid-ai-agent-r%26d-trainee---full-stack-engineer---bilingual-mandarin-in-cary-at-cwill"
     },
@@ -3071,7 +3083,7 @@
       "location": "Cary, NC",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Cwill+Us&job=ec3d7b65-a86d-4280-8ebb-e2d0be2286fd&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/cwill-us/j/1BC6285A3C/"
     },
@@ -3083,7 +3095,7 @@
       "location": "Cincinnati, OH",
       "season": "Summer 2027",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Gaig&job=30f9abae-8c27-4bbc-86f5-f083f100e431&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919"
     },
@@ -3095,7 +3107,7 @@
       "location": "Afton, TX",
       "season": "2027",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Galaxy&job=75d6ae95-2a98-4f31-815d-6710ecf64593&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004"
     },
@@ -3107,7 +3119,7 @@
       "location": "Chicago, IL",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Hubinternational&job=98f99bdd-c9c4-4ed8-ae5a-a283f92b3aad&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542"
     },
@@ -3119,7 +3131,7 @@
       "location": "York-Pennsylvania-United States of America",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Jci&job=c4667523-ac5e-4bfb-a3d9-e87d578e3e74&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jci.wd5.myworkdayjobs.com/jci/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140"
     },
@@ -3131,7 +3143,7 @@
       "location": "Burlington-Massachusetts-United States of America",
       "season": "Co-op",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Jci&job=553f3d47-8ac2-4858-b380-355d2e83025a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jci.wd5.myworkdayjobs.com/jci/job/Burlington-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_EB00075408"
     },
@@ -3143,7 +3155,7 @@
       "location": "New York",
       "season": "Winter 2027",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Kira&job=3952a5db-7a26-4fcb-ba87-09209cd7d420&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe"
     },
@@ -3155,7 +3167,7 @@
       "location": "Milpitas, CA",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=KLA&job=7153c2a2-792d-4de5-aada-f0e023865176&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
@@ -3167,7 +3179,7 @@
       "location": "Brisbane, CA",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Mytra&job=998a9c04-c407-4353-a8f5-13548afc5b21&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292"
     },
@@ -3179,7 +3191,7 @@
       "location": "San Jose, CA",
       "season": "Not specified",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Samsung+Semiconductor&job=768f30b0-0093-4664-955c-e4c7052cfc2e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003"
     },
@@ -3191,7 +3203,7 @@
       "location": "Seattle, WA",
       "season": "Winter",
       "posted": "2026-11-18",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Truveta&job=b650a085-0d76-44d0-8ad4-17d5b24dea81&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/truveta/jobs/6249810004"
     },
@@ -3203,7 +3215,7 @@
       "location": "US, CA, Sunnyvale",
       "season": "Summer 2027",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
       "applySupported": false
@@ -3216,7 +3228,7 @@
       "location": "Santa Ana, CA",
       "season": "2027",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Anduril+Industries&job=3d00c98b-5fd0-479f-ba39-b8a22560b223&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007"
     },
@@ -3228,7 +3240,7 @@
       "location": "Greensboro, NC",
       "season": "Summer 2027",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=apexanalytix&job=b48e74dc-a6f5-4fbe-8a60-b601d86199d2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164"
     },
@@ -3240,7 +3252,7 @@
       "location": "Atlanta, GA",
       "season": "Not specified",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Falcomm&job=d618874e-0522-4040-af67-ed8aa5160ffa&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/wmaLJcw7iwc1vthupiZon2/ai%2Fml-software-engineer-undergraduate-intern---ai%2Fcad-integration-in-atlanta-at-falcomm"
     },
@@ -3252,7 +3264,7 @@
       "location": "Atlanta, GA",
       "season": "Not specified",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Falcomm&job=310476b7-3f6d-4d78-9af8-fb2dd5531a8c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/wXwbJJ34TGN8cM1b8pfZji/ai%2Fml-software-engineer-graduate-intern---ai%2Fcad-integration-in-atlanta-at-falcomm"
     },
@@ -3264,7 +3276,7 @@
       "location": "San Jose, CA",
       "season": "Not specified",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Lumentum&job=ebcb1714-f913-4763-b545-d3d5b9522666&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lumentum.wd5.myworkdayjobs.com/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729"
     },
@@ -3276,7 +3288,7 @@
       "location": "Santa Clara, CA",
       "season": "Summer 2027",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
     },
@@ -3288,7 +3300,7 @@
       "location": "Chicago, IL",
       "season": "Summer 2027",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=934a97c4-aafd-4299-9ea1-2eb8c91e4a14&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839"
     },
@@ -3300,7 +3312,7 @@
       "location": "Lincoln, NE",
       "season": "Summer 2027",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Nelnet&job=ecfdf3d3-c8f4-4645-b446-d7ab8aa74b2e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nelnet.wd1.myworkdayjobs.com/mynelnet/job/Lincoln-NE/Intern---IT-Software-Engineer--Summer-2027-_R23352"
     },
@@ -3312,7 +3324,7 @@
       "location": "Houston, TX",
       "season": "Not specified",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=9643d579-1daa-440b-b7a7-5e35c6b5aca7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DoD-SkillBridge-Internship---Cybersecurity-Software-and-Systems-Engineer_R0175558-1"
     },
@@ -3324,7 +3336,7 @@
       "location": "Princeton, NJ",
       "season": "Co-op",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=SRI+International&job=6efca9d9-5e81-494a-bc28-f48061a3f7d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-sri.icims.com/jobs/6541/drexel-university-co-op%3a-software-engineering-full-stack-development/job"
     },
@@ -3336,7 +3348,7 @@
       "location": "Princeton, NJ",
       "season": "2027",
       "posted": "2026-11-17",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Statestreet&job=9bb65cc4-19e2-4c94-8b59-b47cb34ecc0b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235"
     },
@@ -3348,7 +3360,7 @@
       "location": "New York City, NY",
       "season": "Summer 2027",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Addepar&job=364ea8f8-a58b-4cce-8c07-8c0538c000d6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/addepar1/jobs/8910324002"
     },
@@ -3360,7 +3372,7 @@
       "location": "Clarksburg, MD",
       "season": "2027",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Forterra&job=931b6243-fba7-4488-bc81-90a9aeb050ed&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395"
     },
@@ -3372,7 +3384,7 @@
       "location": "Cincinnati, OH",
       "season": "Year-round",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Gaig&job=79af342b-ccbc-4fb3-8e1f-e8f92b9b7a11&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Underwriting-Product-Management-Intern--Year-Round-_R9910-1"
     },
@@ -3384,7 +3396,7 @@
       "location": "Washington, DC",
       "season": "Not specified",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=I+3+Corps&job=ef80f51a-13f0-4bb9-b687-f22f6a2fdae3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-i3-corps.icims.com/jobs/5588/embedded-systems-reverse-engineer-intern/job"
     },
@@ -3396,7 +3408,7 @@
       "location": "Irving-Irving Corporate Office-3939 West John Carpenter Freeway",
       "season": "Not specified",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Michaels&job=c787524d-01de-4556-97d0-d105ea40da4a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731"
     },
@@ -3408,7 +3420,7 @@
       "location": "Irving-Irving Corporate Office-3939 West John Carpenter Freeway",
       "season": "Not specified",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Michaels&job=7ba7c4ca-1994-4214-bb65-debac9f97f65&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727"
     },
@@ -3420,7 +3432,7 @@
       "location": "State College, PA",
       "season": "Not specified",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Minitab&job=668fe579-1c3e-40aa-80b0-aebf2cb1caac&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/minitab/jobs/8200708003"
     },
@@ -3432,7 +3444,7 @@
       "location": "San Leandro, CA",
       "season": "Summer 2027",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Pacific+Fusion&job=880f01ec-c29b-4020-baff-6a3931abe4b1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009"
     },
@@ -3444,7 +3456,7 @@
       "location": "645 Clyde Avenue, CA",
       "season": "Not specified",
       "posted": "2026-11-16",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Sec&job=4bbfd1ea-036c-4c2e-947d-94bc3d8b3008&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020"
     },
@@ -3456,7 +3468,7 @@
       "location": "Seattle, WA",
       "season": "Summer 2027",
       "posted": "2026-11-15",
-      "age": "24d",
+      "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Fanatics+Collectibles&job=2bc848cb-2c8b-499e-a5f8-4212fd2a77de&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009"
     },
@@ -3468,7 +3480,7 @@
       "location": "Bedford, MA",
       "season": "Summer 2027",
       "posted": "2026-11-15",
-      "age": "24d",
+      "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Philips&job=62b359cf-3d3a-4c80-85a2-e1c685dba9d7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Upstream-Product-Management--MBA---PhD----Bedford--MA---Summer-2027_593145"
     },
@@ -3480,7 +3492,7 @@
       "location": "Germantown, MD",
       "season": "Co-op",
       "posted": "2026-11-15",
-      "age": "24d",
+      "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Viavisolutions&job=45c1d7b2-a65a-4dbe-a37f-7dba90c56467&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1"
     },
@@ -3492,7 +3504,7 @@
       "location": "US, VA, Herndon",
       "season": "Summer 2027",
       "posted": "2026-11-14",
-      "age": "25d",
+      "age": "26d",
       "url": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
       "applySupported": false
@@ -3505,7 +3517,7 @@
       "location": "US, OR, Umatilla",
       "season": "Summer 2027",
       "posted": "2026-11-14",
-      "age": "25d",
+      "age": "26d",
       "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
       "applySupported": false
@@ -3518,7 +3530,7 @@
       "location": "Boston, MA",
       "season": "Summer 2027",
       "posted": "2026-11-14",
-      "age": "25d",
+      "age": "26d",
       "url": "https://applyguy.ai/jobs?company=Ptc&job=04007034-4a6d-46af-8f33-1c4d501b0a20&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943"
     },
@@ -3530,7 +3542,7 @@
       "location": "Cary, NC",
       "season": "Summer 2027",
       "posted": "2026-11-14",
-      "age": "25d",
+      "age": "26d",
       "url": "https://applyguy.ai/jobs?company=SAS&job=e979c43b-0397-439b-a8ad-45b127361642&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-sas.icims.com/jobs/43309/summer-2027---iot-product-strategy-intern-%28master%27s%29/job"
     },
@@ -3542,7 +3554,7 @@
       "location": "New York City, NY",
       "season": "Summer 2027",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Addepar&job=6d629c0f-2f7a-4136-a61e-18b98ca5b986&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002"
     },
@@ -3554,7 +3566,7 @@
       "location": "Washington, DC",
       "season": "Not specified",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Atalanta&job=930c93a0-0f9e-47d0-abbe-f3d7adc4fff4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/atalanta/52011b21-df9a-4304-81a9-005a79f55335"
     },
@@ -3566,7 +3578,7 @@
       "location": "Lincolnshire, IL",
       "season": "Not specified",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Campingworld&job=8ea9535d-5e80-4b3f-bf60-936f6dd96586&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://campingworld.wd5.myworkdayjobs.com/jobs/job/Lincolnshire-IL/New-Product-Development-Product-Management-Intern_26_09086"
     },
@@ -3578,7 +3590,7 @@
       "location": "Austin, TX",
       "season": "Not specified",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Electric+Power+Engineers&job=7b28fdf0-487c-455e-9ee5-23c6739c00ad&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-epeconsulting.icims.com/jobs/2448/software-power-systems-engineering-intern/job"
     },
@@ -3590,7 +3602,7 @@
       "location": "Chaska, MN",
       "season": "Not specified",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Entegris&job=fe9523da-54ca-4f08-8e5d-8135448ade32&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
     },
@@ -3602,7 +3614,7 @@
       "location": "Brentwood, TN",
       "season": "Not specified",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=IDEMIA+North+America&job=98ad4588-7952-4e4d-84c4-b77c5277a71e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://uscareers-idemia.icims.com/jobs/8642/software-engineering-internship---enrollment-and-credentialing-services/job"
     },
@@ -3614,7 +3626,7 @@
       "location": "Raleigh, NC",
       "season": "Not specified",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Martinmarietta&job=50e90128-70fe-4b2e-a6df-864b641ac7b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
     },
@@ -3626,7 +3638,7 @@
       "location": "Mountain View, CA",
       "season": "Summer 2027",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Reliable+Robotics+Corporation&job=c4cd4e7e-0705-4991-9487-316eb52633f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed"
     },
@@ -3638,7 +3650,7 @@
       "location": "San Jose, CA",
       "season": "Not specified",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Samsung+Semiconductor&job=9f1e235e-f944-4364-b4c1-5f9fcff96eb2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003"
     },
@@ -3650,7 +3662,7 @@
       "location": "New York City, NY",
       "season": "Spring 2027",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=tarte+cosmetics&job=47abfbc8-6dfa-4719-a1c9-6bb859336d3c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/j/EE4FD02D52"
     },
@@ -3662,7 +3674,7 @@
       "location": "Troy, MI",
       "season": "Year-round",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Valeo&job=84cc147b-cb0a-4823-8f2d-ab4d8b5a0698&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794"
     },
@@ -3674,7 +3686,7 @@
       "location": "Menomonee Falls, WI",
       "season": "2027",
       "posted": "2026-11-13",
-      "age": "26d",
+      "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Wattswater&job=ccb645a2-8d4e-4411-a4ce-bc0fb0e4eedf&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1"
     },
@@ -3686,7 +3698,7 @@
       "location": "Lawrence, KS",
       "season": "Not specified",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=AeroVironment&job=aafb9f86-7df8-4c80-9847-8b7aa9a6b35b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://avav.wd1.myworkdayjobs.com/avav/job/Lawrence-KS/Software-Engineering-Intern_9360"
     },
@@ -3698,7 +3710,7 @@
       "location": "Draper, UT",
       "season": "Co-op",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Ancestry&job=d4e309c1-1043-4a6d-a10f-caf759cfa6a5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434"
     },
@@ -3710,7 +3722,7 @@
       "location": "Lemont, IL",
       "season": "Not specified",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Argonne&job=a9b5a908-1bb1-4fc7-a38d-d9a0e303a591&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://argonne.wd1.myworkdayjobs.com/edu_pub/job/Lemont-IL-USA/Intern---Business-Information-Systems--Enterprise-Software-Solutions_423702"
     },
@@ -3722,7 +3734,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=4edf3150-4a1b-4040-9d2f-06833bad9237&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/tXmrdKqahzbc6UpS7LySpr/remote-frontend-engineering-intern-in-united-states-at-bask-health"
     },
@@ -3734,7 +3746,7 @@
       "location": "Colorado Springs, CO",
       "season": "Not specified",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Entegris&job=040ef3f8-d012-4b15-923e-c7e21179587b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838"
     },
@@ -3746,7 +3758,7 @@
       "location": "Middletown, RI",
       "season": "Summer 2027",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=efdde3da-db17-4fca-8b32-61a2d0a4070a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75808/software-systems-engineering-intern-%28summer-2027%29/job"
     },
@@ -3758,7 +3770,7 @@
       "location": "Pittsfield, MA",
       "season": "Not specified",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=d64ef59b-ba47-43c5-b7e2-514b1767ec33&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/76780/software-asset-management-intern-administrative/job"
     },
@@ -3770,7 +3782,7 @@
       "location": "Middletown, RI",
       "season": "Summer 2027",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=745f208e-3086-4cb4-8561-86959e541b6f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75808/software-systems-engineering-intern-%28summer-2027%29/job"
     },
@@ -3782,7 +3794,7 @@
       "location": "Pittsfield, MA",
       "season": "Not specified",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=9f712fd4-ea9d-4c45-bf7a-73516f3f16ff&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/76780/software-asset-management-intern-administrative/job"
     },
@@ -3794,7 +3806,7 @@
       "location": "San Jose, CA",
       "season": "Summer 2027",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Muon+Space&job=cef47f6d-5343-4b65-a30b-490fab9a55e6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007"
     },
@@ -3806,7 +3818,7 @@
       "location": "Bohemia, NY",
       "season": "Spring 2027",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=North+Atlantic+Industries%2C+Inc&job=f40ad4ec-661b-49f9-8775-bf4e82dc4910&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112"
     },
@@ -3818,7 +3830,7 @@
       "location": "Boston, MA",
       "season": "Summer 2027",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Ptc&job=881c9ec2-2926-48e5-82d4-2c8e080f4e8a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926"
     },
@@ -3830,7 +3842,7 @@
       "location": "San Diego, CA",
       "season": "Summer 2027",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=d7b9bb33-b511-45ae-a7ef-22c4909b00f9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a"
     },
@@ -3842,7 +3854,7 @@
       "location": "San Jose, CA",
       "season": "Not specified",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=SK+hynix+memory+solutions+America+Inc.&job=b1d48533-dee2-4dc6-9f25-ff0f60d6510d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4504499009"
     },
@@ -3854,7 +3866,7 @@
       "location": "Los Angeles, CA",
       "season": "Summer 2027",
       "posted": "2026-11-12",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Vital+Lyfe&job=fbcd2263-39ba-4b7a-a2ee-0273cc0d1fb3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942"
     },
@@ -3866,7 +3878,7 @@
       "location": "Greensboro, NC",
       "season": "Summer 2027",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=apexanalytix&job=cf5e275f-43f3-4e88-8dd7-fd236d39a7dd&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/apexanalytix-careers/jobs/116e13fe-7202-45ba-a119-a81af4fcb4b9"
     },
@@ -3878,7 +3890,7 @@
       "location": "San Francisco, CA",
       "season": "Summer 2027",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Astranis&job=3d9ce4e2-7dce-4d11-9a10-46f0d5151219&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/astranis/jobs/4704569006"
     },
@@ -3890,7 +3902,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=eabeefaa-7a7c-4bce-9839-48a497ac82ba&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/wZxcUETqPH9cSBcVGwsbvy/remote-software-engineering-intern-in-united-states-at-bask-health"
     },
@@ -3902,7 +3914,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=d8ab9129-17fd-4361-9218-22a88f484933&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/oyAFgUh8H2ckdr18Cz2qqh/remote-backend-engineering-intern-in-united-states-at-bask-health"
     },
@@ -3914,7 +3926,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=48ed28c5-c451-4eac-a6b2-a7974c617a6e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/jasvKH17A76YaXxLgpMnTq/remote-product-operations-intern-in-united-states-at-bask-health"
     },
@@ -3926,7 +3938,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=70b3300f-9a2e-406c-bd71-70a5b3720f37&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/j/90535FE8AA"
     },
@@ -3938,7 +3950,7 @@
       "location": "Remote, U.S.",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=3c655b1b-48a5-40e0-ad71-08cabb2ec831&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/8AHjBUBJNqobUsGB6UcoJz/remote-product-management-intern-in-united-states-at-bask-health"
     },
@@ -3950,7 +3962,7 @@
       "location": "Remote, U.S.",
       "season": "Apprenticeship",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=8d7c7a29-1f88-4ab1-a7ff-a7ec18092494&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/jnp9iJexU1tA1hY5AQQ4Uo/remote-apprentice-product-manager-in-united-states-at-bask-health"
     },
@@ -3962,7 +3974,7 @@
       "location": "MA, Framingham",
       "season": "Co-op",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Boseallaboutme&job=16ff58e6-773d-4cbc-af5e-7025e6d68829&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372"
     },
@@ -3974,7 +3986,7 @@
       "location": "State College, PA",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Minitab&job=0347ed6e-f455-41e6-8cc8-5e576b01bb9c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/minitab/jobs/8200698003"
     },
@@ -3986,7 +3998,7 @@
       "location": "Mequon, WI",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Rockwellautomation&job=1fcb9053-cd55-40a8-b192-059151de0117&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1"
     },
@@ -3998,7 +4010,7 @@
       "location": "Cedar Rapids, IA",
       "season": "Summer 2027",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=b0a273a0-91eb-478b-a4b2-358ff5323658&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055"
     },
@@ -4010,7 +4022,7 @@
       "location": "Carmel, IN",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Zotec+Partners&job=63a86ed7-0a2e-4087-8907-e4f29f30c4a3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://zotecpartners.applytojob.com/apply/kZD502wRCY"
     },
@@ -4022,7 +4034,7 @@
       "location": "Carmel, IN",
       "season": "Not specified",
       "posted": "2026-11-11",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Zotec+Partners&job=3543c425-fd64-4a7b-8654-56c938fd7c72&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://zotecpartners.applytojob.com/apply/EGGe30UqYo"
     },
@@ -4034,21 +4046,9 @@
       "location": "New York City, NY",
       "season": "Summer 2027",
       "posted": "2026-11-10",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Addepar&job=ef09c094-5350-4558-b0a6-79616f2872ce&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002"
-    },
-    {
-      "id": "4617507d-4374-4136-8ce9-0760b3331bd2",
-      "company": "Cisco",
-      "title": "Software Engineer Embedded Systems I (Intern) - United States",
-      "category": "Software Engineering",
-      "location": "San Jose California",
-      "season": "Not specified",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Cisco&job=4617507d-4374-4136-8ce9-0760b3331bd2&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-I--Intern----United-States_2024641-1"
     },
     {
       "id": "e36a7df1-5541-4b02-a33d-2082e5c1cf3c",
@@ -4058,7 +4058,7 @@
       "location": "San Antonio, TX",
       "season": "Not specified",
       "posted": "2026-11-10",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=e36a7df1-5541-4b02-a33d-2082e5c1cf3c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job"
     },
@@ -4070,21 +4070,9 @@
       "location": "San Antonio, TX",
       "season": "Not specified",
       "posted": "2026-11-10",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=cc35903e-b2c4-406d-a0ba-f768fa63492a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job"
-    },
-    {
-      "id": "d6b78cc0-d0e3-4c57-adc4-ef117ac7b120",
-      "company": "Motorolasolutions",
-      "title": "Software System Technologist Intern (Summer 2027 Internship)",
-      "category": "Software Engineering",
-      "location": "Allen, TX",
-      "season": "Summer 2027",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=d6b78cc0-d0e3-4c57-adc4-ef117ac7b120&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511"
     },
     {
       "id": "5e0b4dab-a9af-48e5-a48f-f3c0ef5fdd68",
@@ -4094,45 +4082,9 @@
       "location": "Denver, CO",
       "season": "Not specified",
       "posted": "2026-11-10",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=5e0b4dab-a9af-48e5-a48f-f3c0ef5fdd68&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e"
-    },
-    {
-      "id": "926ced64-47b4-4491-894a-93518294ed0a",
-      "company": "Parspec",
-      "title": "Product Management Intern, Agentic AI",
-      "category": "Product",
-      "location": "San Mateo, CA",
-      "season": "Not specified",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Parspec&job=926ced64-47b4-4491-894a-93518294ed0a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56"
-    },
-    {
-      "id": "aff5ee5c-6740-4964-9b65-ecece7dcd389",
-      "company": "REGENT",
-      "title": "Mission Software Engineering Intern (Summer)",
-      "category": "Software Engineering",
-      "location": "North Kingstown, RI",
-      "season": "Summer",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=REGENT&job=aff5ee5c-6740-4964-9b65-ecece7dcd389&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa"
-    },
-    {
-      "id": "449aafda-4604-4ab0-b32f-45a91e050f27",
-      "company": "REGENT",
-      "title": "Embedded Software Engineering Intern (Summer)",
-      "category": "Software Engineering",
-      "location": "North Kingstown, RI",
-      "season": "Summer",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=REGENT&job=449aafda-4604-4ab0-b32f-45a91e050f27&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/regent/9f25824f-486e-4d3a-b444-116b474619d7"
     },
     {
       "id": "775ab20b-04bd-4939-9bcd-a99f91ae35e4",
@@ -4142,7 +4094,7 @@
       "location": "Palo Alto, CA",
       "season": "Summer 2027",
       "posted": "2026-11-10",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=775ab20b-04bd-4939-9bcd-a99f91ae35e4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601"
     },
@@ -4154,45 +4106,9 @@
       "location": "Cary, NC",
       "season": "Summer 2027",
       "posted": "2026-11-10",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=SAS&job=b40dce14-d7bd-4279-9e5c-6127b543de42&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-sas.icims.com/jobs/42765/summer-2027---evaas-instructional-design-e-learning-developer-intern/job"
-    },
-    {
-      "id": "c71e28ae-08b4-4289-a20c-72460856486c",
-      "company": "Skydio",
-      "title": "Hardware In Loop (HIL) Software Engineer Intern - Winter 2027",
-      "category": "Software Engineering",
-      "location": "San Mateo, CA",
-      "season": "Winter 2027",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Skydio&job=c71e28ae-08b4-4289-a20c-72460856486c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded"
-    },
-    {
-      "id": "65f22701-d6f6-4325-8775-211a3996ffb6",
-      "company": "Skydio",
-      "title": "Middleware Software Engineer Intern - Summer 2027",
-      "category": "Software Engineering",
-      "location": "San Mateo, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Skydio&job=65f22701-d6f6-4325-8775-211a3996ffb6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03"
-    },
-    {
-      "id": "7eb25954-2a8d-40b9-b68d-a96c0c755859",
-      "company": "Thomsonreuters",
-      "title": "Software Engineer Co-Op",
-      "category": "Software Engineering",
-      "location": "New York",
-      "season": "Co-op",
-      "posted": "2026-11-10",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Thomsonreuters&job=7eb25954-2a8d-40b9-b68d-a96c0c755859&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587"
     }
   ]
 }
