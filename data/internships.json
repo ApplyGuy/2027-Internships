@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:10:05.394Z",
+  "updatedAt": "2026-12-10T04:20:10.195Z",
   "jobs": [
     {
       "id": "582fea1e-2288-42bc-899c-adb95900572c",
@@ -36,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Cisco&job=9de0c3bd-217e-48b9-92af-178c06d645ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710"
+    },
+    {
+      "id": "87d68579-5c64-440b-aa71-bf7a6012b00d",
+      "company": "UX Woman",
+      "title": "Entry Level Product Manager Apprenticeship",
+      "category": "Product",
+      "location": "Remote, U.S.",
+      "season": "Apprenticeship",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=UX+Woman&job=87d68579-5c64-440b-aa71-bf7a6012b00d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ux-woman.breezy.hr/p/a20596efa239-entry-level-product-manager-apprenticeship"
     },
     {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
@@ -288,6 +300,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=b34c5770-710d-41f8-a979-27d85385e0c9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"
+    },
+    {
+      "id": "f7d1d41c-d7de-4d8e-a67f-45138b483ab2",
+      "company": "UX Woman",
+      "title": "Entry Level Product Manager Apprenticeship",
+      "category": "Product",
+      "location": "Philadelphia, PA",
+      "season": "Apprenticeship",
+      "posted": "2026-12-09",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=UX+Woman&job=f7d1d41c-d7de-4d8e-a67f-45138b483ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ux-woman.breezy.hr/p/9ee4a806d775-entry-level-product-manager-apprenticeship"
     },
     {
       "id": "52bf93f2-4afb-4e37-91ce-5fdf7f4a2805",
