@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:20:03.504Z",
+  "updatedAt": "2026-12-10T17:30:04.267Z",
   "jobs": [
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
@@ -72,6 +72,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=bc35b68f-eaf6-47d5-8cd4-c4fac150afc9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553"
+    },
+    {
+      "id": "f0e64c13-372b-4893-8700-836630fe7edb",
+      "company": "Pae",
+      "title": "Software Programmer Intern",
+      "category": "Software Engineering",
+      "location": "Tullahoma, TN",
+      "season": "Not specified",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=f0e64c13-372b-4893-8700-836630fe7edb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0177692"
     },
     {
       "id": "e42aa36c-c3c2-450e-9ad2-1b8c4947a720",
@@ -192,18 +204,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=8dfc6c60-88af-48ba-b863-5844fc35f6f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job"
-    },
-    {
-      "id": "5032871b-6f8e-489f-a2db-bf4a206dca4b",
-      "company": "Gd Ais",
-      "title": "Software Intern Engineer for Crypto and Cross Domain Solutions",
-      "category": "Software Engineering",
-      "location": "Scottsdale, AZ",
-      "season": "Not specified",
-      "posted": "2026-12-09",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=5032871b-6f8e-489f-a2db-bf4a206dca4b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job"
     },
     {
       "id": "647c0036-7402-40ed-8702-694449d791e9",
