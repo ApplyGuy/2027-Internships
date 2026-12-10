@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:10:03.455Z",
+  "updatedAt": "2026-12-10T21:20:04.321Z",
   "jobs": [
     {
       "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Cisco&job=9de0c3bd-217e-48b9-92af-178c06d645ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710"
+    },
+    {
+      "id": "aa04e213-68c4-426f-aecc-feb446e60300",
+      "company": "Danaher",
+      "title": "Product Management Intern",
+      "category": "Product",
+      "location": "Logan, UT",
+      "season": "Not specified",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Danaher&job=aa04e213-68c4-426f-aecc-feb446e60300&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Product-Management-Intern_R1322584"
     },
     {
       "id": "79ac3a25-d25d-44fd-92b6-0d199c92887a",
