@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-349-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-350-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **349** active U.S. internships posted within the last **30 days**
+- **350** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 10, 2026, 11:50 AM PST**
+- Last refresh: **Dec 10, 2026, 12:10 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,12 +34,13 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**287 open roles**
+**288 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
 | Cisco | Software Engineer Data & AI I (Intern) – United States | Fulton, MD | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Cisco&job=b2ab2097-9ba0-484f-ab70-7695502e396b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704) |
 | Cisco | Software Engineer Full Stack Backend I (Intern) – United States | Fulton Maryland | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Cisco&job=9de0c3bd-217e-48b9-92af-178c06d645ef&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710) |
+| Draper | Software Engineering Intern (Summer 2027) | Cambridge, MA | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Draper&job=79ac3a25-d25d-44fd-92b6-0d199c92887a&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://draper.wd5.myworkdayjobs.com/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
 | Formfactor | Intern, Automation Software Engineer | Livermore, CA | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Formfactor&job=5a7afaf6-cbfd-40a3-9e27-91b486fa4e0a&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://formfactor.wd1.myworkdayjobs.com/ffi-careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588) |
 | Jci | Software Engineering Intern | Glendale-Wisconsin-United States of America | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Jci&job=4999cb05-4ac1-4f9e-947d-bbf8c9528fd4&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jci.wd5.myworkdayjobs.com/jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) |
 | Leidos | Software Engineering Intern | Huntsville, AL | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Leidos&job=e15f6f62-5863-4639-91ac-e2d97a9cc89e&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Software-Engineering-Intern_R-00198842) |
