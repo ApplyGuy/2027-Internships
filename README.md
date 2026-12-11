@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-346-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-347-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **346** active U.S. internships posted within the last **30 days**
+- **347** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 11, 2026, 1:50 PM PST**
+- Last refresh: **Dec 11, 2026, 2:05 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,7 +34,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**288 open roles**
+**289 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -47,6 +47,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Motorolasolutions | Software Engineer Cybersecurity Services - 2027 Summer Internship | Missouri | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Motorolasolutions&job=9700e6bd-d30c-48ee-80e5-7d7c4c89545b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1) |
 | Northrop Grumman | 2027  Software Engineer Intern - Chantilly VA | Chantilly, VA | 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Northrop+Grumman&job=561c707d-8406-4afb-a56c-5b9f04c5e4b9&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) |
 | Planet | Intern, Software Engineer - Enterprise AI | San Francisco, CA | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Planet&job=44884159-6fab-4854-9c56-51d90eda0b9f&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
+| Rescale | Intern - Software Engineer, Agent Platform | Remote, U.S. | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Rescale&job=466b50da-b42e-4a83-8924-d0f9be75cda2&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) |
 | Rocket Lab Corporation | Flight Software Intern Summer 2027 | Long Beach, CA | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Rocket+Lab+Corporation&job=8b7558d3-5fd9-4ab1-ae94-935d9aa9d6a3&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | Smartsheet Job Ads | Software Engineering Internship - AI Experience Team | Bellevue, WA | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=39160f90-855f-4fbf-85eb-ad4201b897a9&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | Trimble | Software Testing Engineer Intern | Westminster, CO | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Trimble&job=03a6e761-3583-49c4-a2a5-3d6422e33cdf&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077) |
@@ -218,7 +219,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | SambaNova Systems | Machine Learning Engineer Intern | Austin, TX | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=SambaNova+Systems&job=e583fb68-acfb-4880-a952-7726b564ced1&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) |
 | SambaNova Systems | ML Infrastructure Engineer Intern | Austin, TX | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=SambaNova+Systems&job=4bc5914e-17bb-4d32-b3d6-4bb1d4d4b963&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) |
 | Statestreet | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, MA | 2027 | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Statestreet&job=4e5df70b-e432-48e4-9d04-5a6a653dce1b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
-| Waters Corporation | IT Intern - Software Development Platform Engineer | Milford, MA | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://uscareers-waters.icims.com/jobs/30388/2026-30388/job) |
+| Waters Corporation | IT Intern - Software Development Platform Engineer | Milford, MA | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job) |
 | Xona Space Systems | Software Engineering (Engineering Productivity) Intern | Burlingame, CA | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Xona+Space+Systems&job=1e656ed9-61ec-47da-859f-edd006c3eddc&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab) |
 | Apex Technology, Inc. | Software Engineer, Test Automation Internship (Summer 2027) | Los Angeles, CA | Summer 2027 | 17d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Apex+Technology%2C+Inc.&job=7f563e31-5092-4ac9-a7d3-ae49c54340d0&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d) |
 | Aptima Inc. (All Jobs) | Software Engineer Intern (Summer 2027) | Fairborn, OH | Summer 2027 | 17d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Aptima+Inc.+%28All+Jobs%29&job=c7391438-5da5-4844-8fdd-eb9c564d653f&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) |
