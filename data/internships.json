@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-11T21:20:04.420Z",
+  "updatedAt": "2026-12-11T21:30:20.417Z",
   "jobs": [
+    {
+      "id": "805d4fcd-1136-4abc-8cc5-ce984d94d4ca",
+      "company": "apexanalytix",
+      "title": "Application Developer Internship",
+      "category": "Software Engineering",
+      "location": "Greensboro, NC",
+      "season": "Not specified",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=apexanalytix&job=805d4fcd-1136-4abc-8cc5-ce984d94d4ca&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a"
+    },
     {
       "id": "6ea0bf03-4f53-4072-97c8-c4602e88706b",
       "company": "Carmax",
@@ -120,18 +132,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=39160f90-855f-4fbf-85eb-ad4201b897a9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"
-    },
-    {
-      "id": "af95c8a5-2be0-4b8e-86dd-291347e61865",
-      "company": "Trimble",
-      "title": "DevOps Engineering Intern",
-      "category": "Software Engineering",
-      "location": "Lake Oswego, OR",
-      "season": "Not specified",
-      "posted": "2026-12-11",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Trimble&job=af95c8a5-2be0-4b8e-86dd-291347e61865&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844"
     },
     {
       "id": "03a6e761-3583-49c4-a2a5-3d6422e33cdf",
