@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:10:04.874Z",
+  "updatedAt": "2026-12-11T21:20:04.420Z",
   "jobs": [
     {
       "id": "6ea0bf03-4f53-4072-97c8-c4602e88706b",
@@ -38,6 +38,18 @@
       "listingUrl": "https://carmax.wd1.myworkdayjobs.com/external/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462"
     },
     {
+      "id": "f3be8571-9d89-4835-b98d-35de580e552d",
+      "company": "GDIT",
+      "title": "Summer 2027 Artificial Intelligence / Software Developer Internship",
+      "category": "Software Engineering",
+      "location": "Sterling, VA",
+      "season": "Summer 2027",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=GDIT&job=f3be8571-9d89-4835-b98d-35de580e552d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1"
+    },
+    {
       "id": "21b80926-7830-40f2-af9e-26283d86d5c0",
       "company": "Gevernova",
       "title": "GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027",
@@ -48,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Gevernova&job=21b80926-7830-40f2-af9e-26283d86d5c0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-1"
+    },
+    {
+      "id": "9700e6bd-d30c-48ee-80e5-7d7c4c89545b",
+      "company": "Motorolasolutions",
+      "title": "Software Engineer Cybersecurity Services - 2027 Summer Internship",
+      "category": "Software Engineering",
+      "location": "Missouri",
+      "season": "Summer 2027",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=9700e6bd-d30c-48ee-80e5-7d7c4c89545b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1"
     },
     {
       "id": "561c707d-8406-4afb-a56c-5b9f04c5e4b9",
@@ -84,6 +108,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Rocket+Lab+Corporation&job=8b7558d3-5fd9-4ab1-ae94-935d9aa9d6a3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003"
+    },
+    {
+      "id": "39160f90-855f-4fbf-85eb-ad4201b897a9",
+      "company": "Smartsheet Job Ads",
+      "title": "Software Engineering Internship - AI Experience Team",
+      "category": "Software Engineering",
+      "location": "Bellevue, WA",
+      "season": "Not specified",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=39160f90-855f-4fbf-85eb-ad4201b897a9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"
     },
     {
       "id": "af95c8a5-2be0-4b8e-86dd-291347e61865",
