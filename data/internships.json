@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:50:02.158Z",
+  "updatedAt": "2026-12-11T04:05:27.141Z",
   "jobs": [
     {
       "id": "38cb798a-c127-4ed3-adaa-88cfcfc2a377",
@@ -1045,6 +1045,19 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"
+    },
+    {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "4d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
@@ -3496,6 +3509,19 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
+      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
+      "company": "Microsoft",
+      "title": "Research Intern - AI Software Systems",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-18",
+      "age": "23d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "applySupported": false
+    },
+    {
       "id": "768f30b0-0093-4664-955c-e4c7052cfc2e",
       "company": "Samsung Semiconductor",
       "title": "Intern, SSD Firmware Engineer",
@@ -3603,6 +3629,19 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
+    },
+    {
+      "id": "custom:microsoft:3e0836a94e9ca282ffae",
+      "company": "Microsoft",
+      "title": "Research Intern - Firmware Security",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-17",
+      "age": "24d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -3929,6 +3968,19 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Martinmarietta&job=50e90128-70fe-4b2e-a6df-864b641ac7b5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
+    },
+    {
+      "id": "custom:microsoft:481b7f838d269ee17891",
+      "company": "Microsoft",
+      "title": "Research Intern - MSR Software-Hardware Co-design",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-13",
+      "age": "28d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+      "applySupported": false
     },
     {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
