@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:40:04.522Z",
+  "updatedAt": "2026-12-11T21:50:04.621Z",
   "jobs": [
     {
       "id": "805d4fcd-1136-4abc-8cc5-ce984d94d4ca",
@@ -1129,19 +1129,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "4d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
@@ -3101,18 +3088,6 @@
       "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1"
     },
     {
-      "id": "d27aafad-cd5f-4ad3-969b-05b946ac8814",
-      "company": "Valeo",
-      "title": "Systems Engineering Co-Op (Software)",
-      "category": "Software Engineering",
-      "location": "Troy, MI",
-      "season": "Co-op",
-      "posted": "2026-11-20",
-      "age": "21d",
-      "url": "https://applyguy.ai/jobs?company=Valeo&job=d27aafad-cd5f-4ad3-969b-05b946ac8814&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/Systems-Engineering-Co-Op--Software-_REQ2026071241"
-    },
-    {
       "id": "26e85a80-e0d5-4e72-8e70-57729ca999fe",
       "company": "Walmart",
       "title": "Summer 2027 MBA Intern: APD Product Manager - MBA",
@@ -3497,19 +3472,6 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
-      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Software Systems",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "23d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "applySupported": false
-    },
-    {
       "id": "768f30b0-0093-4664-955c-e4c7052cfc2e",
       "company": "Samsung Semiconductor",
       "title": "Intern, SSD Firmware Engineer",
@@ -3604,19 +3566,6 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
-    },
-    {
-      "id": "custom:microsoft:3e0836a94e9ca282ffae",
-      "company": "Microsoft",
-      "title": "Research Intern - Firmware Security",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-17",
-      "age": "24d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -3945,19 +3894,6 @@
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
     },
     {
-      "id": "custom:microsoft:481b7f838d269ee17891",
-      "company": "Microsoft",
-      "title": "Research Intern - MSR Software-Hardware Co-design",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-13",
-      "age": "28d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "applySupported": false
-    },
-    {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
       "company": "Reliable Robotics Corporation",
       "title": "Flight Software Engineer Intern (Summer 2027)",
@@ -4196,18 +4132,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Vital+Lyfe&job=fbcd2263-39ba-4b7a-a2ee-0273cc0d1fb3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942"
-    },
-    {
-      "id": "0347ed6e-f455-41e6-8cc8-5e576b01bb9c",
-      "company": "Minitab",
-      "title": "Software Quality Engineer Intern",
-      "category": "Software Engineering",
-      "location": "State College, PA",
-      "season": "Not specified",
-      "posted": "2026-11-11",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Minitab&job=0347ed6e-f455-41e6-8cc8-5e576b01bb9c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/minitab/jobs/8200698003"
     },
     {
       "id": "63a86ed7-0a2e-4087-8907-e4f29f30c4a3",
