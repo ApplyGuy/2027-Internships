@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:20:04.162Z",
+  "updatedAt": "2026-12-11T15:30:16.500Z",
   "jobs": [
     {
       "id": "21b80926-7830-40f2-af9e-26283d86d5c0",
@@ -24,18 +24,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Planet&job=44884159-6fab-4854-9c56-51d90eda0b9f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489"
-    },
-    {
-      "id": "3fd10d67-d253-4005-8204-36d3d7f7c924",
-      "company": "RTX",
-      "title": "Software Engineering Co-op (Spring/Summer 2027)",
-      "category": "Software Engineering",
-      "location": "Cedar Rapids, IA",
-      "season": "Summer 2027",
-      "posted": "2026-12-11",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=3fd10d67-d253-4005-8204-36d3d7f7c924&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineering-Co-op--Spring-Summer-2027-_01881996"
     },
     {
       "id": "af95c8a5-2be0-4b8e-86dd-291347e61865",
