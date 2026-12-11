@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:20:00.191Z",
+  "updatedAt": "2026-12-11T07:35:06.520Z",
   "jobs": [
     {
       "id": "21b80926-7830-40f2-af9e-26283d86d5c0",
@@ -1441,18 +1441,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=TerraPower+LLC.&job=fa0c1189-c538-47e8-bccd-57d0e396c338&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"
-    },
-    {
-      "id": "e0f906bb-c625-4bed-a8aa-9b808bc7291a",
-      "company": "Tmobile",
-      "title": "Summer 2027 Software Engineering Intern",
-      "category": "Software Engineering",
-      "location": "Atlanta, GA",
-      "season": "Summer 2027",
-      "posted": "2026-12-04",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=e0f906bb-c625-4bed-a8aa-9b808bc7291a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169"
     },
     {
       "id": "6000dd11-43d1-4235-b7bd-db7cc74adf6f",
@@ -2953,6 +2941,18 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Sierraspace&job=c922f322-ab75-4bb4-a8dd-88ca41f36266&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sierraspace.wd1.myworkdayjobs.com/sierra_space_external_career_site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1"
+    },
+    {
+      "id": "c80f94da-4615-4557-b19a-ddbf02f3ca31",
+      "company": "Tmobile",
+      "title": "Summer 2027 Database Platform Engineering Site Reliability Engineering | SRE | Internship",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Summer 2027",
+      "posted": "2026-11-23",
+      "age": "18d",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=c80f94da-4615-4557-b19a-ddbf02f3ca31&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923"
     },
     {
       "id": "d0809bff-c76f-4a7b-aa2e-e03ce20cb869",
