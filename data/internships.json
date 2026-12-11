@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-11T03:30:07.062Z",
+  "updatedAt": "2026-12-11T03:40:03.293Z",
   "jobs": [
+    {
+      "id": "38cb798a-c127-4ed3-adaa-88cfcfc2a377",
+      "company": "Gevernova",
+      "title": "GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Atlanta, GA",
+      "season": "Summer 2027",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gevernova&job=38cb798a-c127-4ed3-adaa-88cfcfc2a377&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2"
+    },
     {
       "id": "d5448837-9e95-4a4d-9287-3fb197fb0ac7",
       "company": "Hpe",
