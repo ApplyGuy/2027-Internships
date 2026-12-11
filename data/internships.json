@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:10:07.447Z",
+  "updatedAt": "2026-12-11T22:20:08.556Z",
   "jobs": [
     {
       "id": "805d4fcd-1136-4abc-8cc5-ce984d94d4ca",
@@ -1903,12 +1903,12 @@
       "company": "ENFOS, Inc.",
       "title": "Software Engineer Intern (Summer 2027)",
       "category": "Software Engineering",
-      "location": "Durham, NC",
+      "location": "Chicago, IL",
       "season": "Summer 2027",
       "posted": "2026-12-01",
       "age": "10d",
       "url": "https://applyguy.ai/jobs?company=ENFOS%2C+Inc.&job=00f5168b-6cea-4868-b9a9-8ff679d97091&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://apply.workable.com/enfos-inc/j/CA15908E0A/"
+      "listingUrl": "https://apply.workable.com/j/CA15908E0A"
     },
     {
       "id": "210f248e-b516-4a6d-ae33-bf669e527581",
@@ -4144,30 +4144,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Vital+Lyfe&job=fbcd2263-39ba-4b7a-a2ee-0273cc0d1fb3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942"
-    },
-    {
-      "id": "63a86ed7-0a2e-4087-8907-e4f29f30c4a3",
-      "company": "Zotec Partners",
-      "title": "Software Engineer Intern, RCI",
-      "category": "Software Engineering",
-      "location": "Carmel, IN",
-      "season": "Not specified",
-      "posted": "2026-11-11",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Zotec+Partners&job=63a86ed7-0a2e-4087-8907-e4f29f30c4a3&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://zotecpartners.applytojob.com/apply/kZD502wRCY"
-    },
-    {
-      "id": "3543c425-fd64-4a7b-8654-56c938fd7c72",
-      "company": "Zotec Partners",
-      "title": "Software Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Carmel, IN",
-      "season": "Not specified",
-      "posted": "2026-11-11",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Zotec+Partners&job=3543c425-fd64-4a7b-8654-56c938fd7c72&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://zotecpartners.applytojob.com/apply/EGGe30UqYo"
     }
   ]
 }
