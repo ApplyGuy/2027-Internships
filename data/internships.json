@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:25:08.494Z",
+  "updatedAt": "2026-12-11T18:55:08.758Z",
   "jobs": [
     {
       "id": "21b80926-7830-40f2-af9e-26283d86d5c0",
@@ -36,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Planet&job=44884159-6fab-4854-9c56-51d90eda0b9f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489"
+    },
+    {
+      "id": "8b7558d3-5fd9-4ab1-ae94-935d9aa9d6a3",
+      "company": "Rocket Lab Corporation",
+      "title": "Flight Software Intern Summer 2027",
+      "category": "Software Engineering",
+      "location": "Long Beach, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Rocket+Lab+Corporation&job=8b7558d3-5fd9-4ab1-ae94-935d9aa9d6a3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003"
     },
     {
       "id": "af95c8a5-2be0-4b8e-86dd-291347e61865",
