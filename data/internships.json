@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:50:02.552Z",
+  "updatedAt": "2026-12-12T11:00:06.464Z",
   "jobs": [
     {
       "id": "40ffd01b-62ee-4b57-9b9c-0aaaf3918f79",
@@ -84,18 +84,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Tmobile&job=dd6a2385-e2a5-4aa5-ad8f-63dd80550d26&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594"
-    },
-    {
-      "id": "b6775383-22ae-440f-ae7b-0f4145246b6d",
-      "company": "Tmobile",
-      "title": "Summer 2027 Software Engineering Internship",
-      "category": "Software Engineering",
-      "location": "Overland Park, KS",
-      "season": "Summer 2027",
-      "posted": "2026-12-12",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=b6775383-22ae-440f-ae7b-0f4145246b6d&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171"
     },
     {
       "id": "a020858f-1625-4947-a037-0ade3f47eff7",
@@ -276,6 +264,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=39160f90-855f-4fbf-85eb-ad4201b897a9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"
+    },
+    {
+      "id": "b6775383-22ae-440f-ae7b-0f4145246b6d",
+      "company": "Tmobile",
+      "title": "Summer 2027 Software Engineering Internship",
+      "category": "Software Engineering",
+      "location": "Overland Park, KS",
+      "season": "Summer 2027",
+      "posted": "2026-12-11",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=b6775383-22ae-440f-ae7b-0f4145246b6d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171"
     },
     {
       "id": "0f909a13-99c7-4014-b9f1-370f306b228c",
