@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:10:04.518Z",
+  "updatedAt": "2026-12-12T21:20:03.371Z",
   "jobs": [
     {
       "id": "225a7629-a565-4ad3-b64d-a9ffd5813eef",
@@ -300,6 +300,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Shure+Incorporated&job=7b938c3d-28dd-4288-a77a-4a69cb46c20d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careersus-shure.icims.com/jobs/4990/global-product-management-intern-%28conferencing%29/job"
+    },
+    {
+      "id": "2fcb7b86-2e86-4d60-9614-0012ccfa7fdf",
+      "company": "Terranova",
+      "title": "Embedded Systems Intern – Summer 2027",
+      "category": "Software Engineering",
+      "location": "Berkeley, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Terranova&job=2fcb7b86-2e86-4d60-9614-0012ccfa7fdf&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f"
     },
     {
       "id": "a020858f-1625-4947-a037-0ade3f47eff7",
