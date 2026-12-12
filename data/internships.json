@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:10:03.339Z",
+  "updatedAt": "2026-12-12T03:20:10.351Z",
   "jobs": [
     {
       "id": "40ffd01b-62ee-4b57-9b9c-0aaaf3918f79",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Asml&job=40ffd01b-62ee-4b57-9b9c-0aaaf3918f79&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439"
+    },
+    {
+      "id": "37c99e93-be15-495a-ab12-73c3802b5254",
+      "company": "daycos",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Norfolk, NE",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=daycos&job=37c99e93-be15-495a-ab12-73c3802b5254&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://daycos.bamboohr.com/careers/32"
     },
     {
       "id": "4fb0ae07-de5d-4a64-a856-815dd8e95eae",
@@ -554,6 +566,18 @@
       "listingUrl": "https://ux-woman.breezy.hr/p/a20596efa239-entry-level-product-manager-apprenticeship"
     },
     {
+      "id": "cf50cb2c-889a-4500-90f9-ecf9afe8d8d0",
+      "company": "Winklevoss Capital Management",
+      "title": "Software Engineering Intern",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "season": "Not specified",
+      "posted": "2026-12-10",
+      "age": "2d",
+      "url": "https://applyguy.ai/jobs?company=Winklevoss+Capital+Management&job=cf50cb2c-889a-4500-90f9-ecf9afe8d8d0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28"
+    },
+    {
       "id": "42aa00cf-9d47-4b09-b8a9-b0220880ac1b",
       "company": "zebra",
       "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
@@ -782,6 +806,18 @@
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751"
     },
     {
+      "id": "f0bf2a9d-dab9-4017-976c-c187b1dd96fd",
+      "company": "Smartsheet (University)",
+      "title": "Product Management Internship, vsActual Team",
+      "category": "Product",
+      "location": "Bellevue, WA",
+      "season": "Not specified",
+      "posted": "2026-12-09",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=Smartsheet+%28University%29&job=f0bf2a9d-dab9-4017-976c-c187b1dd96fd&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315"
+    },
+    {
       "id": "b34c5770-710d-41f8-a979-27d85385e0c9",
       "company": "Smartsheet Job Ads",
       "title": "Software Engineering Internship - Agent Engineering ",
@@ -901,6 +937,18 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Innovative+Defense+Technologies&job=b94942b0-cf62-42fa-be13-18cb6a79fc0a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://idtus.pinpointhq.com/jobs/630417"
+    },
+    {
+      "id": "0c2db84d-2071-462f-b6d9-d4c602569083",
+      "company": "Internships at Echodyne",
+      "title": "Summer Intern - Software Test Engineering ",
+      "category": "Software Engineering",
+      "location": "Kirkland, WA",
+      "season": "Summer",
+      "posted": "2026-12-08",
+      "age": "4d",
+      "url": "https://applyguy.ai/jobs?company=Internships+at+Echodyne&job=0c2db84d-2071-462f-b6d9-d4c602569083&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006"
     },
     {
       "id": "48d0b977-c59e-436a-a79d-e72f09f896fb",
@@ -1143,6 +1191,18 @@
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239"
     },
     {
+      "id": "e9ba82a3-02cf-4c22-b383-160b9cf49740",
+      "company": "Austin Sensing Company",
+      "title": "Software Test Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Austin, TX",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Austin+Sensing+Company&job=e9ba82a3-02cf-4c22-b383-160b9cf49740&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d"
+    },
+    {
       "id": "bd35bbc0-2835-48f4-9a52-670f337d9610",
       "company": "CodeRabbit",
       "title": "Software Engineer - Intern",
@@ -1213,19 +1273,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "5d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
@@ -1310,6 +1357,18 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=3a5cc3fa-a13c-40ec-8a3b-1ec200f40a4f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/"
+    },
+    {
+      "id": "ba46a71d-93f6-4b91-9845-97f100ea00ca",
+      "company": "Smartsheet (University)",
+      "title": "Software Engineering Internship - Subscriptions Team",
+      "category": "Software Engineering",
+      "location": "Bellevue, WA",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Smartsheet+%28University%29&job=ba46a71d-93f6-4b91-9845-97f100ea00ca&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"
     },
     {
       "id": "1537e19a-778e-4da4-a713-ed0b4d4411fa",
@@ -3569,19 +3628,6 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
-      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Software Systems",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "24d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "applySupported": false
-    },
-    {
       "id": "768f30b0-0093-4664-955c-e4c7052cfc2e",
       "company": "Samsung Semiconductor",
       "title": "Intern, SSD Firmware Engineer",
@@ -3676,19 +3722,6 @@
       "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
-    },
-    {
-      "id": "custom:microsoft:3e0836a94e9ca282ffae",
-      "company": "Microsoft",
-      "title": "Research Intern - Firmware Security",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-17",
-      "age": "25d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
@@ -4017,19 +4050,6 @@
       "listingUrl": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
     },
     {
-      "id": "custom:microsoft:481b7f838d269ee17891",
-      "company": "Microsoft",
-      "title": "Research Intern - MSR Software-Hardware Co-design",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-13",
-      "age": "29d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "applySupported": false
-    },
-    {
       "id": "c4cd4e7e-0705-4991-9487-316eb52633f1",
       "company": "Reliable Robotics Corporation",
       "title": "Flight Software Engineer Intern (Summer 2027)",
@@ -4088,18 +4108,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Wattswater&job=ccb645a2-8d4e-4411-a4ce-bc0fb0e4eedf&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1"
-    },
-    {
-      "id": "4edf3150-4a1b-4040-9d2f-06833bad9237",
-      "company": "Bask Health",
-      "title": "Frontend Engineering Intern",
-      "category": "Software Engineering",
-      "location": "Remote, U.S.",
-      "season": "Not specified",
-      "posted": "2026-11-12",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bask+Health&job=4edf3150-4a1b-4040-9d2f-06833bad9237&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.workable.com/view/tXmrdKqahzbc6UpS7LySpr/remote-frontend-engineering-intern-in-united-states-at-bask-health"
     },
     {
       "id": "efdde3da-db17-4fca-8b32-61a2d0a4070a",
