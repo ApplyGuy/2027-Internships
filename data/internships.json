@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-12T01:40:26.728Z",
+  "updatedAt": "2026-12-12T01:50:07.509Z",
   "jobs": [
+    {
+      "id": "40ffd01b-62ee-4b57-9b9c-0aaaf3918f79",
+      "company": "Asml",
+      "title": "Internship-EUV Software Engineer",
+      "category": "Software Engineering",
+      "location": "San Diego, CA",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Asml&job=40ffd01b-62ee-4b57-9b9c-0aaaf3918f79&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439"
+    },
     {
       "id": "4fb0ae07-de5d-4a64-a856-815dd8e95eae",
       "company": "Pinterest",
