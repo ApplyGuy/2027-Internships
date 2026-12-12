@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:30:34.678Z",
+  "updatedAt": "2026-12-12T22:40:06.691Z",
   "jobs": [
     {
       "id": "225a7629-a565-4ad3-b64d-a9ffd5813eef",
@@ -48,6 +48,54 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=daycos&job=37c99e93-be15-495a-ab12-73c3802b5254&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://daycos.bamboohr.com/careers/32"
+    },
+    {
+      "id": "e476d1ba-fc07-42f7-b803-b6cff88d81aa",
+      "company": "Docusign",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Seattle, WA",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Docusign&job=e476d1ba-fc07-42f7-b803-b6cff88d81aa&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-docusign.icims.com/jobs/30508/software-engineer-intern/job?hub=9"
+    },
+    {
+      "id": "de48cdfd-9d58-4049-ad99-6802df3033d6",
+      "company": "Docusign",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Docusign&job=de48cdfd-9d58-4049-ad99-6802df3033d6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-docusign.icims.com/jobs/30497/software-engineer-intern/job?hub=9"
+    },
+    {
+      "id": "b096b266-9835-49bb-9f9f-0b3e073c845a",
+      "company": "Docusign",
+      "title": "Product Manager Intern - Abuse Protection",
+      "category": "Product",
+      "location": "San Francisco, CA",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Docusign&job=b096b266-9835-49bb-9f9f-0b3e073c845a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-docusign.icims.com/jobs/32212/product-manager-intern---abuse-protection/job?hub=9"
+    },
+    {
+      "id": "47a1b9b1-ec08-47c5-a7c5-12004827564a",
+      "company": "Docusign",
+      "title": "Product Manager Intern - Innovation",
+      "category": "Product",
+      "location": "San Francisco, CA",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Docusign&job=47a1b9b1-ec08-47c5-a7c5-12004827564a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-docusign.icims.com/jobs/32541/product-manager-intern---innovation/job?hub=9"
     },
     {
       "id": "b09fc643-11ff-4d3e-9340-1d9749e1d9c4",
@@ -134,43 +182,7 @@
       "listingUrl": "https://uscareers-idemia.icims.com/jobs/8650/software-engineer-internship---summer-2027/job"
     },
     {
-      "id": "fd2d0db2-af9d-4893-b566-3f6daaa0caba",
-      "company": "Lennox International",
-      "title": "Cloud Advance Admin/Developer Intern",
-      "category": "Software Engineering",
-      "location": "Richardson, TX",
-      "season": "Not specified",
-      "posted": "2026-12-12",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=fd2d0db2-af9d-4893-b566-3f6daaa0caba&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://uscareers-lennox.icims.com/jobs/54891/cloud-advance-admin-developer-intern/job"
-    },
-    {
-      "id": "784a3e93-8582-4d2f-8c44-a30df2fe2d35",
-      "company": "Lennox International",
-      "title": "Product Management Intern",
-      "category": "Product",
-      "location": "Columbia, SC",
-      "season": "Not specified",
-      "posted": "2026-12-12",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=784a3e93-8582-4d2f-8c44-a30df2fe2d35&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://uscareers-lennox.icims.com/jobs/59840/product-management-intern/job"
-    },
-    {
-      "id": "635693a4-61ff-447f-a755-43f317879dd8",
-      "company": "Lennox International",
-      "title": "Product Management Intern",
-      "category": "Product",
-      "location": "Richardson, TX",
-      "season": "Not specified",
-      "posted": "2026-12-12",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=635693a4-61ff-447f-a755-43f317879dd8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://uscareers-lennox.icims.com/jobs/59838/product-management-intern/job"
-    },
-    {
-      "id": "4fd3ca0d-9e63-48a2-88c7-2ee24259bf39",
+      "id": "b08fbef9-eb3d-4413-b720-2af9f86d43d0",
       "company": "Lennox International",
       "title": "AI-Enabled Full-Stack Software Engineering Intern",
       "category": "Software Engineering",
@@ -178,8 +190,44 @@
       "season": "Not specified",
       "posted": "2026-12-12",
       "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=4fd3ca0d-9e63-48a2-88c7-2ee24259bf39&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=b08fbef9-eb3d-4413-b720-2af9f86d43d0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://uscareers-lennox.icims.com/jobs/54888/ai-enabled-full-stack-software-engineering-intern/job"
+    },
+    {
+      "id": "57c978ab-33d1-45fe-9a39-e807c4c04f41",
+      "company": "Lennox International",
+      "title": "Product Management Intern",
+      "category": "Product",
+      "location": "Richardson, TX",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=57c978ab-33d1-45fe-9a39-e807c4c04f41&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-lennox.icims.com/jobs/59838/product-management-intern/job"
+    },
+    {
+      "id": "31078938-ec6b-4fb7-a730-7729a510da5c",
+      "company": "Lennox International",
+      "title": "Cloud Advance Admin/Developer Intern",
+      "category": "Software Engineering",
+      "location": "Richardson, TX",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=31078938-ec6b-4fb7-a730-7729a510da5c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-lennox.icims.com/jobs/54891/cloud-advance-admin-developer-intern/job"
+    },
+    {
+      "id": "25d0ef4c-48d1-4897-a76c-ec2caf67907b",
+      "company": "Lennox International",
+      "title": "Product Management Intern",
+      "category": "Product",
+      "location": "Columbia, SC",
+      "season": "Not specified",
+      "posted": "2026-12-12",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=25d0ef4c-48d1-4897-a76c-ec2caf67907b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://uscareers-lennox.icims.com/jobs/59840/product-management-intern/job"
     },
     {
       "id": "8ab8c82b-7cd4-40c1-b072-c46493c88533",
