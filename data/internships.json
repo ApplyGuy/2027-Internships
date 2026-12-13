@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:10:04.607Z",
+  "updatedAt": "2026-12-13T20:20:02.642Z",
   "jobs": [
     {
       "id": "225a7629-a565-4ad3-b64d-a9ffd5813eef",
@@ -4312,18 +4312,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Electric+Power+Engineers&job=7b28fdf0-487c-455e-9ee5-23c6739c00ad&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-epeconsulting.icims.com/jobs/2448/software-power-systems-engineering-intern/job"
-    },
-    {
-      "id": "47abfbc8-6dfa-4719-a1c9-6bb859336d3c",
-      "company": "tarte cosmetics",
-      "title": "Spring 2027 Product Development Internship",
-      "category": "Product",
-      "location": "New York City, NY",
-      "season": "Spring 2027",
-      "posted": "2026-11-13",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=tarte+cosmetics&job=47abfbc8-6dfa-4719-a1c9-6bb859336d3c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://apply.workable.com/j/EE4FD02D52"
     }
   ]
 }
