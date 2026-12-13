@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:40:03.353Z",
+  "updatedAt": "2026-12-13T21:50:03.814Z",
   "jobs": [
     {
       "id": "225a7629-a565-4ad3-b64d-a9ffd5813eef",
@@ -4339,19 +4339,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Addepar&job=6d629c0f-2f7a-4136-a61e-18b98ca5b986&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002"
-    },
-    {
-      "id": "custom:microsoft:481b7f838d269ee17891",
-      "company": "Microsoft",
-      "title": "Research Intern - MSR Software-Hardware Co-design",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-13",
-      "age": "30d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-      "applySupported": false
     }
   ]
 }
