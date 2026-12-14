@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-14T15:50:19.294Z",
+  "updatedAt": "2026-12-14T16:10:05.570Z",
   "jobs": [
+    {
+      "id": "30bdacaf-115f-4066-9442-5acec5557dd4",
+      "company": "Freddiemac",
+      "title": "Software Engineering and Data Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "McLean, VA",
+      "season": "Summer 2027",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Freddiemac&job=30bdacaf-115f-4066-9442-5acec5557dd4&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://freddiemac.wd5.myworkdayjobs.com/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"
+    },
     {
       "id": "225a7629-a565-4ad3-b64d-a9ffd5813eef",
       "company": "Alliance Laundry Systems",
