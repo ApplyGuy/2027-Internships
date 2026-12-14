@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-14T20:10:05.846Z",
+  "updatedAt": "2026-12-14T20:20:44.615Z",
   "jobs": [
+    {
+      "id": "28516d9b-7d2f-4fd5-bb07-a92f7caedebf",
+      "company": "Baxter",
+      "title": "Intern - Software Systems Engineer",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Not specified",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Baxter&job=28516d9b-7d2f-4fd5-bb07-a92f7caedebf&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1"
+    },
+    {
+      "id": "15137d97-defa-4495-9dca-2b2d6daeef61",
+      "company": "Baxter",
+      "title": "Intern, R&D Software",
+      "category": "Software Engineering",
+      "location": "Raleigh, NC",
+      "season": "Not specified",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Baxter&job=15137d97-defa-4495-9dca-2b2d6daeef61&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1"
+    },
     {
       "id": "30bdacaf-115f-4066-9442-5acec5557dd4",
       "company": "Freddiemac",
@@ -12,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Freddiemac&job=30bdacaf-115f-4066-9442-5acec5557dd4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://freddiemac.wd5.myworkdayjobs.com/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"
+    },
+    {
+      "id": "4dfebddd-085f-4fca-97d7-2bb0af2f81dd",
+      "company": "Intel",
+      "title": "Software Engineer Undergraduate Intern",
+      "category": "Software Engineering",
+      "location": "Hillsboro, OR",
+      "season": "Not specified",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Intel&job=4dfebddd-085f-4fca-97d7-2bb0af2f81dd&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009"
     },
     {
       "id": "c5bc2bca-ea7d-4c47-bad2-fceceb75aadf",
@@ -3734,18 +3770,6 @@
       "age": "26d",
       "url": "https://applyguy.ai/jobs?company=Analogdevices&job=81760078-46f6-4ce7-aa4f-c4c05f60db2c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548"
-    },
-    {
-      "id": "b204499b-4a89-41e0-9f22-9736fbd72314",
-      "company": "Boseallaboutme",
-      "title": "Software Engineer Co-op",
-      "category": "Software Engineering",
-      "location": "MA, Framingham",
-      "season": "Co-op",
-      "posted": "2026-11-18",
-      "age": "26d",
-      "url": "https://applyguy.ai/jobs?company=Boseallaboutme&job=b204499b-4a89-41e0-9f22-9736fbd72314&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387"
     },
     {
       "id": "5dccff2b-d2d6-42f3-b96d-bd851566b84c",
