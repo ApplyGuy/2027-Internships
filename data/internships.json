@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:25:07.076Z",
+  "updatedAt": "2026-12-14T16:35:07.333Z",
   "jobs": [
     {
       "id": "30bdacaf-115f-4066-9442-5acec5557dd4",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Freddiemac&job=30bdacaf-115f-4066-9442-5acec5557dd4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://freddiemac.wd5.myworkdayjobs.com/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"
+    },
+    {
+      "id": "8e31a76b-b149-40b6-85e6-db0a7d53a31f",
+      "company": "Northrop Grumman",
+      "title": "2027 Software Engineer Intern - Baltimore MD",
+      "category": "Software Engineering",
+      "location": "Linthicum, MD",
+      "season": "2027",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=8e31a76b-b149-40b6-85e6-db0a7d53a31f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008"
     },
     {
       "id": "225a7629-a565-4ad3-b64d-a9ffd5813eef",
