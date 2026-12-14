@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:10:05.570Z",
+  "updatedAt": "2026-12-14T16:25:07.076Z",
   "jobs": [
     {
       "id": "30bdacaf-115f-4066-9442-5acec5557dd4",
@@ -3433,19 +3433,6 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Aero&job=d5ea1f95-61a3-45c6-be7d-df8505ab66e0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175"
-    },
-    {
-      "id": "custom:amazon:182969bb95011ad3ba9b",
-      "company": "Amazon",
-      "title": "Front-End Engineer Internship – 2027 (US)",
-      "category": "Software Engineering",
-      "location": "US, WA, Seattle",
-      "season": "2027",
-      "posted": "2026-11-20",
-      "age": "24d",
-      "url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
-      "listingUrl": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
-      "applySupported": false
     },
     {
       "id": "042e4928-0086-46c1-8a23-752e66be5771",
