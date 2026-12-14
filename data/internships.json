@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:40:05.304Z",
+  "updatedAt": "2026-12-14T23:50:12.247Z",
   "jobs": [
     {
       "id": "28516d9b-7d2f-4fd5-bb07-a92f7caedebf",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Freddiemac&job=30bdacaf-115f-4066-9442-5acec5557dd4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://freddiemac.wd5.myworkdayjobs.com/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"
+    },
+    {
+      "id": "9bb914d4-6e93-41f4-bd42-307a4c94d0fb",
+      "company": "Heron Power",
+      "title": "Intern, Software Engineering, Connected Systems ",
+      "category": "Software Engineering",
+      "location": "Scotts Valley, CA",
+      "season": "Not specified",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Heron+Power&job=9bb914d4-6e93-41f4-bd42-307a4c94d0fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f"
     },
     {
       "id": "4dfebddd-085f-4fca-97d7-2bb0af2f81dd",
@@ -132,6 +144,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=RTX&job=b10eda04-1cff-4487-bb29-997f79610920&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-107--400-Collins-Rd-NE--BLDG-107/Software-Engineering-Co-op--Fall-Spring-2027-_01872683"
+    },
+    {
+      "id": "e110d798-25bc-4866-9740-263ff2a559b0",
+      "company": "Skydio",
+      "title": "Wireless Software Engineer Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "San Mateo, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Skydio&job=e110d798-25bc-4866-9740-263ff2a559b0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"
     },
     {
       "id": "8310adc6-1dc6-4053-9157-d560be06fe11",
@@ -2678,18 +2702,6 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Dairynet&job=e98d1bcf-d2cc-499d-8647-ed03c6f1af18&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://dairynet.wd1.myworkdayjobs.com/dpccareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118"
-    },
-    {
-      "id": "de1645e1-55c1-4dfe-be2a-c5e6d484c8af",
-      "company": "National Information Solutions Cooperative (NISC)",
-      "title": "Intern - Technical Application Analyst (Financials Software, SQL)",
-      "category": "Software Engineering",
-      "location": "Mandan, ND",
-      "season": "Not specified",
-      "posted": "2026-11-30",
-      "age": "14d",
-      "url": "https://applyguy.ai/jobs?company=National+Information+Solutions+Cooperative+%28NISC%29&job=de1645e1-55c1-4dfe-be2a-c5e6d484c8af&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/nisc/jobs/8430969"
     },
     {
       "id": "9e802ace-85ef-43f5-8cf7-17943f08d4d9",
