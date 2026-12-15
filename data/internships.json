@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:30:05.728Z",
+  "updatedAt": "2026-12-15T21:40:06.607Z",
   "jobs": [
     {
       "id": "63bf6330-60bb-42e6-baac-f5ba70d62f7d",
@@ -264,6 +264,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Raveaerospace&job=1e7f1551-1bff-4b4c-a6c0-68aff4d2e7d7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/raveaerospace/j/D583C1C288/"
+    },
+    {
+      "id": "c26a5ea8-e61b-46dd-8849-562d241cad60",
+      "company": "Sec",
+      "title": "Product Management Intern",
+      "category": "Product",
+      "location": "6625 Excellence Way, TX",
+      "season": "Not specified",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859"
     },
     {
       "id": "4139ac33-b0d8-438e-b63b-577816227736",
