@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:20:03.337Z",
+  "updatedAt": "2026-12-15T21:30:05.728Z",
   "jobs": [
     {
       "id": "63bf6330-60bb-42e6-baac-f5ba70d62f7d",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Gevernova&job=1ce41d69-35df-4b0a-b85b-a957ee54a8a4&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2"
+    },
+    {
+      "id": "03503a34-4538-4568-9a60-da4581606f48",
+      "company": "Hypertherm",
+      "title": "Graduate Intern - Software Security",
+      "category": "Software Engineering",
+      "location": "Kent, WA",
+      "season": "Not specified",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Hypertherm&job=03503a34-4538-4568-9a60-da4581606f48&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Kent-WA/Graduate-Intern---Software-Security_R4136"
     },
     {
       "id": "f4d481be-8171-4bec-822c-c90160807d04",
@@ -192,6 +204,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Infleqtion&job=0e4f015a-7083-4391-8472-a284a30e3834&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/fKbRu39L7SZvDrgEiiv32a/hybrid-summer-2027-embedded-systems-intern---distributed-online-decoders-in-louisville-at-infleqtion"
+    },
+    {
+      "id": "fe4a0379-f08e-441c-8237-fabe71d7dcc5",
+      "company": "Motorolasolutions",
+      "title": "Public Safety Product Operations Intern - Summer 2027 Internship",
+      "category": "Product",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=fe4a0379-f08e-441c-8237-fabe71d7dcc5&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225"
     },
     {
       "id": "1135d394-660d-4198-aff4-b3cf5e35b2d7",
