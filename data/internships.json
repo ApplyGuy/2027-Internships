@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:50:03.870Z",
+  "updatedAt": "2026-12-15T23:00:05.836Z",
   "jobs": [
     {
       "id": "63bf6330-60bb-42e6-baac-f5ba70d62f7d",
@@ -1897,6 +1897,18 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"
+    },
+    {
+      "id": "dabd87d4-97b6-4ba8-9260-1b3636286ab2",
+      "company": "Iridium Communications Inc.",
+      "title": "Product Management Internship &ndash; Summer 2027",
+      "category": "Product",
+      "location": "McLean, VA",
+      "season": "Summer 2027",
+      "posted": "2026-12-07",
+      "age": "8d",
+      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
       "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
@@ -4216,18 +4228,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=9643d579-1daa-440b-b7a7-5e35c6b5aca7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DoD-SkillBridge-Internship---Cybersecurity-Software-and-Systems-Engineer_R0175558-1"
-    },
-    {
-      "id": "6efca9d9-5e81-494a-bc28-f48061a3f7d9",
-      "company": "SRI International",
-      "title": "Drexel University Co-op: Software Engineering/Full stack development",
-      "category": "Software Engineering",
-      "location": "Princeton, NJ",
-      "season": "Co-op",
-      "posted": "2026-11-17",
-      "age": "28d",
-      "url": "https://applyguy.ai/jobs?company=SRI+International&job=6efca9d9-5e81-494a-bc28-f48061a3f7d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-sri.icims.com/jobs/6541/drexel-university-co-op%3a-software-engineering-full-stack-development/job"
     },
     {
       "id": "9bb65cc4-19e2-4c94-8b59-b47cb34ecc0b",
