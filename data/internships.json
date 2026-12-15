@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:40:07.843Z",
+  "updatedAt": "2026-12-15T07:50:11.271Z",
   "jobs": [
     {
       "id": "f4d481be-8171-4bec-822c-c90160807d04",
@@ -1142,18 +1142,6 @@
       "listingUrl": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28"
     },
     {
-      "id": "42aa00cf-9d47-4b09-b8a9-b0220880ac1b",
-      "company": "zebra",
-      "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
-      "category": "Product",
-      "location": "Holtsville, NY",
-      "season": "Summer 2027",
-      "posted": "2026-12-10",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=zebra&job=42aa00cf-9d47-4b09-b8a9-b0220880ac1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648"
-    },
-    {
       "id": "3e85066d-373b-4367-ba18-ca05f61493b8",
       "company": "Aero",
       "title": "2027 Data Engineer Undergrad Intern",
@@ -1669,18 +1657,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=The+American+Housing+Corporation&job=91a34f80-e0a5-4c7c-8ad5-5f2cd1ec73b2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b"
-    },
-    {
-      "id": "26f469ae-29b3-49f4-b587-b7eb0b759ef6",
-      "company": "Tmobile",
-      "title": "Summer 2027 Software Engineering Internship",
-      "category": "Software Engineering",
-      "location": "Frisco Texas",
-      "season": "Summer 2027",
-      "posted": "2026-12-08",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=26f469ae-29b3-49f4-b587-b7eb0b759ef6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319"
     },
     {
       "id": "e1d6d0d5-7ba5-4152-9d31-015917def2bb",
