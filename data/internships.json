@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-15T18:10:22.941Z",
+  "updatedAt": "2026-12-15T18:20:11.348Z",
   "jobs": [
+    {
+      "id": "817cac0a-b8bd-4bd7-a03f-2ec4651caf66",
+      "company": "Gd Ais",
+      "title": "Software Intern Engineer",
+      "category": "Software Engineering",
+      "location": "Dedham, MA",
+      "season": "Not specified",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=817cac0a-b8bd-4bd7-a03f-2ec4651caf66&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/90612/software-intern-engineer/job"
+    },
     {
       "id": "1ce41d69-35df-4b0a-b85b-a957ee54a8a4",
       "company": "Gevernova",
@@ -168,6 +180,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Pultegroup&job=00058176-47a4-4829-bd72-0780d9982faa&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://pultegroup.wd1.myworkdayjobs.com/pgi/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900"
+    },
+    {
+      "id": "3dfc37e4-d0cd-4bcf-97d1-459f2a7384d1",
+      "company": "RAVE Aerospace LLC",
+      "title": "Intern - Manufacturing Software Engineering",
+      "category": "Software Engineering",
+      "location": "Brea, CA",
+      "season": "Not specified",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=3dfc37e4-d0cd-4bcf-97d1-459f2a7384d1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.workable.com/view/uTQmixwRY8ELyRQn1gCy8w/intern---manufacturing-software-engineering-in-brea-at-rave-aerospace-llc"
+    },
+    {
+      "id": "4139ac33-b0d8-438e-b63b-577816227736",
+      "company": "Shield",
+      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+      "category": "Software Engineering",
+      "location": "Seattle, WA",
+      "season": "2027",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Shield&job=4139ac33-b0d8-438e-b63b-577816227736&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"
     },
     {
       "id": "595cceca-efbb-45f4-908c-b206c73225f2",
@@ -3733,18 +3769,6 @@
       "age": "26d",
       "url": "https://applyguy.ai/jobs?company=ENFOS&job=0cfc7720-225b-4b73-a77b-8c828ea5dcd3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/enfos/jobs/4469165009"
-    },
-    {
-      "id": "2fdf224c-0eca-4533-b33c-4596f7ea0468",
-      "company": "Gd Ais",
-      "title": "Software Test Engineering Intern - Space and Embedded Crypto",
-      "category": "Software Engineering",
-      "location": "Scottsdale, AZ",
-      "season": "Not specified",
-      "posted": "2026-11-19",
-      "age": "26d",
-      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=2fdf224c-0eca-4533-b33c-4596f7ea0468&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job"
     },
     {
       "id": "c7932348-5a7f-4022-b8df-8c9d6bd343b3",
