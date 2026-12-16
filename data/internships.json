@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:20:02.265Z",
+  "updatedAt": "2026-12-16T14:30:09.750Z",
   "jobs": [
     {
       "id": "custom:amazon:dba240da1c42c5d68848",
@@ -1105,30 +1105,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=AeroVironment&job=a2f57994-613d-43ee-b4cf-bcde25daa544&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586"
-    },
-    {
-      "id": "b2ab2097-9ba0-484f-ab70-7695502e396b",
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI I (Intern) – United States",
-      "category": "Software Engineering",
-      "location": "Fulton, MD",
-      "season": "Not specified",
-      "posted": "2026-12-10",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=Cisco&job=b2ab2097-9ba0-484f-ab70-7695502e396b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704"
-    },
-    {
-      "id": "9de0c3bd-217e-48b9-92af-178c06d645ef",
-      "company": "Cisco",
-      "title": "Software Engineer Full Stack Backend I (Intern) – United States",
-      "category": "Software Engineering",
-      "location": "Fulton Maryland",
-      "season": "Not specified",
-      "posted": "2026-12-10",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=Cisco&job=9de0c3bd-217e-48b9-92af-178c06d645ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710"
     },
     {
       "id": "aa04e213-68c4-426f-aecc-feb446e60300",
