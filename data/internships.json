@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:40:01.553Z",
+  "updatedAt": "2026-12-16T19:50:03.293Z",
   "jobs": [
     {
       "id": "custom:amazon:dba240da1c42c5d68848",
@@ -4238,18 +4238,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Minitab&job=668fe579-1c3e-40aa-80b0-aebf2cb1caac&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/minitab/jobs/8200708003"
-    },
-    {
-      "id": "880f01ec-c29b-4020-baff-6a3931abe4b1",
-      "company": "Pacific Fusion",
-      "title": "Summer 2027 HPC/DevOps Engineering Intern",
-      "category": "Software Engineering",
-      "location": "San Leandro, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-16",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Pacific+Fusion&job=880f01ec-c29b-4020-baff-6a3931abe4b1&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009"
     }
   ]
 }
