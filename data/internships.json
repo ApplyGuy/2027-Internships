@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:40:03.825Z",
+  "updatedAt": "2026-12-16T17:50:04.264Z",
   "jobs": [
     {
       "id": "custom:amazon:dba240da1c42c5d68848",
@@ -49,6 +49,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=649d4cfc-21cf-43c3-a804-8a349c8ca4d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977"
+    },
+    {
+      "id": "fc6f0ea2-8b74-424b-8d59-df68b9c0ddf8",
+      "company": "Nwis",
+      "title": "Software Developer Intern/Coop",
+      "category": "Software Engineering",
+      "location": "Huntsville, AL",
+      "season": "Co-op",
+      "posted": "2026-12-16",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Nwis&job=fc6f0ea2-8b74-424b-8d59-df68b9c0ddf8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nwis.wd12.myworkdayjobs.com/nw/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"
     },
     {
       "id": "dbfa88df-3804-47fc-a952-b70155067be1",
