@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-16T03:20:03.948Z",
+  "updatedAt": "2026-12-16T03:30:06.696Z",
   "jobs": [
+    {
+      "id": "custom:amazon:dba240da1c42c5d68848",
+      "company": "Amazon",
+      "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+      "category": "Software Engineering",
+      "location": "US, WA, Seattle",
+      "season": "Summer",
+      "posted": "2026-12-16",
+      "age": "Today",
+      "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+      "listingUrl": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+      "applySupported": false
+    },
     {
       "id": "221aa546-731e-4b60-adfc-12f9ba8c8c7f",
       "company": "NVIDIA",
