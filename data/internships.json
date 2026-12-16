@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:40:03.158Z",
+  "updatedAt": "2026-12-16T07:50:05.207Z",
   "jobs": [
     {
       "id": "custom:amazon:dba240da1c42c5d68848",
@@ -913,18 +913,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=86719b94-8d85-41d0-bc82-d7a84893ad15&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job"
-    },
-    {
-      "id": "e68c8432-459a-40f2-a5f8-8c00b2e06f89",
-      "company": "zebra",
-      "title": "2027 Summer Internship (US) - Software Engineer",
-      "category": "Software Engineering",
-      "location": "Lincolnshire, IL",
-      "season": "Summer 2027",
-      "posted": "2026-12-12",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=zebra&job=e68c8432-459a-40f2-a5f8-8c00b2e06f89&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"
     },
     {
       "id": "805d4fcd-1136-4abc-8cc5-ce984d94d4ca",
