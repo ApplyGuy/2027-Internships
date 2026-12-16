@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:50:04.504Z",
+  "updatedAt": "2026-12-16T05:05:17.051Z",
   "jobs": [
     {
       "id": "custom:amazon:dba240da1c42c5d68848",
@@ -49,6 +49,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Air+Space+Intelligence&job=63bf6330-60bb-42e6-baac-f5ba70d62f7d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018"
+    },
+    {
+      "id": "2acb6ee6-6d66-44ae-9b29-6b7818090635",
+      "company": "Bright Machines",
+      "title": "Robotics Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Burlingame, CA",
+      "season": "Not specified",
+      "posted": "2026-12-15",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Bright+Machines&job=2acb6ee6-6d66-44ae-9b29-6b7818090635&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9"
     },
     {
       "id": "462a5357-467b-4a01-af43-96eacc133c0f",
