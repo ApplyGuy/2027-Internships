@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-16T00:10:07.081Z",
+  "updatedAt": "2026-12-16T00:20:25.124Z",
   "jobs": [
+    {
+      "id": "221aa546-731e-4b60-adfc-12f9ba8c8c7f",
+      "company": "NVIDIA",
+      "title": "Developer Relations Intern, Physical AI - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Santa Clara, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-16",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=221aa546-731e-4b60-adfc-12f9ba8c8c7f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603"
+    },
     {
       "id": "63bf6330-60bb-42e6-baac-f5ba70d62f7d",
       "company": "Air Space Intelligence",
@@ -252,18 +264,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=1135d394-660d-4198-aff4-b3cf5e35b2d7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"
-    },
-    {
-      "id": "c5d1a5c8-2cd0-4070-b18d-d1799ff6dc09",
-      "company": "NVIDIA",
-      "title": "Developer Relations Intern, Physical AI - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Santa Clara, CA",
-      "season": "Summer 2027",
-      "posted": "2026-12-15",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=c5d1a5c8-2cd0-4070-b18d-d1799ff6dc09&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603"
     },
     {
       "id": "00058176-47a4-4829-bd72-0780d9982faa",
