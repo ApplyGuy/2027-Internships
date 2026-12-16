@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:50:02.762Z",
+  "updatedAt": "2026-12-16T04:05:11.348Z",
   "jobs": [
     {
       "id": "custom:amazon:dba240da1c42c5d68848",
@@ -27,16 +27,16 @@
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316"
     },
     {
-      "id": "221aa546-731e-4b60-adfc-12f9ba8c8c7f",
-      "company": "NVIDIA",
-      "title": "Developer Relations Intern, Physical AI - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Santa Clara, CA",
-      "season": "Summer 2027",
+      "id": "7cb434fc-6a5b-4a85-b352-3f043b9d60c3",
+      "company": "Gevernova",
+      "title": "Product Management Leadership Program - Summer Internship",
+      "category": "Product",
+      "location": "Schenectady, NY",
+      "season": "Summer",
       "posted": "2026-12-16",
       "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=221aa546-731e-4b60-adfc-12f9ba8c8c7f&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603"
+      "url": "https://applyguy.ai/jobs?company=Gevernova&job=7cb434fc-6a5b-4a85-b352-3f043b9d60c3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3"
     },
     {
       "id": "63bf6330-60bb-42e6-baac-f5ba70d62f7d",
@@ -109,18 +109,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=d0721ff7-6b96-4de7-904f-3b6c12f26524&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-gdms.icims.com/jobs/90612/software-intern-engineer/job"
-    },
-    {
-      "id": "1ce41d69-35df-4b0a-b85b-a957ee54a8a4",
-      "company": "Gevernova",
-      "title": "Product Management Leadership Program - Summer Internship",
-      "category": "Product",
-      "location": "Schenectady, NY",
-      "season": "Summer",
-      "posted": "2026-12-15",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Gevernova&job=1ce41d69-35df-4b0a-b85b-a957ee54a8a4&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2"
     },
     {
       "id": "03503a34-4538-4568-9a60-da4581606f48",
@@ -301,6 +289,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=1135d394-660d-4198-aff4-b3cf5e35b2d7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"
+    },
+    {
+      "id": "c5d1a5c8-2cd0-4070-b18d-d1799ff6dc09",
+      "company": "NVIDIA",
+      "title": "Developer Relations Intern, Physical AI - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Santa Clara, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-15",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=c5d1a5c8-2cd0-4070-b18d-d1799ff6dc09&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603"
     },
     {
       "id": "4e683fbc-fe79-4420-b36e-9025eeb87db3",
@@ -1994,6 +1994,19 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
+    },
+    {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "9d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
@@ -4156,6 +4169,19 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
+      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
+      "company": "Microsoft",
+      "title": "Research Intern - AI Software Systems",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-18",
+      "age": "28d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "applySupported": false
+    },
+    {
       "id": "768f30b0-0093-4664-955c-e4c7052cfc2e",
       "company": "Samsung Semiconductor",
       "title": "Intern, SSD Firmware Engineer",
@@ -4250,6 +4276,19 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=144b25be-b783-48a6-b3a5-cda298a5eec3&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
+    },
+    {
+      "id": "custom:microsoft:3e0836a94e9ca282ffae",
+      "company": "Microsoft",
+      "title": "Research Intern - Firmware Security",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-17",
+      "age": "29d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+      "applySupported": false
     },
     {
       "id": "934a97c4-aafd-4299-9ea1-2eb8c91e4a14",
