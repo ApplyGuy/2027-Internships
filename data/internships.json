@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:20:03.684Z",
+  "updatedAt": "2026-12-17T10:30:05.232Z",
   "jobs": [
     {
       "id": "62fd5d29-550a-493e-8e08-6f04d6c745a1",
@@ -1984,19 +1984,6 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "10d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
-    },
-    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -2463,18 +2450,6 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Panduit&job=3d462fcd-c71a-47cc-b386-0814e00d1636&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438"
-    },
-    {
-      "id": "551f378c-c31c-499f-8076-dcd8e2de85e1",
-      "company": "Podium Automation",
-      "title": "Software Engineer Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "season": "Summer 2027",
-      "posted": "2026-12-03",
-      "age": "14d",
-      "url": "https://applyguy.ai/jobs?company=Podium+Automation&job=551f378c-c31c-499f-8076-dcd8e2de85e1&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8"
     },
     {
       "id": "b1cefa47-e376-4ca3-a3dc-13868add38af",
@@ -4097,19 +4072,6 @@
       "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337"
     },
     {
-      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Software Systems",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "29d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "applySupported": false
-    },
-    {
       "id": "768f30b0-0093-4664-955c-e4c7052cfc2e",
       "company": "Samsung Semiconductor",
       "title": "Intern, SSD Firmware Engineer",
@@ -4180,19 +4142,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Falcomm&job=310476b7-3f6d-4d78-9af8-fb2dd5531a8c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.workable.com/view/wXwbJJ34TGN8cM1b8pfZji/ai%2Fml-software-engineer-graduate-intern---ai%2Fcad-integration-in-atlanta-at-falcomm"
-    },
-    {
-      "id": "custom:microsoft:3e0836a94e9ca282ffae",
-      "company": "Microsoft",
-      "title": "Research Intern - Firmware Security",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-17",
-      "age": "30d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-      "applySupported": false
     }
   ]
 }
