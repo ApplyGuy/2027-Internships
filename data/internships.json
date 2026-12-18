@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:50:01.445Z",
+  "updatedAt": "2026-12-18T18:10:06.932Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -120,6 +120,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Spscommerce&job=450f3256-6e2a-49f4-9019-ef222a7d315e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
+    },
+    {
+      "id": "fb3acdc4-51b4-43c8-8a2b-4e42423f8fcf",
+      "company": "Tmnas",
+      "title": "Software Engineering Intern – Application Development - Hybrid, Bala Cynwyd, PA",
+      "category": "Software Engineering",
+      "location": "Bala Cynwyd, PA",
+      "season": "Not specified",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Tmnas&job=fb3acdc4-51b4-43c8-8a2b-4e42423f8fcf&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236"
     },
     {
       "id": "d1fad6e7-5164-4dca-8706-08532a291250",
