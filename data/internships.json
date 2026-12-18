@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:50:05.218Z",
+  "updatedAt": "2026-12-18T04:10:07.496Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -1297,18 +1297,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=ENFOS&job=220d0653-c91c-48a2-9655-36648852428e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/enfos/jobs/4547269009"
-    },
-    {
-      "id": "5a7afaf6-cbfd-40a3-9e27-91b486fa4e0a",
-      "company": "Formfactor",
-      "title": "Intern, Automation Software Engineer",
-      "category": "Software Engineering",
-      "location": "Livermore, CA",
-      "season": "Not specified",
-      "posted": "2026-12-10",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Formfactor&job=5a7afaf6-cbfd-40a3-9e27-91b486fa4e0a&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://formfactor.wd1.myworkdayjobs.com/ffi-careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588"
     },
     {
       "id": "cc2ee44f-ff82-45ea-9c5b-c474ae1aea6b",
