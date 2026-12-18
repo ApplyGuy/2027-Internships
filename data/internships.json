@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:30:08.635Z",
+  "updatedAt": "2026-12-18T08:40:03.795Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -2008,18 +2008,6 @@
       "listingUrl": "https://careers-aireon.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
-      "id": "e1919feb-4253-4281-891e-629030438bae",
-      "company": "Asml",
-      "title": "Internship/Co-op: Data Engineer",
-      "category": "Software Engineering",
-      "location": "San Diego, CA",
-      "season": "Co-op",
-      "posted": "2026-12-07",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Asml&job=e1919feb-4253-4281-891e-629030438bae&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239"
-    },
-    {
       "id": "e9ba82a3-02cf-4c22-b383-160b9cf49740",
       "company": "Austin Sensing Company",
       "title": "Software Test Engineer Intern",
@@ -3519,18 +3507,6 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=SharkNinja&job=b94005fd-b511-4238-9f85-003b6795f43e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006"
-    },
-    {
-      "id": "586e5b04-6071-4139-a32d-31e8bd4cdad8",
-      "company": "Aero",
-      "title": "2027 Machine Learning Engineer Undergrad Intern",
-      "category": "Software Engineering",
-      "location": "El Segundo, CA",
-      "season": "2027",
-      "posted": "2026-11-23",
-      "age": "25d",
-      "url": "https://applyguy.ai/jobs?company=Aero&job=586e5b04-6071-4139-a32d-31e8bd4cdad8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineer-Undergrad-Intern_R016667"
     },
     {
       "id": "fb163c72-8083-4ba7-b234-a2864fc89f06",
