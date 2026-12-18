@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:40:04.941Z",
+  "updatedAt": "2026-12-18T20:50:05.209Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Aaaie&job=a3edffec-1c07-4067-8270-f3157ff9a615&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999"
+    },
+    {
+      "id": "bcf9fb56-02ce-4b73-b1ed-85838563ca18",
+      "company": "Ambiq Micro, Inc.",
+      "title": "MCU Software Security Summer Intern",
+      "category": "Software Engineering",
+      "location": "Austin, TX",
+      "season": "Summer",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Ambiq+Micro%2C+Inc.&job=bcf9fb56-02ce-4b73-b1ed-85838563ca18&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"
     },
     {
       "id": "e94f831c-d0ca-4489-a65a-ad55a86d10f7",
