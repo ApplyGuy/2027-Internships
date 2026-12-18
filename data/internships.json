@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:50:03.938Z",
+  "updatedAt": "2026-12-18T08:05:04.814Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=56245c63-ebbb-485c-9873-f7f50f7a143d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125"
+    },
+    {
+      "id": "c93463bd-e13c-4373-b469-ea89c5f096c6",
+      "company": "Quickenloans",
+      "title": "Marketing Application Developer Intern - Summer 2027",
+      "category": "Software Engineering",
+      "location": "Detroit, MI",
+      "season": "Summer 2027",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Quickenloans&job=c93463bd-e13c-4373-b469-ea89c5f096c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398"
     },
     {
       "id": "450f3256-6e2a-49f4-9019-ef222a7d315e",
@@ -180,6 +192,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=5e1205a8-1b73-4dc5-843a-caac8c92d842&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1"
+    },
+    {
+      "id": "b1a2bf1c-24f7-496f-b921-33fcec615342",
+      "company": "Schonfeld",
+      "title": "2027 Software Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Greenwich, CT",
+      "season": "2027",
+      "posted": "2026-12-17",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Schonfeld&job=b1a2bf1c-24f7-496f-b921-33fcec615342&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389"
     },
     {
       "id": "6cd7cfca-1f46-49ba-a8af-6a6ceadf8ac0",
@@ -1261,66 +1285,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=39160f90-855f-4fbf-85eb-ad4201b897a9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"
-    },
-    {
-      "id": "e532b58e-b829-4265-a169-f5d39edbffae",
-      "company": "Tmobile",
-      "title": "Summer 2027 Site Reliability Engineering Intern",
-      "category": "Software Engineering",
-      "location": "Atlanta, GA",
-      "season": "Summer 2027",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=e532b58e-b829-4265-a169-f5d39edbffae&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621"
-    },
-    {
-      "id": "e006268a-489e-440f-bf98-15269472db36",
-      "company": "Tmobile",
-      "title": "Summer 2027 Software Engineering Internship",
-      "category": "Software Engineering",
-      "location": "Frisco, TX",
-      "season": "Summer 2027",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=e006268a-489e-440f-bf98-15269472db36&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ384375"
-    },
-    {
-      "id": "dd6a2385-e2a5-4aa5-ad8f-63dd80550d26",
-      "company": "Tmobile",
-      "title": "Summer 2027 FinTech Platforms Software Engineer Internship",
-      "category": "Software Engineering",
-      "location": "Frisco, TX",
-      "season": "Summer 2027",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=dd6a2385-e2a5-4aa5-ad8f-63dd80550d26&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594"
-    },
-    {
-      "id": "b6775383-22ae-440f-ae7b-0f4145246b6d",
-      "company": "Tmobile",
-      "title": "Summer 2027 Software Engineering Internship",
-      "category": "Software Engineering",
-      "location": "Overland Park, KS",
-      "season": "Summer 2027",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=b6775383-22ae-440f-ae7b-0f4145246b6d&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171"
-    },
-    {
-      "id": "0f909a13-99c7-4014-b9f1-370f306b228c",
-      "company": "Tmobile",
-      "title": "Summer 2027 Software Engineering Internship",
-      "category": "Software Engineering",
-      "location": "Atlanta, GA",
-      "season": "Summer 2027",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=0f909a13-99c7-4014-b9f1-370f306b228c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437"
     },
     {
       "id": "03a6e761-3583-49c4-a2a5-3d6422e33cdf",
@@ -3783,18 +3747,6 @@
       "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Sierraspace&job=c922f322-ab75-4bb4-a8dd-88ca41f36266&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sierraspace.wd1.myworkdayjobs.com/sierra_space_external_career_site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1"
-    },
-    {
-      "id": "c80f94da-4615-4557-b19a-ddbf02f3ca31",
-      "company": "Tmobile",
-      "title": "Summer 2027 Database Platform Engineering Site Reliability Engineering | SRE | Internship",
-      "category": "Software Engineering",
-      "location": "Atlanta, GA",
-      "season": "Summer 2027",
-      "posted": "2026-11-23",
-      "age": "25d",
-      "url": "https://applyguy.ai/jobs?company=Tmobile&job=c80f94da-4615-4557-b19a-ddbf02f3ca31&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923"
     },
     {
       "id": "c056117c-c6f6-489f-9f28-bbd30e4c95e0",
