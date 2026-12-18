@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:40:03.644Z",
+  "updatedAt": "2026-12-18T21:50:05.262Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -2020,18 +2020,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
     },
     {
-      "id": "9e99c7ed-f80b-4036-beaf-72007da5d601",
-      "company": "Smartsheet Job Ads",
-      "title": "Software Engineering Internship - vsActual",
-      "category": "Software Engineering",
-      "location": "Bellevue, WA",
-      "season": "Not specified",
-      "posted": "2026-12-08",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=9e99c7ed-f80b-4036-beaf-72007da5d601&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
-    },
-    {
       "id": "91a34f80-e0a5-4c7c-8ad5-5f2cd1ec73b2",
       "company": "The American Housing Corporation",
       "title": "Software Engineering Internship (Summer 2027)",
@@ -2295,18 +2283,6 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet+%28University%29&job=ba46a71d-93f6-4b91-9845-97f100ea00ca&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"
-    },
-    {
-      "id": "fcb34496-710d-410c-a4c0-a13ea35d5c88",
-      "company": "Smartsheet Job Ads",
-      "title": "Product Management Internship - AI Experiences Team",
-      "category": "Product",
-      "location": "Bellevue, WA",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=fcb34496-710d-410c-a4c0-a13ea35d5c88&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673"
     },
     {
       "id": "f091041d-51b4-4862-9bbc-9363eac6f08b",
@@ -2583,6 +2559,18 @@
       "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=8ebe56bb-993e-4f33-b3aa-f0d8d856d435&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897"
+    },
+    {
+      "id": "90beb080-db41-4c9a-aa7e-1d208db11bb8",
+      "company": "CIBC",
+      "title": "2027 Summer Intern - Software Engineering",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-03",
+      "age": "15d",
+      "url": "https://applyguy.ai/jobs?company=CIBC&job=90beb080-db41-4c9a-aa7e-1d208db11bb8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1"
     },
     {
       "id": "7d0727a2-d25a-407f-ac69-ba92993f14f2",
