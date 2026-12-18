@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:30:10.193Z",
+  "updatedAt": "2026-12-18T20:40:04.941Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -144,6 +144,42 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=56245c63-ebbb-485c-9873-f7f50f7a143d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125"
+    },
+    {
+      "id": "fb2077e4-3e39-44d3-92d7-43e4cc59e745",
+      "company": "Rubrik Job Board",
+      "title": "Software Engineering Intern, Summer 2027",
+      "category": "Software Engineering",
+      "location": "Palo Alto, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=fb2077e4-3e39-44d3-92d7-43e4cc59e745&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334"
+    },
+    {
+      "id": "d4a46d76-e8d4-4a25-bfd6-7e91f103f50e",
+      "company": "Rubrik Job Board",
+      "title": "Product Management Strategy Intern (MBA), Summer 2027",
+      "category": "Product",
+      "location": "Palo Alto, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=d4a46d76-e8d4-4a25-bfd6-7e91f103f50e&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434"
+    },
+    {
+      "id": "f963a731-5c81-41cd-9168-828121aecb21",
+      "company": "Rubrik Job Board",
+      "title": "Product Management Operations Intern (MBA), Summer 2027",
+      "category": "Product",
+      "location": "Palo Alto, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=f963a731-5c81-41cd-9168-828121aecb21&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451"
     },
     {
       "id": "450f3256-6e2a-49f4-9019-ef222a7d315e",
@@ -2140,6 +2176,19 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "11d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
+    },
+    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3952,6 +4001,19 @@
       "listingUrl": "https://jobs.workable.com/view/d6XArGo3RK5F5RDNeLe84b/hybrid-ai-agent-r%26d-trainee---full-stack-engineer---bilingual-mandarin-in-cary-at-cwill"
     },
     {
+      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
+      "company": "Microsoft",
+      "title": "Research Intern - AI Software Systems",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-11-18",
+      "age": "30d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+      "applySupported": false
+    },
+    {
       "id": "768f30b0-0093-4664-955c-e4c7052cfc2e",
       "company": "Samsung Semiconductor",
       "title": "Intern, SSD Firmware Engineer",
@@ -3962,18 +4024,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Samsung+Semiconductor&job=768f30b0-0093-4664-955c-e4c7052cfc2e&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003"
-    },
-    {
-      "id": "b650a085-0d76-44d0-8ad4-17d5b24dea81",
-      "company": "Truveta",
-      "title": "Winter Software Engineering Intern",
-      "category": "Software Engineering",
-      "location": "Seattle, WA",
-      "season": "Winter",
-      "posted": "2026-11-18",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Truveta&job=b650a085-0d76-44d0-8ad4-17d5b24dea81&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/truveta/jobs/6249810004"
     }
   ]
 }
