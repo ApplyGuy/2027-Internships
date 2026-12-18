@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:40:04.049Z",
+  "updatedAt": "2026-12-18T07:50:03.938Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=3+M&job=661b4612-4e54-4c02-9102-70bd97259b0f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747"
+    },
+    {
+      "id": "a3edffec-1c07-4067-8270-f3157ff9a615",
+      "company": "Aaaie",
+      "title": "Insurance Product Analyst Intern",
+      "category": "Product",
+      "location": "Home Teleworkers, AZ",
+      "season": "Not specified",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Aaaie&job=a3edffec-1c07-4067-8270-f3157ff9a615&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999"
     },
     {
       "id": "c0cd674e-be3d-4309-a37a-7e1b76090bc6",
@@ -3855,18 +3867,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Sec&job=0ea0e2d4-3ad1-4e0f-884b-64f9f1bbb9d0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022"
-    },
-    {
-      "id": "e91b74a7-d737-413b-98e3-66fcb13811bf",
-      "company": "Symbotic",
-      "title": "Intern- Software Engineer, Front-End",
-      "category": "Software Engineering",
-      "location": "USA Austin, TX",
-      "season": "Not specified",
-      "posted": "2026-11-20",
-      "age": "28d",
-      "url": "https://applyguy.ai/jobs?company=Symbotic&job=e91b74a7-d737-413b-98e3-66fcb13811bf&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1"
     },
     {
       "id": "331db4d0-0b15-4006-bdc8-c0b1c220a39b",
