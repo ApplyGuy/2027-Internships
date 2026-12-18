@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:10:05.099Z",
+  "updatedAt": "2026-12-18T22:20:18.618Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -96,6 +96,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Copart&job=263bfe88-3de8-47a3-b57c-4b6c693eb883&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397"
+    },
+    {
+      "id": "553c068a-f5c8-4b3f-9340-f80df7269ec7",
+      "company": "Element Biosciences",
+      "title": "Software Automation Test Intern",
+      "category": "Software Engineering",
+      "location": "San Diego, CA",
+      "season": "Not specified",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Element+Biosciences&job=553c068a-f5c8-4b3f-9340-f80df7269ec7&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004"
+    },
+    {
+      "id": "53f7080f-9532-42b4-a58b-2884290e9c51",
+      "company": "Eulerity",
+      "title": "AI-First Product Manager Intern",
+      "category": "Product",
+      "location": "New York City, NY",
+      "season": "Not specified",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Eulerity&job=53f7080f-9532-42b4-a58b-2884290e9c51&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/eulerity/jobs/4737530006"
     },
     {
       "id": "39ce4907-0549-47ad-b8b6-aa9b583350de",
