@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:10:06.437Z",
+  "updatedAt": "2026-12-18T06:20:24.671Z",
   "jobs": [
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
@@ -613,18 +613,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=4139ac33-b0d8-438e-b63b-577816227736&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"
-    },
-    {
-      "id": "595cceca-efbb-45f4-908c-b206c73225f2",
-      "company": "Unisys",
-      "title": "Software Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Eagan, MN",
-      "season": "Not specified",
-      "posted": "2026-12-15",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Unisys&job=595cceca-efbb-45f4-908c-b206c73225f2&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://unisys.wd5.myworkdayjobs.com/external/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422"
     },
     {
       "id": "28516d9b-7d2f-4fd5-bb07-a92f7caedebf",
@@ -2078,19 +2066,6 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "11d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
@@ -4011,19 +3986,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Galaxy&job=75d6ae95-2a98-4f31-815d-6710ecf64593&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004"
-    },
-    {
-      "id": "custom:microsoft:27f71c3a2ab7410fb03c",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Software Systems",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-11-18",
-      "age": "30d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-      "applySupported": false
     },
     {
       "id": "768f30b0-0093-4664-955c-e4c7052cfc2e",
