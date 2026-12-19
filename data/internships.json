@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:40:03.842Z",
+  "updatedAt": "2026-12-19T02:50:03.712Z",
   "jobs": [
     {
       "id": "efa04143-a844-4319-ba1e-ac045405620c",
@@ -1933,18 +1933,6 @@
       "age": "10d",
       "url": "https://applyguy.ai/jobs?company=UX+Woman&job=f7d1d41c-d7de-4d8e-a67f-45138b483ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ux-woman.breezy.hr/p/9ee4a806d775-entry-level-product-manager-apprenticeship"
-    },
-    {
-      "id": "52bf93f2-4afb-4e37-91ce-5fdf7f4a2805",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-      "category": "Software Engineering",
-      "location": "Mountain View, CA",
-      "season": "Summer 2027",
-      "posted": "2026-12-09",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=Waymo&job=52bf93f2-4afb-4e37-91ce-5fdf7f4a2805&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers.withwaymo.com/jobs?gh_jid=8465430"
     },
     {
       "id": "custom:amazon:a41df9ed53c856c5991f",
