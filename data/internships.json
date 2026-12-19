@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:20:03.268Z",
+  "updatedAt": "2026-12-19T19:30:04.421Z",
   "jobs": [
     {
       "id": "efa04143-a844-4319-ba1e-ac045405620c",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Proofpoint&job=efa04143-a844-4319-ba1e-ac045405620c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"
+    },
+    {
+      "id": "9731c48f-1cdf-4324-a409-b4a34eb151a0",
+      "company": "Setpoint Medical Corporation",
+      "title": "Software/Firmware Engineering Internship/Co-Op",
+      "category": "Software Engineering",
+      "location": "Valencia, CA",
+      "season": "Co-op",
+      "posted": "2026-12-19",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Setpoint+Medical+Corporation&job=9731c48f-1cdf-4324-a409-b4a34eb151a0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318"
     },
     {
       "id": "661b4612-4e54-4c02-9102-70bd97259b0f",
