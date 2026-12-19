@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:50:02.570Z",
+  "updatedAt": "2026-12-19T14:05:07.776Z",
   "jobs": [
     {
       "id": "efa04143-a844-4319-ba1e-ac045405620c",
@@ -2272,6 +2272,19 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "12d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
+    },
+    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3986,18 +3999,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Pivotal&job=16b3380c-357a-4fd0-b627-4e991011ca77&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d"
-    },
-    {
-      "id": "ad78419b-d5da-45f5-8a85-3dd738ac7ea7",
-      "company": "Ptc",
-      "title": "Full-Stack Engineering Intern, Cloud Data Management (CAD)",
-      "category": "Software Engineering",
-      "location": "Boston, MA",
-      "season": "Not specified",
-      "posted": "2026-11-19",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Ptc&job=ad78419b-d5da-45f5-8a85-3dd738ac7ea7&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015"
     }
   ]
 }
