@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:40:03.470Z",
+  "updatedAt": "2026-12-19T17:50:03.577Z",
   "jobs": [
     {
       "id": "efa04143-a844-4319-ba1e-ac045405620c",
@@ -3963,18 +3963,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=2db1d6ed-ef79-4fa3-9091-abe4eee00de0&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007"
-    },
-    {
-      "id": "16b3380c-357a-4fd0-b627-4e991011ca77",
-      "company": "Pivotal",
-      "title": "Internship, GNC Engineering (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "Palo Alto, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-19",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Pivotal&job=16b3380c-357a-4fd0-b627-4e991011ca77&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d"
     }
   ]
 }
