@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:50:05.090Z",
+  "updatedAt": "2026-12-19T23:00:06.706Z",
   "jobs": [
     {
       "id": "efa04143-a844-4319-ba1e-ac045405620c",
@@ -3951,18 +3951,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=2940a455-e399-477d-9e5d-5e8cb2190d8d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007"
-    },
-    {
-      "id": "2db1d6ed-ef79-4fa3-9091-abe4eee00de0",
-      "company": "Lucid Motors",
-      "title": "Intern, Software Engineer, SDET, Summer 2027",
-      "category": "Software Engineering",
-      "location": "Newark, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-19",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=2db1d6ed-ef79-4fa3-9091-abe4eee00de0&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007"
     }
   ]
 }
