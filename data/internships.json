@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:20:08.763Z",
+  "updatedAt": "2026-12-20T18:30:09.317Z",
   "jobs": [
     {
       "id": "efa04143-a844-4319-ba1e-ac045405620c",
@@ -2236,19 +2236,6 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "13d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
-    },
-    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3783,18 +3770,6 @@
       "age": "27d",
       "url": "https://applyguy.ai/jobs?company=Sierraspace&job=c922f322-ab75-4bb4-a8dd-88ca41f36266&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sierraspace.wd1.myworkdayjobs.com/sierra_space_external_career_site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1"
-    },
-    {
-      "id": "1bcb0ccf-0ef0-49e6-a9f0-a73e9aeeb12c",
-      "company": "iCapital",
-      "title": "Product Management - Summer 2027 Intern",
-      "category": "Product",
-      "location": "New York City, NY",
-      "season": "Summer 2027",
-      "posted": "2026-11-20",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=iCapital&job=1bcb0ccf-0ef0-49e6-a9f0-a73e9aeeb12c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002"
     }
   ]
 }
