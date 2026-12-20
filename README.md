@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-319-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-317-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **319** active U.S. internships posted within the last **30 days**
+- **317** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 19, 2026, 7:50 PM PST**
+- Last refresh: **Dec 19, 2026, 8:20 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,7 +34,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**256 open roles**
+**255 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -164,7 +164,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Raveaerospace | Intern - Software Release Management | Brea, CA | — | 11d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Raveaerospace&job=076f6b5c-832a-4a82-8e09-6bc87dfc3d3f&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://apply.workable.com/raveaerospace/j/8991373FD4/) |
 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering | Bellevue, WA | — | 11d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=b34c5770-710d-41f8-a979-27d85385e0c9&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | Amazon | Software Engineering Intern | US, CA, San Francisco | — | 12d | [![View original listing](assets/view-listing.svg)](https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern) |
-| FieldPulse | IT/Procurement Internship | Dallas, TX | — | 12d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=FieldPulse&job=2e5c666f-1750-40b7-a612-f4ea0fa883c6&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/fieldpulse/jobs/b51c77e1-3904-493b-b23f-cbe84f3bc01e) |
 | Geoprobe Systems® | Software Development Intern | Salina, KS | — | 12d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Geoprobe+Systems%C2%AE&job=e0d2429f-f04d-4f42-a2f5-2841d8d17161&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://apply.workable.com/geoprobe/j/C17B5D6E69/) |
 | HRL Laboratories | GNC Embedded Software Engineer - Co-Op | Malibu, CA | Co-op | 12d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=HRL+Laboratories&job=84e4002c-533b-4d83-aca4-118f19e21a9d&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) |
 | Innovative Defense Technologies | AI Software Engineer Intern - JobID-0364 | Arlington, VA | — | 12d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Innovative+Defense+Technologies&job=1ff8bcb9-96ed-4a14-b82d-0a96c2966bbf&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://idtus.pinpointhq.com/jobs/630426) |
@@ -297,7 +296,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Product Management Internships
 
-**63 open roles**
+**62 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -341,7 +340,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | RAVE Aerospace LLC | Intern - Product Management | Brea, CA | — | 12d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=373000be-3595-41d1-b700-d46111b2919d&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.workable.com/view/dSKQcHdS6PLRyAvgVVe7wr/intern---product-management-in-brea-at-rave-aerospace-llc) |
 | Raveaerospace | Intern - Product Management | Brea, CA | — | 12d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Raveaerospace&job=35c5a706-6256-460d-aa63-7292cf68b6a6&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://apply.workable.com/raveaerospace/j/3DB5554B06/) |
 | Aireon | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Aireon&job=8ff977b8-d8da-4d69-b68c-f71c640a3ef5&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://careers-aireon.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) |
-| FieldPulse | AI Product Manager Internship | Dallas, TX | — | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=FieldPulse&job=97b524bf-f016-46ea-b5a4-0bdf751e2414&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
 | Iridium Communications Inc. | Product Management Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job) |
 | Iheartmedia | Digital Product Management Intern | New York City, NY | — | 15d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Iheartmedia&job=f621a902-97af-4529-9947-2e4a244f7683&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://iheartmedia.wd5.myworkdayjobs.com/external_ihm/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) |
 | REGENT | Product Strategy Intern | North Kingstown, RI | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=REGENT&job=274e8eec-463c-4998-b188-8625df6af94c&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1) |
