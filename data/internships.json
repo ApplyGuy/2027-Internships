@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:40:04.240Z",
+  "updatedAt": "2026-12-21T21:50:06.093Z",
   "jobs": [
     {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
@@ -350,6 +350,18 @@
       "listingUrl": "https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1"
     },
     {
+      "id": "ffa018f5-11ce-4a7d-ad37-457fb4436de7",
+      "company": "New Western Corporate",
+      "title": "Software Development Intern",
+      "category": "Software Engineering",
+      "location": "Irving, TX",
+      "season": "Not specified",
+      "posted": "2026-12-18",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=New+Western+Corporate&job=ffa018f5-11ce-4a7d-ad37-457fb4436de7&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0"
+    },
+    {
       "id": "8bd8d05c-6d86-4a1e-a950-343699bfac77",
       "company": "OpusClip",
       "title": "Product Manager Intern",
@@ -649,18 +661,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Nwis&job=fc6f0ea2-8b74-424b-8d59-df68b9c0ddf8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nwis.wd12.myworkdayjobs.com/nw/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"
-    },
-    {
-      "id": "4ea890b3-1a87-4295-931d-a0f982868ca8",
-      "company": "Smartsheet Job Ads",
-      "title": "Software Engineering Internship - Create, Onboarding & Learning Team",
-      "category": "Software Engineering",
-      "location": "Bellevue, WA",
-      "season": "Not specified",
-      "posted": "2026-12-16",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=4ea890b3-1a87-4295-931d-a0f982868ca8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"
     },
     {
       "id": "73a0e637-4a13-44fd-959f-f81f0ca9a10e",
@@ -1563,18 +1563,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003"
     },
     {
-      "id": "39160f90-855f-4fbf-85eb-ad4201b897a9",
-      "company": "Smartsheet Job Ads",
-      "title": "Software Engineering Internship - AI Experience Team",
-      "category": "Software Engineering",
-      "location": "Bellevue, WA",
-      "season": "Not specified",
-      "posted": "2026-12-11",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=39160f90-855f-4fbf-85eb-ad4201b897a9&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"
-    },
-    {
       "id": "03a6e761-3583-49c4-a2a5-3d6422e33cdf",
       "company": "Trimble",
       "title": "Software Testing Engineer Intern",
@@ -1729,18 +1717,6 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Samsung+Research+America+Internship&job=75d3a7ac-fbb9-45c8-9de9-c1b8b12c6a33&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"
-    },
-    {
-      "id": "b05c7b8a-fd83-48c5-a089-bd5ee0311de6",
-      "company": "Smartsheet Job Ads",
-      "title": "Software Engineering Internship, Resource Management Team",
-      "category": "Software Engineering",
-      "location": "Bellevue, WA",
-      "season": "Not specified",
-      "posted": "2026-12-10",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=b05c7b8a-fd83-48c5-a089-bd5ee0311de6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"
     },
     {
       "id": "134fa89f-e50c-4208-9bd2-edcfffe5b41e",
@@ -1995,18 +1971,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315"
     },
     {
-      "id": "b34c5770-710d-41f8-a979-27d85385e0c9",
-      "company": "Smartsheet Job Ads",
-      "title": "Software Engineering Internship - Agent Engineering ",
-      "category": "Software Engineering",
-      "location": "Bellevue, WA",
-      "season": "Not specified",
-      "posted": "2026-12-09",
-      "age": "12d",
-      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=b34c5770-710d-41f8-a979-27d85385e0c9&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"
-    },
-    {
       "id": "f7d1d41c-d7de-4d8e-a67f-45138b483ab2",
       "company": "UX Woman",
       "title": "Entry Level Product Manager Apprenticeship",
@@ -2188,18 +2152,6 @@
       "listingUrl": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"
     },
     {
-      "id": "7674e95c-982a-41ed-a382-4270f5489495",
-      "company": "Smartsheet Job Ads",
-      "title": "Software Engineering Internship - Knowledge Graph Team",
-      "category": "Software Engineering",
-      "location": "Bellevue, WA",
-      "season": "Not specified",
-      "posted": "2026-12-08",
-      "age": "13d",
-      "url": "https://applyguy.ai/jobs?company=Smartsheet+Job+Ads&job=7674e95c-982a-41ed-a382-4270f5489495&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
-    },
-    {
       "id": "91a34f80-e0a5-4c7c-8ad5-5f2cd1ec73b2",
       "company": "The American Housing Corporation",
       "title": "Software Engineering Internship (Summer 2027)",
@@ -2366,19 +2318,6 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "14d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
