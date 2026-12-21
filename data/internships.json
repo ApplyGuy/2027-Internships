@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:40:04.823Z",
+  "updatedAt": "2026-12-21T23:50:05.294Z",
   "jobs": [
     {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
@@ -2332,6 +2332,19 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "14d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
+    },
+    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -2714,18 +2727,6 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Jabil&job=2c8782c9-235a-4edc-8c5a-27e3f272d11b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637"
-    },
-    {
-      "id": "afcebef8-7a14-4d99-9e4e-72974d2690ce",
-      "company": "Micron",
-      "title": "Intern - IT Software Engineer",
-      "category": "Software Engineering",
-      "location": "Boise, ID",
-      "season": "Not specified",
-      "posted": "2026-12-03",
-      "age": "18d",
-      "url": "https://applyguy.ai/jobs?company=Micron&job=afcebef8-7a14-4d99-9e4e-72974d2690ce&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941"
     },
     {
       "id": "5a843404-3ded-471b-a104-7cc01eede16e",
