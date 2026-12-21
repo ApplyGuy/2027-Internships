@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:10:07.493Z",
+  "updatedAt": "2026-12-21T22:20:25.746Z",
   "jobs": [
     {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
@@ -84,6 +84,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Copart&job=6f8d6357-fca3-4277-b1ee-7bca9e72aecf&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"
+    },
+    {
+      "id": "feeddd8c-29b0-4834-9f06-3aec92c4a947",
+      "company": "Element Biosciences",
+      "title": "Software Development Intern",
+      "category": "Software Engineering",
+      "location": "San Diego, CA",
+      "season": "Not specified",
+      "posted": "2026-12-21",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Element+Biosciences&job=feeddd8c-29b0-4834-9f06-3aec92c4a947&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004"
     },
     {
       "id": "f3a55178-6aad-4e4d-916d-0a1576462c55",
