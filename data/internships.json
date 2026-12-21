@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:10:04.580Z",
+  "updatedAt": "2026-12-21T10:20:14.464Z",
   "jobs": [
     {
       "id": "d4650b4e-d806-4451-8287-9ffa8575d74e",
@@ -432,18 +432,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Prophet&job=0c5cf0cc-77d8-44ce-8c84-87c875ed55ea&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/prophet/jobs/4765482005"
-    },
-    {
-      "id": "5e1205a8-1b73-4dc5-843a-caac8c92d842",
-      "company": "RTX",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "Cedar Rapids, IA",
-      "season": "Summer 2027",
-      "posted": "2026-12-17",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=5e1205a8-1b73-4dc5-843a-caac8c92d842&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1"
     },
     {
       "id": "b1a2bf1c-24f7-496f-b921-33fcec615342",
@@ -2883,18 +2871,6 @@
       "age": "19d",
       "url": "https://applyguy.ai/jobs?company=rivian-vw-tech&job=eee4413a-af22-4bbe-b9c0-990c8dceb068&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4"
-    },
-    {
-      "id": "5cf7a118-86f6-4c70-9ce3-e168e9612675",
-      "company": "RTX",
-      "title": "Part-Time Software Engineer Co-op(Remote)",
-      "category": "Software Engineering",
-      "location": "Aurora, CO",
-      "season": "Co-op",
-      "posted": "2026-12-02",
-      "age": "19d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=5cf7a118-86f6-4c70-9ce3-e168e9612675&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451"
     },
     {
       "id": "342b18c9-c3d8-4da0-b79c-2570879f0cb4",
