@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:05:07.354Z",
+  "updatedAt": "2026-12-21T22:10:07.493Z",
   "jobs": [
     {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
@@ -84,6 +84,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Copart&job=6f8d6357-fca3-4277-b1ee-7bca9e72aecf&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"
+    },
+    {
+      "id": "f3a55178-6aad-4e4d-916d-0a1576462c55",
+      "company": "Santander",
+      "title": "2027 Digital Product Management Summer Intern",
+      "category": "Product",
+      "location": "Boston, MA",
+      "season": "Summer",
+      "posted": "2026-12-21",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Santander&job=f3a55178-6aad-4e4d-916d-0a1576462c55&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://santander.wd3.myworkdayjobs.com/santandercareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005"
     },
     {
       "id": "32dfd97f-1c50-40bf-947b-ea27f47de98a",
