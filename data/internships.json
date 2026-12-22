@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:20:04.629Z",
+  "updatedAt": "2026-12-22T00:35:11.610Z",
   "jobs": [
     {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
@@ -96,6 +96,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Element+Biosciences&job=feeddd8c-29b0-4834-9f06-3aec92c4a947&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004"
+    },
+    {
+      "id": "6b23eee3-22f9-4a6a-bd4b-63a958783535",
+      "company": "PURIS",
+      "title": "Software Engineering Intern",
+      "category": "Software Engineering",
+      "location": "Minneapolis, MN",
+      "season": "Not specified",
+      "posted": "2026-12-21",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=PURIS&job=6b23eee3-22f9-4a6a-bd4b-63a958783535&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029"
     },
     {
       "id": "f3a55178-6aad-4e4d-916d-0a1576462c55",
@@ -2330,19 +2342,6 @@
       "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "15d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
