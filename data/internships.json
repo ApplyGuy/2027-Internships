@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:40:10.777Z",
+  "updatedAt": "2026-12-23T03:50:15.334Z",
   "jobs": [
     {
       "id": "607c29a7-00ee-44dc-86c3-50c2b099fc85",
@@ -12,18 +12,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Bloomenergy&job=607c29a7-00ee-44dc-86c3-50c2b099fc85&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946"
-    },
-    {
-      "id": "6a05d062-ddfc-4e1a-8695-4cd8a4d44548",
-      "company": "Pae",
-      "title": "Intern - Software Engineer Summer Intern",
-      "category": "Software Engineering",
-      "location": "Huntsville, AL",
-      "season": "Summer",
-      "posted": "2026-12-23",
-      "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Pae&job=6a05d062-ddfc-4e1a-8695-4cd8a4d44548&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117"
     },
     {
       "id": "a245d83c-2b22-4e7c-a30b-a16d72ca4e40",
@@ -72,6 +60,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=62a70a74-5ce3-41c3-b7c6-7956f277b8be&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840"
+    },
+    {
+      "id": "6a05d062-ddfc-4e1a-8695-4cd8a4d44548",
+      "company": "Pae",
+      "title": "Intern - Software Engineer Summer Intern",
+      "category": "Software Engineering",
+      "location": "Huntsville, AL",
+      "season": "Summer",
+      "posted": "2026-12-22",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=6a05d062-ddfc-4e1a-8695-4cd8a4d44548&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117"
     },
     {
       "id": "c4d77fd1-043c-4d12-a360-0fc9c84f8261",
