@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T00:20:23.099Z",
+  "updatedAt": "2026-12-23T00:35:24.281Z",
   "jobs": [
+    {
+      "id": "6a05d062-ddfc-4e1a-8695-4cd8a4d44548",
+      "company": "Pae",
+      "title": "Intern - Software Engineer Summer Intern",
+      "category": "Software Engineering",
+      "location": "Huntsville, AL",
+      "season": "Summer",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=6a05d062-ddfc-4e1a-8695-4cd8a4d44548&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117"
+    },
     {
       "id": "a245d83c-2b22-4e7c-a30b-a16d72ca4e40",
       "company": "AeroVironment",
