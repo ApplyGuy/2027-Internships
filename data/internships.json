@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:30:11.507Z",
+  "updatedAt": "2026-12-23T22:40:08.684Z",
   "jobs": [
     {
       "id": "607c29a7-00ee-44dc-86c3-50c2b099fc85",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Bloomenergy&job=607c29a7-00ee-44dc-86c3-50c2b099fc85&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946"
+    },
+    {
+      "id": "a77105bf-863a-425b-9934-bf6e11a94236",
+      "company": "Evolv Technologies Inc.",
+      "title": "ML Engineer Intern, Edge AI & Model Optimization (Summer 27)",
+      "category": "Software Engineering",
+      "location": "Waltham, MA",
+      "season": "Summer 2027",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Evolv+Technologies+Inc.&job=a77105bf-863a-425b-9934-bf6e11a94236&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://apply.workable.com/evolv-technology/j/46D1F60503/"
     },
     {
       "id": "103d3b2d-6e51-460c-b339-19668200e90d",
@@ -2390,6 +2402,19 @@
       "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
+    },
+    {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "16d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
