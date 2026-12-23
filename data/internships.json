@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:05:05.239Z",
+  "updatedAt": "2026-12-23T05:10:04.331Z",
   "jobs": [
     {
       "id": "607c29a7-00ee-44dc-86c3-50c2b099fc85",
@@ -1621,6 +1621,18 @@
       "age": "12d",
       "url": "https://applyguy.ai/jobs?company=Carmax&job=4161c100-ae86-440d-9f09-532209002c13&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://carmax.wd1.myworkdayjobs.com/external/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462"
+    },
+    {
+      "id": "68b547a3-7c59-445a-a030-bb80ac1eeca6",
+      "company": "KLA",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Ann Arbor, MI",
+      "season": "Not specified",
+      "posted": "2026-12-11",
+      "age": "12d",
+      "url": "https://applyguy.ai/jobs?company=KLA&job=68b547a3-7c59-445a-a030-bb80ac1eeca6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://kla.wd1.myworkdayjobs.com/ur/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014"
     },
     {
       "id": "44884159-6fab-4854-9c56-51d90eda0b9f",
