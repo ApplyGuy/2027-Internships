@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:50:02.811Z",
+  "updatedAt": "2026-12-23T18:10:20.656Z",
   "jobs": [
     {
       "id": "607c29a7-00ee-44dc-86c3-50c2b099fc85",
@@ -24,6 +24,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=GDIT&job=103d3b2d-6e51-460c-b339-19668200e90d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406"
+    },
+    {
+      "id": "093fc81e-e764-4aff-a63e-ccf67258a247",
+      "company": "Overview Energy",
+      "title": "Embedded Systems Intern",
+      "category": "Software Engineering",
+      "location": "Ashburn, VA",
+      "season": "Not specified",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Overview+Energy&job=093fc81e-e764-4aff-a63e-ccf67258a247&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849"
+    },
+    {
+      "id": "3c7a74f1-21e1-468b-bd7e-7ecbea597623",
+      "company": "Spscommerce",
+      "title": "Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Minneapolis, MN",
+      "season": "Not specified",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Spscommerce&job=3c7a74f1-21e1-468b-bd7e-7ecbea597623&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"
     },
     {
       "id": "a245d83c-2b22-4e7c-a30b-a16d72ca4e40",
@@ -576,18 +600,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Santander&job=12a8c071-5165-4fec-aaa4-c1df190513da&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://santander.wd3.myworkdayjobs.com/santandercareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856"
-    },
-    {
-      "id": "fb3acdc4-51b4-43c8-8a2b-4e42423f8fcf",
-      "company": "Tmnas",
-      "title": "Software Engineering Intern – Application Development - Hybrid, Bala Cynwyd, PA",
-      "category": "Software Engineering",
-      "location": "Bala Cynwyd, PA",
-      "season": "Not specified",
-      "posted": "2026-12-18",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=Tmnas&job=fb3acdc4-51b4-43c8-8a2b-4e42423f8fcf&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236"
     },
     {
       "id": "509500ac-b3d0-419e-9d4c-a88b04cf8b85",
@@ -3206,6 +3218,18 @@
       "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Stbancorp&job=e1faefe0-14b3-4390-aff0-e9726b26449f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://stbancorp.wd5.myworkdayjobs.com/st_bank_careers/job/Main-Office/Intern-Systems-Product-Management_R-1809"
+    },
+    {
+      "id": "33f14b29-62aa-4900-8200-b7d0db2e9ea6",
+      "company": "Talentmanagementsolution",
+      "title": "Software Engineer - Intern",
+      "category": "Software Engineering",
+      "location": "Remote, U.S.",
+      "season": "Not specified",
+      "posted": "2026-11-30",
+      "age": "23d",
+      "url": "https://applyguy.ai/jobs?company=Talentmanagementsolution&job=33f14b29-62aa-4900-8200-b7d0db2e9ea6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://talentmanagementsolution.wd3.myworkdayjobs.com/jonassoftwareusa/job/Remote---USA/Software-Engineer---Intern_R55584"
     },
     {
       "id": "e88f2636-7cb8-4d4d-9f5f-4e7688561150",
