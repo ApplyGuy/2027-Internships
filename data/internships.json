@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:10:07.377Z",
+  "updatedAt": "2026-12-23T04:20:28.878Z",
   "jobs": [
     {
       "id": "607c29a7-00ee-44dc-86c3-50c2b099fc85",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Bloomenergy&job=607c29a7-00ee-44dc-86c3-50c2b099fc85&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946"
+    },
+    {
+      "id": "103d3b2d-6e51-460c-b339-19668200e90d",
+      "company": "GDIT",
+      "title": "Summer 2027 Software Development Internship",
+      "category": "Software Engineering",
+      "location": "Falls Church, VA",
+      "season": "Summer 2027",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=GDIT&job=103d3b2d-6e51-460c-b339-19668200e90d&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406"
     },
     {
       "id": "a245d83c-2b22-4e7c-a30b-a16d72ca4e40",
