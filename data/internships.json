@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:02:17.954Z",
+  "updatedAt": "2026-12-24T00:10:03.249Z",
   "jobs": [
     {
       "id": "607c29a7-00ee-44dc-86c3-50c2b099fc85",
@@ -3675,18 +3675,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=9b471173-8475-4729-a496-61d915d4c8c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008"
-    },
-    {
-      "id": "a4d2b81d-1935-4119-afa0-26f2528458db",
-      "company": "SharkNinja",
-      "title": "Summer 2027: Firmware Engineering Intern, Advanced Development (May to August)",
-      "category": "Software Engineering",
-      "location": "Needham, MA",
-      "season": "Summer 2027",
-      "posted": "2026-11-24",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=SharkNinja&job=a4d2b81d-1935-4119-afa0-26f2528458db&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006"
     }
   ]
 }
