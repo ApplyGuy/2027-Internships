@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:20:04.091Z",
+  "updatedAt": "2026-12-24T11:30:05.237Z",
   "jobs": [
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
@@ -2428,19 +2428,6 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "17d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
-    },
-    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3617,18 +3604,6 @@
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662"
     },
     {
-      "id": "11dc8684-e987-40b3-af1a-db1cf512c984",
-      "company": "E 3 Federalsolutions",
-      "title": "Software Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Virginia",
-      "season": "Not specified",
-      "posted": "2026-11-24",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=E+3+Federalsolutions&job=11dc8684-e987-40b3-af1a-db1cf512c984&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
-    },
-    {
       "id": "a28ef2c9-a299-4ed1-a7be-dde69f243b86",
       "company": "Fanatics Collectibles",
       "title": "Summer 2027 Internship - Product Management Intern, Card Tech",
@@ -3663,18 +3638,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=PatientPoint+-+Invite+Only&job=074bf93c-68dd-408c-91a4-a93cf27d86e2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005"
-    },
-    {
-      "id": "fbb9d1ff-0022-496a-925b-72fd0021665c",
-      "company": "QinetiQ US",
-      "title": "Software Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Virginia",
-      "season": "Not specified",
-      "posted": "2026-11-24",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=QinetiQ+US&job=fbb9d1ff-0022-496a-925b-72fd0021665c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
     },
     {
       "id": "9b471173-8475-4729-a496-61d915d4c8c6",
