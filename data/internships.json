@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:20:21.667Z",
+  "updatedAt": "2026-12-24T16:30:05.308Z",
   "jobs": [
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
@@ -3651,18 +3651,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=PatientPoint+-+Invite+Only&job=074bf93c-68dd-408c-91a4-a93cf27d86e2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005"
-    },
-    {
-      "id": "9b471173-8475-4729-a496-61d915d4c8c6",
-      "company": "QuEra Computing, Inc.",
-      "title": "Control Systems & Site Reliability Engineering Co-op",
-      "category": "Software Engineering",
-      "location": "Boston, MA",
-      "season": "Co-op",
-      "posted": "2026-11-24",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=9b471173-8475-4729-a496-61d915d4c8c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008"
     }
   ]
 }
