@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:30:03.671Z",
+  "updatedAt": "2026-12-25T22:40:03.914Z",
   "jobs": [
     {
       "id": "e9bbbb16-d796-40de-9c7e-9434ddbb8f17",
@@ -230,18 +230,6 @@
       "listingUrl": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032"
     },
     {
-      "id": "27e7b03d-d4aa-4696-976e-89217f0f9122",
-      "company": "Sargentlundy",
-      "title": "Software Engineer Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "Chicago, IL",
-      "season": "Summer 2027",
-      "posted": "2026-12-22",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Sargentlundy&job=27e7b03d-d4aa-4696-976e-89217f0f9122&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889"
-    },
-    {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
       "company": "Asml",
       "title": "Internship - Software Engineer",
@@ -360,6 +348,18 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Santander&job=f3a55178-6aad-4e4d-916d-0a1576462c55&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://santander.wd3.myworkdayjobs.com/santandercareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005"
+    },
+    {
+      "id": "27e7b03d-d4aa-4696-976e-89217f0f9122",
+      "company": "Sargentlundy",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-21",
+      "age": "4d",
+      "url": "https://applyguy.ai/jobs?company=Sargentlundy&job=27e7b03d-d4aa-4696-976e-89217f0f9122&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889"
     },
     {
       "id": "32dfd97f-1c50-40bf-947b-ea27f47de98a",
