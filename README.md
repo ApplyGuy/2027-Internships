@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-287-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-286-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **287** active U.S. internships posted within the last **30 days**
+- **286** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 24, 2026, 11:40 PM PST**
+- Last refresh: **Dec 24, 2026, 11:50 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -38,6 +38,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
+| Phlux Technologies | Software Engineer Intern/Co-op | Pittsburgh, PA | Co-op | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Phlux+Technologies&job=e9bbbb16-d796-40de-9c7e-9434ddbb8f17&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://phluxtechnologies.applytojob.com/apply/Ip5FzaD1Lt) |
 | Gh | Software Engineer Intern | Palo Alto, CA | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Gh&job=da762c7c-8f97-4ebb-8996-b80d7eff60e7&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
 | Gh | Software AI Intern | Palo Alto, CA | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Gh&job=c36fa2f5-2833-4878-b34e-008e8dd01019&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1) |
 | Bloomenergy | System Test Engineering Software Intern | Fremont, CA | — | 2d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Bloomenergy&job=607c29a7-00ee-44dc-86c3-50c2b099fc85&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
@@ -261,14 +262,13 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | ATOMS Careers page | Software Engineering Intern - 2027 Summer Term | San Francisco, CA | Summer 2027 | 29d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=ATOMS+Careers+page&job=ba255edc-6722-45ae-883e-ac51d715c3a8&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | Digital Control Inc. | Software Engineering Intern | Kent, WA | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Digital+Control+Inc.&job=21a98c64-8693-4d8b-8faa-89afbd02c80b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.workable.com/view/joECwE3UKLuR3bn7TRoLa5/software-engineering-intern-in-kent-at-digital-control-inc.) |
 | IXL Learning | Software Engineer, Intern | San Mateo, CA | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=IXL+Learning&job=1e428e3f-7e5e-4c85-973e-f3f6cbcb00f7&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
-| NeuroSpark | GTM Intern – Developer Relations & Technical Content | Santa Clara, CA | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=NeuroSpark&job=120e3eb1-5d57-49aa-92ca-e678dec74bae&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/neurospark/jobs/d6274edb-bd4d-4286-baea-faafb196df42) |
 | SambaNova Systems | Machine Learning Engineer Intern | Austin, TX | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=SambaNova+Systems&job=e583fb68-acfb-4880-a952-7726b564ced1&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) |
 | SambaNova Systems | ML Infrastructure Engineer Intern | Austin, TX | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=SambaNova+Systems&job=4bc5914e-17bb-4d32-b3d6-4bb1d4d4b963&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) |
 | Statestreet | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, MA | 2027 | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Statestreet&job=4e5df70b-e432-48e4-9d04-5a6a653dce1b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
 
 ## Product Management Internships
 
-**60 open roles**
+**59 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -330,7 +330,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Trimble | Product Management Intern | Westminster, CO | — | 24d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Trimble&job=bd52d617-bdc0-442a-b51a-d07b7755dbee&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58296) |
 | Stbancorp | Intern-Systems Product Management | Main Office | — | 25d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Stbancorp&job=e1faefe0-14b3-4390-aff0-e9726b26449f&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://stbancorp.wd5.myworkdayjobs.com/st_bank_careers/job/Main-Office/Intern-Systems-Product-Management_R-1809) |
 | Ancestry | Product Manager Co-op – DNA to Family History (Bridges) | Remote, U.S. | Co-op | 29d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Ancestry&job=d71a08bc-029c-40f3-833f-12b36b00aed8&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
-| Inscipher Careers | AI Product Intern | Pleasant Grove, UT | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Inscipher+Careers&job=c7e5a977-c66a-411e-9390-abb9ff1fb3e6&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/inscipher-careers/jobs/a79113bc-e11e-47a3-9d4e-8847e5ff4c9c) |
 | QuEra Computing, Inc. | Internship – Technical Product Management | Boston, MA | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=bf41237f-ef72-4519-8245-06da27478831&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
 
 ## Contributing
