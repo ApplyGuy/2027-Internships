@@ -25,7 +25,7 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 - **285** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 24, 2026, 9:40 PM PST**
+- Last refresh: **Dec 24, 2026, 9:50 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,7 +34,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**226 open roles**
+**225 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -257,7 +257,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Trimble | Firmware Engineering Intern | Dayton, OH | — | 25d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Trimble&job=e88f2636-7cb8-4d4d-9f5f-4e7688561150&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) |
 | Zoox | PhD Data Scientist Intern [Summer 2027] | Foster City, CA | Summer 2027 | 25d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Zoox&job=83733e59-a4e4-4436-ab13-f4305d3f16ee&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | ATOMS Careers page | Software Engineering Intern - 2027 Summer Term | San Francisco, CA | Summer 2027 | 29d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=ATOMS+Careers+page&job=ba255edc-6722-45ae-883e-ac51d715c3a8&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
-| Cohere Technology Group LLC | DoD SkillBridge Intern (CNO Developer) | Remote, U.S. | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Cohere+Technology+Group+LLC&job=f0f67497-d017-4136-a63d-8c5f755c0e0d&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://coheretechnology.applytojob.com/apply/SORZIOlpxs) |
 | Digital Control Inc. | Software Engineering Intern | Kent, WA | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Digital+Control+Inc.&job=21a98c64-8693-4d8b-8faa-89afbd02c80b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.workable.com/view/joECwE3UKLuR3bn7TRoLa5/software-engineering-intern-in-kent-at-digital-control-inc.) |
 | IXL Learning | Software Engineer, Intern | San Mateo, CA | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=IXL+Learning&job=1e428e3f-7e5e-4c85-973e-f3f6cbcb00f7&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
 | NeuroSpark | GTM Intern – Developer Relations & Technical Content | Santa Clara, CA | — | 30d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=NeuroSpark&job=120e3eb1-5d57-49aa-92ca-e678dec74bae&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/neurospark/jobs/d6274edb-bd4d-4286-baea-faafb196df42) |
@@ -267,7 +266,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Product Management Internships
 
-**59 open roles**
+**60 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -292,6 +291,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Oscar Health | Technical Product Manager Intern | New York City, NY | — | 10d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Oscar+Health&job=4e683fbc-fe79-4420-b36e-9025eeb87db3&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://oscarhealth.com/careers/jobs?gh_jid=8484122) |
 | Pultegroup | Product Strategy Intern Summer 2027 (PGP Title) | Coppell, TX | Summer 2027 | 10d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Pultegroup&job=00058176-47a4-4829-bd72-0780d9982faa&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://pultegroup.wd1.myworkdayjobs.com/pgi/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900) |
 | Sec | Product Management Intern | 6625 Excellence Way, TX | — | 10d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
+| zvoove | Werkstudent (m/w/d) Product Management & Customer Success — Internship | Remote, U.S. | — | 10d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=zvoove&job=5dc215d5-ead8-4311-9fb4-4dc935765a39&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://zvoove.jobs.personio.de/job/2936960) |
 | Docusign | Product Manager Intern - Abuse Protection | San Francisco, CA | — | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Docusign&job=b096b266-9835-49bb-9f9f-0b3e073c845a&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://uscareers-docusign.icims.com/jobs/32212/product-manager-intern---abuse-protection/job?hub=9) |
 | Docusign | Product Manager Intern - Innovation | San Francisco, CA | — | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Docusign&job=47a1b9b1-ec08-47c5-a7c5-12004827564a&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://uscareers-docusign.icims.com/jobs/32541/product-manager-intern---innovation/job?hub=9) |
 | Lennox International | Product Management Intern | Richardson, TX | — | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Lennox+International&job=57c978ab-33d1-45fe-9a39-e807c4c04f41&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://uscareers-lennox.icims.com/jobs/59838/product-management-intern/job) |
