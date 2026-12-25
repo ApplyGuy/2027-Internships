@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-25T07:40:04.789Z",
+  "updatedAt": "2026-12-25T07:50:04.690Z",
   "jobs": [
+    {
+      "id": "e9bbbb16-d796-40de-9c7e-9434ddbb8f17",
+      "company": "Phlux Technologies",
+      "title": "Software Engineer Intern/Co-op",
+      "category": "Software Engineering",
+      "location": "Pittsburgh, PA",
+      "season": "Co-op",
+      "posted": "2026-12-25",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Phlux+Technologies&job=e9bbbb16-d796-40de-9c7e-9434ddbb8f17&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://phluxtechnologies.applytojob.com/apply/Ip5FzaD1Lt"
+    },
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
       "company": "Adobe",
@@ -3365,18 +3377,6 @@
       "listingUrl": "https://jobs.workable.com/view/joECwE3UKLuR3bn7TRoLa5/software-engineering-intern-in-kent-at-digital-control-inc."
     },
     {
-      "id": "c7e5a977-c66a-411e-9390-abb9ff1fb3e6",
-      "company": "Inscipher Careers",
-      "title": "AI Product Intern",
-      "category": "Product",
-      "location": "Pleasant Grove, UT",
-      "season": "Not specified",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Inscipher+Careers&job=c7e5a977-c66a-411e-9390-abb9ff1fb3e6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://ats.rippling.com/inscipher-careers/jobs/a79113bc-e11e-47a3-9d4e-8847e5ff4c9c"
-    },
-    {
       "id": "1e428e3f-7e5e-4c85-973e-f3f6cbcb00f7",
       "company": "IXL Learning",
       "title": "Software Engineer, Intern",
@@ -3387,18 +3387,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=IXL+Learning&job=1e428e3f-7e5e-4c85-973e-f3f6cbcb00f7&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://www.ixl.com/company/jobs?gh_jid=8963039002"
-    },
-    {
-      "id": "120e3eb1-5d57-49aa-92ca-e678dec74bae",
-      "company": "NeuroSpark",
-      "title": "GTM Intern – Developer Relations & Technical Content",
-      "category": "Software Engineering",
-      "location": "Santa Clara, CA",
-      "season": "Not specified",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=NeuroSpark&job=120e3eb1-5d57-49aa-92ca-e678dec74bae&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://ats.rippling.com/neurospark/jobs/d6274edb-bd4d-4286-baea-faafb196df42"
     },
     {
       "id": "bf41237f-ef72-4519-8245-06da27478831",
