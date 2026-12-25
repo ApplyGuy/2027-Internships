@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:40:05.015Z",
+  "updatedAt": "2026-12-25T01:50:04.855Z",
   "jobs": [
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
@@ -2452,19 +2452,6 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "18d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
-    },
-    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3339,54 +3326,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=ATOMS+Careers+page&job=ba255edc-6722-45ae-883e-ac51d715c3a8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002"
-    },
-    {
-      "id": "b44be02d-95af-4275-8387-2c81a1b4bf6e",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern (Emergency Services) - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=b44be02d-95af-4275-8387-2c81a1b4bf6e&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430"
-    },
-    {
-      "id": "8f21cc6e-56a9-4c90-ab23-e8e546e6747d",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern (Numbers) - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=8f21cc6e-56a9-4c90-ab23-e8e546e6747d&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414440"
-    },
-    {
-      "id": "c4cf3ce6-14b6-4d85-bc4b-880658d5245f",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern (Programmable Voice) - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=c4cf3ce6-14b6-4d85-bc4b-880658d5245f&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426"
-    },
-    {
-      "id": "ddacd035-df07-4ae3-8baa-09a40c77d78b",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern (Trust) - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=ddacd035-df07-4ae3-8baa-09a40c77d78b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436"
     },
     {
       "id": "f0f67497-d017-4136-a63d-8c5f755c0e0d",
