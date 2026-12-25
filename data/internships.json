@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:25:09.072Z",
+  "updatedAt": "2026-12-25T07:35:20.005Z",
   "jobs": [
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
@@ -3050,6 +3050,18 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Insulet&job=210f248e-b516-4a6d-ae33-bf669e527581&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170"
+    },
+    {
+      "id": "43aedbbd-1e2d-4f32-af43-47665a13e74f",
+      "company": "Internships",
+      "title": "Summer 2027 Software Development Intern",
+      "category": "Software Engineering",
+      "location": "Indianapolis, IN",
+      "season": "Summer 2027",
+      "posted": "2026-12-01",
+      "age": "24d",
+      "url": "https://applyguy.ai/jobs?company=Internships&job=43aedbbd-1e2d-4f32-af43-47665a13e74f&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/eginterns/jobs/8770427002"
     },
     {
       "id": "a4674d00-a21a-46e6-94a6-2f5aba3146e8",
