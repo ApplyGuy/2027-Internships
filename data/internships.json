@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:10:12.591Z",
+  "updatedAt": "2026-12-25T07:25:09.072Z",
   "jobs": [
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
@@ -216,6 +216,18 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Riotinto&job=c4d77fd1-043c-4d12-a360-0fc9c84f8261&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032"
+    },
+    {
+      "id": "27e7b03d-d4aa-4696-976e-89217f0f9122",
+      "company": "Sargentlundy",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-22",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=Sargentlundy&job=27e7b03d-d4aa-4696-976e-89217f0f9122&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889"
     },
     {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
