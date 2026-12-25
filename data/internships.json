@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:30:08.287Z",
+  "updatedAt": "2026-12-25T01:40:05.015Z",
   "jobs": [
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
@@ -3387,42 +3387,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Bandwidth&job=ddacd035-df07-4ae3-8baa-09a40c77d78b&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436"
-    },
-    {
-      "id": "0944624a-5ce6-46dc-ae67-d2986ee15a9b",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern (Voice) - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=0944624a-5ce6-46dc-ae67-d2986ee15a9b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414444"
-    },
-    {
-      "id": "eaa163f4-ad4d-48e3-8b9a-3e33fe1bbd77",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern (Billing) - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=eaa163f4-ad4d-48e3-8b9a-3e33fe1bbd77&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414452"
-    },
-    {
-      "id": "1ca0de9c-2016-4766-b8cc-028b3301ba1b",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern (Accounts) - Summer 2027",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Summer 2027",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Bandwidth&job=1ca0de9c-2016-4766-b8cc-028b3301ba1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448"
     },
     {
       "id": "f0f67497-d017-4136-a63d-8c5f755c0e0d",
