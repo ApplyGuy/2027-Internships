@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:50:04.979Z",
+  "updatedAt": "2026-12-25T03:05:07.426Z",
   "jobs": [
     {
       "id": "7346530a-ef66-4a2b-8fbf-2fcf71dea055",
@@ -216,18 +216,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Riotinto&job=c4d77fd1-043c-4d12-a360-0fc9c84f8261&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032"
-    },
-    {
-      "id": "a0a8fa45-1a42-403a-942b-8131384f4274",
-      "company": "Tapestry",
-      "title": "2027 Intern, Software Engineering (Backend)",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "season": "2027",
-      "posted": "2026-12-22",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Tapestry&job=a0a8fa45-1a42-403a-942b-8131384f4274&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002"
     },
     {
       "id": "6e9b193c-7ff9-4656-bec2-4cab0e1e7565",
@@ -2450,19 +2438,6 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "18d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
