@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:40:03.638Z",
+  "updatedAt": "2026-12-25T23:50:03.754Z",
   "jobs": [
     {
       "id": "e9bbbb16-d796-40de-9c7e-9434ddbb8f17",
@@ -3351,18 +3351,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=ATOMS+Careers+page&job=ba255edc-6722-45ae-883e-ac51d715c3a8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002"
-    },
-    {
-      "id": "bf41237f-ef72-4519-8245-06da27478831",
-      "company": "QuEra Computing, Inc.",
-      "title": "Internship – Technical Product Management",
-      "category": "Product",
-      "location": "Boston, MA",
-      "season": "Not specified",
-      "posted": "2026-11-25",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=QuEra+Computing%2C+Inc.&job=bf41237f-ef72-4519-8245-06da27478831&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008"
     }
   ]
 }
