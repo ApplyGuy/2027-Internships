@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:40:03.818Z",
+  "updatedAt": "2026-12-26T02:50:03.976Z",
   "jobs": [
     {
       "id": "e9bbbb16-d796-40de-9c7e-9434ddbb8f17",
@@ -2452,19 +2452,6 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "19d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
-    },
-    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3327,18 +3314,6 @@
       "age": "26d",
       "url": "https://applyguy.ai/jobs?company=Zoox&job=83733e59-a4e4-4436-ab13-f4305d3f16ee&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d"
-    },
-    {
-      "id": "d71a08bc-029c-40f3-833f-12b36b00aed8",
-      "company": "Ancestry",
-      "title": "Product Manager Co-op – DNA to Family History (Bridges)",
-      "category": "Product",
-      "location": "Remote, U.S.",
-      "season": "Co-op",
-      "posted": "2026-11-26",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Ancestry&job=d71a08bc-029c-40f3-833f-12b36b00aed8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505"
     },
     {
       "id": "ba255edc-6722-45ae-883e-ac51d715c3a8",
