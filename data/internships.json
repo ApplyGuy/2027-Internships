@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:10:03.292Z",
+  "updatedAt": "2026-12-28T20:20:02.303Z",
   "jobs": [
     {
       "id": "c3c47a43-a479-4903-95e4-6bcfd1558408",
@@ -156,18 +156,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=tarte+cosmetics&job=8b84fc03-b753-4022-83cf-f2054c190e4f&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://apply.workable.com/j/5A398C1AC3"
-    },
-    {
-      "id": "a574c2a8-ce4f-4e5d-8a84-4d7b3c7ea489",
-      "company": "Viavisolutions",
-      "title": "Software Engineering Co-Op",
-      "category": "Software Engineering",
-      "location": "Bothell, WA",
-      "season": "Co-op",
-      "posted": "2026-12-23",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=Viavisolutions&job=a574c2a8-ce4f-4e5d-8a84-4d7b3c7ea489&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457"
     },
     {
       "id": "38185e7e-a92b-42ae-b48b-91ca624fc6e1",
