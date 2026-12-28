@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:40:03.612Z",
+  "updatedAt": "2026-12-28T23:50:03.605Z",
   "jobs": [
     {
       "id": "9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Midland+Scientific%2C+Inc.&job=57e38084-8e49-47e9-871e-7fee4a059569&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713"
+    },
+    {
+      "id": "538169d0-01a4-41ec-9253-ac8e7015bd7a",
+      "company": "NVIDIA",
+      "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
+      "category": "Product",
+      "location": "Santa Clara, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-28",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=538169d0-01a4-41ec-9253-ac8e7015bd7a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420"
     },
     {
       "id": "c3c47a43-a479-4903-95e4-6bcfd1558408",
@@ -2294,18 +2306,6 @@
       "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Jbtm&job=48d0b977-c59e-436a-a79d-e72f09f896fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"
-    },
-    {
-      "id": "29b512fb-1217-451f-85e5-bd697ff86a35",
-      "company": "NVIDIA",
-      "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
-      "category": "Product",
-      "location": "Santa Clara, CA",
-      "season": "Summer 2027",
-      "posted": "2026-12-08",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=29b512fb-1217-451f-85e5-bd697ff86a35&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334"
     },
     {
       "id": "2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c",
