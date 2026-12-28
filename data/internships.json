@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:20:04.957Z",
+  "updatedAt": "2026-12-28T22:30:07.361Z",
   "jobs": [
     {
       "id": "9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arienscompany&job=9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353"
+    },
+    {
+      "id": "55dfd09a-4f99-4a0c-8fe6-da76d2b9b81b",
+      "company": "Codal",
+      "title": "Full Stack Software Engineer Intern - Summer 2027 Internship",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-28",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Codal&job=55dfd09a-4f99-4a0c-8fe6-da76d2b9b81b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "http://codal.jobs?gh_jid=5520773008"
     },
     {
       "id": "5a05f4f5-ff30-4b9c-a052-21d106a072aa",
@@ -2017,18 +2029,6 @@
       "age": "19d",
       "url": "https://applyguy.ai/jobs?company=Bah&job=582fea1e-2288-42bc-899c-adb95900572c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033"
-    },
-    {
-      "id": "eb0ae76c-dc59-4613-a076-26bf9f2e8bca",
-      "company": "Businessolver",
-      "title": "Product Manager Internship, Accounting Majors  (Remote)",
-      "category": "Product",
-      "location": "Remote, U.S.",
-      "season": "Not specified",
-      "posted": "2026-12-09",
-      "age": "19d",
-      "url": "https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://www.businessolver.com/careers/openings/?gh_jid=8360510"
     },
     {
       "id": "df560867-4394-4a10-b1ee-5e6663d4d74c",
