@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:50:08.834Z",
+  "updatedAt": "2026-12-28T21:00:03.918Z",
   "jobs": [
     {
       "id": "9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arienscompany&job=9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353"
+    },
+    {
+      "id": "a1d0111f-c9ca-448f-a2e4-8279547d0b78",
+      "company": "Intel",
+      "title": "AI Software Engineering Summer Intern",
+      "category": "Software Engineering",
+      "location": "Phoenix, AZ",
+      "season": "Summer",
+      "posted": "2026-12-28",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Intel&job=a1d0111f-c9ca-448f-a2e4-8279547d0b78&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283"
     },
     {
       "id": "c3c47a43-a479-4903-95e4-6bcfd1558408",
