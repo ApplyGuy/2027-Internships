@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T20:20:02.303Z",
+  "updatedAt": "2026-12-28T20:30:02.980Z",
   "jobs": [
+    {
+      "id": "9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010",
+      "company": "Arienscompany",
+      "title": "Product Management Intern",
+      "category": "Product",
+      "location": "Brillion, WI",
+      "season": "Not specified",
+      "posted": "2026-12-28",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Arienscompany&job=9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353"
+    },
     {
       "id": "c3c47a43-a479-4903-95e4-6bcfd1558408",
       "company": "Trinzic",
