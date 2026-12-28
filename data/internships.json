@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:20:01.983Z",
+  "updatedAt": "2026-12-28T21:30:01.744Z",
   "jobs": [
     {
       "id": "9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Arienscompany&job=9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353"
+    },
+    {
+      "id": "5a05f4f5-ff30-4b9c-a052-21d106a072aa",
+      "company": "Coxhealth",
+      "title": "General Intern – IT Software Engineer",
+      "category": "Software Engineering",
+      "location": "Springfield, MO",
+      "season": "Not specified",
+      "posted": "2026-12-28",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Coxhealth&job=5a05f4f5-ff30-4b9c-a052-21d106a072aa&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://coxhealth.wd5.myworkdayjobs.com/coxhealth_external/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1"
     },
     {
       "id": "a1d0111f-c9ca-448f-a2e4-8279547d0b78",
