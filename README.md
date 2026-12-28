@@ -25,7 +25,7 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 - **277** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 28, 2026, 2:20 PM PST**
+- Last refresh: **Dec 28, 2026, 2:30 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,10 +34,11 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**222 open roles**
+**223 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
+| Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Codal&job=55dfd09a-4f99-4a0c-8fe6-da76d2b9b81b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](http://codal.jobs?gh_jid=5520773008) |
 | Coxhealth | General Intern – IT Software Engineer | Springfield, MO | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Coxhealth&job=5a05f4f5-ff30-4b9c-a052-21d106a072aa&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://coxhealth.wd5.myworkdayjobs.com/coxhealth_external/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
 | Intel | AI Software Engineering Summer Intern | Phoenix, AZ | Summer | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Intel&job=a1d0111f-c9ca-448f-a2e4-8279547d0b78&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) |
 | Midland Scientific, Inc. | Agentic AI Developer Intern | LaVista, NE | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Midland+Scientific%2C+Inc.&job=57e38084-8e49-47e9-871e-7fee4a059569&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) |
@@ -263,7 +264,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Product Management Internships
 
-**55 open roles**
+**54 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -301,7 +302,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Umb | Data Product Management Intern | Kansas City, MO | — | 18d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Umb&job=134fa89f-e50c-4208-9bd2-edcfffe5b41e&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) |
 | UX Woman | Entry Level Product Manager Apprenticeship | Remote, U.S. | Apprenticeship | 18d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=UX+Woman&job=87d68579-5c64-440b-aa71-bf7a6012b00d&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ux-woman.breezy.hr/p/a20596efa239-entry-level-product-manager-apprenticeship) |
 | Aireon | Product Management (Sales & Marketing) Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 19d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Aireon&job=745fbc62-978b-46b3-bcaf-ff0b08f42c30&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://careers-aireon.icims.com/jobs/5357/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job) |
-| Businessolver | Product Manager Internship, Accounting Majors  (Remote) | Remote, U.S. | — | 19d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.businessolver.com/careers/openings/?gh_jid=8360510) |
 | Iridium Communications Inc. | Product Management (Sales & Marketing) Internship &ndash; Summer 2027 | McLean, VA | Summer 2027 | 19d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=c6b0f124-65d5-4052-9e2b-b0b8e0ceb89d&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://careers-iridium.icims.com/jobs/5357/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job) |
 | RTX | Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027) | Tewksbury, MA | Summer 2027 | 19d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=RTX&job=f18f81bc-d1cd-4c63-9c00-eebf21b6b7ea&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) |
 | Smartsheet (University) | Product Management Internship - vsActual Team | Bellevue, WA | — | 19d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Smartsheet+%28University%29&job=f0bf2a9d-dab9-4017-976c-c187b1dd96fd&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
