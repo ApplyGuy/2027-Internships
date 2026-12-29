@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-278-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-276-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **278** active U.S. internships posted within the last **30 days**
+- **276** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 29, 2026, 12:50 PM PST**
+- Last refresh: **Dec 29, 2026, 1:00 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,7 +34,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**227 open roles**
+**225 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -44,7 +44,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | Summer 2027 | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Codal&job=55dfd09a-4f99-4a0c-8fe6-da76d2b9b81b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](http://codal.jobs?gh_jid=5520773008) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Cologix&job=867e9d42-1cb5-407c-9635-a28ddb2433c6&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) |
 | Coxhealth | General Intern – IT Software Engineer | Springfield, MO | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Coxhealth&job=5a05f4f5-ff30-4b9c-a052-21d106a072aa&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://coxhealth.wd5.myworkdayjobs.com/coxhealth_external/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
-| Intel | AI Software Engineering Summer Intern | Phoenix, AZ | Summer | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Intel&job=a1d0111f-c9ca-448f-a2e4-8279547d0b78&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) |
 | Midland Scientific, Inc. | Agentic AI Developer Intern | LaVista, NE | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Midland+Scientific%2C+Inc.&job=57e38084-8e49-47e9-871e-7fee4a059569&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) |
 | Trinzic | Software Application Developer Intern for GOES-R Series Satellites | Remote | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Trinzic&job=c3c47a43-a479-4903-95e4-6bcfd1558408&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) |
 | Trinzic | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring Maryland | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Trinzic&job=4e310b24-eee1-4f15-9b6c-6dba1251ee00&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |
@@ -203,7 +202,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Cranecompany | Software Engineer Intern | Saddle Brook, NJ | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Cranecompany&job=99beaa7d-e98c-4b6e-a5d2-74b947de3588&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |
 | Fireflyspace | Internship - Software Engineering - Summer 2027 | Cedar Park, TX | Summer 2027 | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Fireflyspace&job=2c3f725f-4a4c-4a64-affd-76f905c36fce&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) |
 | Heartflow | Software Development Intern (Reporting and Visualization), Summer 2027 | San Francisco, CA | Summer 2027 | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) |
-| Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | United States, Washington, Redmond | — | 22d | [![View original listing](assets/view-listing.svg)](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | Nebo | Full Stack Engineering Intern | Atlanta, GA | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Nebo&job=d9a201f3-9bb3-4d63-9a11-6c488d01b235&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://neboagency.applytojob.com/apply/LjpaOqetOU) |
 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Pinterest&job=2a14fc7b-b235-4e91-a769-9b2fd4409f8d&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | Proofpoint | Software Engineer Intern | Draper, UT | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Proofpoint&job=f1abd64f-ecfc-46e9-832a-34506454fb81&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
