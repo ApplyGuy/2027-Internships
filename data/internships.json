@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:30:03.620Z",
+  "updatedAt": "2026-12-29T01:40:03.449Z",
   "jobs": [
     {
       "id": "6bec6fd9-add5-418b-a351-a22cc165ea79",
@@ -2342,18 +2342,6 @@
       "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Samsung+Semiconductor&job=2f929e04-aefb-4bf2-be67-49d57250d901&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003"
-    },
-    {
-      "id": "38ff9178-422b-4579-862e-90ee76f99760",
-      "company": "Scout AI",
-      "title": "Embedded Software Engineer Intern (Summer 2027)",
-      "category": "Software Engineering",
-      "location": "Sunnyvale, CA",
-      "season": "Summer 2027",
-      "posted": "2026-12-08",
-      "age": "21d",
-      "url": "https://applyguy.ai/jobs?company=Scout+AI&job=38ff9178-422b-4579-862e-90ee76f99760&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"
     },
     {
       "id": "6890eb6f-ea6e-416f-84f6-0d349b652639",
