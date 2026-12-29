@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:30:02.701Z",
+  "updatedAt": "2026-12-29T17:40:02.304Z",
   "jobs": [
     {
       "id": "6bec6fd9-add5-418b-a351-a22cc165ea79",
@@ -12,6 +12,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=6bec6fd9-add5-418b-a351-a22cc165ea79&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420"
+    },
+    {
+      "id": "cbe952cc-cfdb-4efd-a39a-562fcc340413",
+      "company": "Woven by Toyota",
+      "title": "Software Engineer, Embedded (Internship)",
+      "category": "Software Engineering",
+      "location": "Ann Arbor, MI",
+      "season": "Not specified",
+      "posted": "2026-12-29",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Woven+by+Toyota&job=cbe952cc-cfdb-4efd-a39a-562fcc340413&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"
+    },
+    {
+      "id": "9b237a70-2b8b-43f8-a7cd-bd8c3542a021",
+      "company": "Woven by Toyota",
+      "title": "Software Engineer, Tooling (Internship)",
+      "category": "Software Engineering",
+      "location": "Ann Arbor, MI",
+      "season": "Not specified",
+      "posted": "2026-12-29",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Woven+by+Toyota&job=9b237a70-2b8b-43f8-a7cd-bd8c3542a021&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"
     },
     {
       "id": "9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010",
