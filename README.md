@@ -25,7 +25,7 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 - **275** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 29, 2026, 2:20 AM PST**
+- Last refresh: **Dec 29, 2026, 2:30 AM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,7 +34,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**223 open roles**
+**224 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -200,6 +200,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Cranecompany | Software Engineer Intern | Saddle Brook, NJ | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Cranecompany&job=99beaa7d-e98c-4b6e-a5d2-74b947de3588&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |
 | Fireflyspace | Internship - Software Engineering - Summer 2027 | Cedar Park, TX | Summer 2027 | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Fireflyspace&job=2c3f725f-4a4c-4a64-affd-76f905c36fce&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) |
 | Heartflow | Software Development Intern (Reporting and Visualization), Summer 2027 | San Francisco, CA | Summer 2027 | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Heartflow&job=294668ef-891e-4222-b2e7-a7af9fa013c5&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) |
+| Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | United States, Washington, Redmond | — | 22d | [![View original listing](assets/view-listing.svg)](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | Nebo | Full Stack Engineering Intern | Atlanta, GA | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Nebo&job=d9a201f3-9bb3-4d63-9a11-6c488d01b235&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://neboagency.applytojob.com/apply/LjpaOqetOU) |
 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Pinterest&job=2a14fc7b-b235-4e91-a769-9b2fd4409f8d&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | Proofpoint | Software Engineer Intern | Draper, UT | — | 22d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Proofpoint&job=f1abd64f-ecfc-46e9-832a-34506454fb81&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
@@ -264,7 +265,7 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Product Management Internships
 
-**52 open roles**
+**51 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
@@ -281,7 +282,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | Rubrik Job Board | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | Summer 2027 | 11d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=2ce1c0a7-4f18-42f4-a367-5beaf5a8df47&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | Rubrik Job Board | Product Management Strategy Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 11d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=d4a46d76-e8d4-4a25-bfd6-7e91f103f50e&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Rubrik Job Board | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | Summer 2027 | 11d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=f963a731-5c81-41cd-9168-828121aecb21&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) |
-| Santander | 2027 Digital Product Management & Transformation Summer Intern | New York City, NY | Summer | 11d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Santander&job=12a8c071-5165-4fec-aaa4-c1df190513da&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://santander.wd3.myworkdayjobs.com/santandercareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | Gevernova | Product Management Leadership Program - Summer Internship | Schenectady, NY | Summer | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Gevernova&job=7cb434fc-6a5b-4a85-b352-3f043b9d60c3&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) |
 | NVIDIA | Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 | Santa Clara, CA | Summer 2027 | 13d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=NVIDIA&job=649d4cfc-21cf-43c3-a804-8a349c8ca4d9&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
 | Motorolasolutions | Public Safety Product Operations Intern - Summer 2027 Internship | Chicago, IL | Summer 2027 | 14d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Motorolasolutions&job=fe4a0379-f08e-441c-8237-fabe71d7dcc5&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225) |
