@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-276-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-277-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **276** active U.S. internships posted within the last **30 days**
+- **277** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 28, 2026, 7:40 PM PST**
+- Last refresh: **Dec 28, 2026, 7:50 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,11 +34,12 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**223 open roles**
+**224 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
 | Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | Summer 2027 | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Codal&job=55dfd09a-4f99-4a0c-8fe6-da76d2b9b81b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](http://codal.jobs?gh_jid=5520773008) |
+| Cologix | Data Center AI and Software Development Intern | Columbus, OH | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Cologix&job=867e9d42-1cb5-407c-9635-a28ddb2433c6&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) |
 | Coxhealth | General Intern – IT Software Engineer | Springfield, MO | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Coxhealth&job=5a05f4f5-ff30-4b9c-a052-21d106a072aa&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://coxhealth.wd5.myworkdayjobs.com/coxhealth_external/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
 | Intel | AI Software Engineering Summer Intern | Phoenix, AZ | Summer | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Intel&job=a1d0111f-c9ca-448f-a2e4-8279547d0b78&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) |
 | Midland Scientific, Inc. | Agentic AI Developer Intern | LaVista, NE | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Midland+Scientific%2C+Inc.&job=57e38084-8e49-47e9-871e-7fee4a059569&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) |
