@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:10:04.020Z",
+  "updatedAt": "2026-12-29T22:20:04.942Z",
   "jobs": [
     {
       "id": "5126eb47-e46a-4741-8681-134e9e4d30a2",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Copart&job=5126eb47-e46a-4741-8681-134e9e4d30a2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572"
+    },
+    {
+      "id": "3fbe0aec-0783-477a-a5e8-511fbf4e49e4",
+      "company": "gianteagle",
+      "title": "Front End Lead Trainee",
+      "category": "Software Engineering",
+      "location": "Front End Lead Trainee",
+      "season": "Not specified",
+      "posted": "2026-12-29",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=gianteagle&job=3fbe0aec-0783-477a-a5e8-511fbf4e49e4&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/5878---Howe-Ave---Supermarket/Front-End-Lead-Trainee_397061-1"
     },
     {
       "id": "6bec6fd9-add5-418b-a351-a22cc165ea79",
@@ -228,18 +240,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=GDIT&job=103d3b2d-6e51-460c-b339-19668200e90d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406"
-    },
-    {
-      "id": "b2417505-3107-4afc-90bf-2f772c55cac2",
-      "company": "gianteagle",
-      "title": "Front End Lead Trainee",
-      "category": "Software Engineering",
-      "location": "Front End Lead Trainee",
-      "season": "Not specified",
-      "posted": "2026-12-23",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=gianteagle&job=b2417505-3107-4afc-90bf-2f772c55cac2&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/1841---W-Patrick-St---Supermarket/Front-End-Lead-Trainee_399251"
     },
     {
       "id": "093fc81e-e764-4aff-a63e-ccf67258a247",
