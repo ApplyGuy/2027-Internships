@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:30:04.581Z",
+  "updatedAt": "2026-12-29T23:40:04.966Z",
   "jobs": [
     {
       "id": "5126eb47-e46a-4741-8681-134e9e4d30a2",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Rodriguez+Services&job=cf18d0d3-0a0c-4e88-8629-29271b6c4c42&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://rodriguezservicesllc.applytojob.com/apply/dHvXnc3QbA"
+    },
+    {
+      "id": "f1a5efb8-285a-4d22-87c5-0d8f664f12ff",
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Product Management, Enterprise Security",
+      "category": "Product",
+      "location": "California San Francisco",
+      "season": "Summer 2027",
+      "posted": "2026-12-29",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Salesforce&job=f1a5efb8-285a-4d22-87c5-0d8f664f12ff&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2"
     },
     {
       "id": "cbe952cc-cfdb-4efd-a39a-562fcc340413",
