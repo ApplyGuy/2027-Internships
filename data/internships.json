@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-30T22:20:07.456Z",
+  "updatedAt": "2026-12-30T22:30:03.427Z",
   "jobs": [
+    {
+      "id": "89ea090a-c7ed-4015-9c81-a0f270a00146",
+      "company": "gianteagle",
+      "title": "Front End Lead Trainee",
+      "category": "Software Engineering",
+      "location": "Front End Lead Trainee",
+      "season": "Not specified",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=gianteagle&job=89ea090a-c7ed-4015-9c81-a0f270a00146&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/0042---Seven-Fields---Supermarket/Front-End-Lead-Trainee_399413"
+    },
+    {
+      "id": "4f2b2a18-ac1e-43f8-a84c-17d7bbf0b5cc",
+      "company": "Haemonetics",
+      "title": "Internship - R&D Software Development (Hybrid, Boston)",
+      "category": "Software Engineering",
+      "location": "Boston, MA",
+      "season": "Not specified",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Haemonetics&job=4f2b2a18-ac1e-43f8-a84c-17d7bbf0b5cc&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://haemonetics.wd5.myworkdayjobs.com/hae/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359"
+    },
     {
       "id": "4a49b479-fb1f-403e-b8a9-33caeab09c95",
       "company": "Haemonetics",
@@ -96,18 +120,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Copart&job=5126eb47-e46a-4741-8681-134e9e4d30a2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572"
-    },
-    {
-      "id": "3fbe0aec-0783-477a-a5e8-511fbf4e49e4",
-      "company": "gianteagle",
-      "title": "Front End Lead Trainee",
-      "category": "Software Engineering",
-      "location": "Front End Lead Trainee",
-      "season": "Not specified",
-      "posted": "2026-12-29",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=gianteagle&job=3fbe0aec-0783-477a-a5e8-511fbf4e49e4&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/5878---Howe-Ave---Supermarket/Front-End-Lead-Trainee_397061-1"
     },
     {
       "id": "e6e1a5a5-55b0-4ebc-bcba-28d94e8edeca",
