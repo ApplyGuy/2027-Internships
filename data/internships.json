@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:30:05.909Z",
+  "updatedAt": "2026-12-30T21:40:03.606Z",
   "jobs": [
     {
       "id": "4a49b479-fb1f-403e-b8a9-33caeab09c95",
@@ -2548,6 +2548,19 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "23d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
+    },
+    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3266,18 +3279,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Signetjewelers&job=23b95c13-ae53-4c8e-a868-212073eeb4fa&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731"
-    },
-    {
-      "id": "83733e59-a4e4-4436-ab13-f4305d3f16ee",
-      "company": "Zoox",
-      "title": "PhD Data Scientist Intern [Summer 2027]",
-      "category": "Software Engineering",
-      "location": "Foster City, CA",
-      "season": "Summer 2027",
-      "posted": "2026-11-30",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Zoox&job=83733e59-a4e4-4436-ab13-f4305d3f16ee&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d"
     }
   ]
 }
