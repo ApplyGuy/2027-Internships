@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:00:04.163Z",
+  "updatedAt": "2026-12-30T01:10:04.172Z",
   "jobs": [
     {
       "id": "888102ba-c197-4cce-8790-ecefbccb54a0",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=d2306e78-87da-4678-adf5-60495977149a&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048"
+    },
+    {
+      "id": "49b0b1da-1f05-48d8-8149-3c477d0bff39",
+      "company": "Walmart",
+      "title": "Front End Coach/Ops Mgr Trainee",
+      "category": "Software Engineering",
+      "location": "Tempe, AZ",
+      "season": "Not specified",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Walmart&job=49b0b1da-1f05-48d8-8149-3c477d0bff39&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AZ-TEMPE-05768-WM-SUPERCENTER/Front-End-Coach-Ops-Mgr-Trainee_R-2748823"
     },
     {
       "id": "5126eb47-e46a-4741-8681-134e9e4d30a2",
