@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-273-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-276-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **273** active U.S. internships posted within the last **30 days**
+- **276** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 29, 2026, 4:50 PM PST**
+- Last refresh: **Dec 29, 2026, 5:00 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,10 +34,14 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**221 open roles**
+**224 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
+| Loop | 2027 Summer Intern \| AI Software Engineer (NY) | New York City, NY | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Loop&job=888102ba-c197-4cce-8790-ecefbccb54a0&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe) |
+| Loop | 2027 Summer Intern \| AI Software Engineer (Chicago) | Chicago, IL | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Loop&job=1b80ebb5-4a21-4d68-bd16-b133cf73e93a&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) |
+| Loop | 2027 Summer Intern \| AI Software Engineer (SF) | San Francisco, CA | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Loop&job=0034d776-21f8-457a-bedd-c4211057db10&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706) |
+| NVIDIA | Developer Relations Manager Intern, CSP Team – Summer 2027 | Santa Clara, CA | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=NVIDIA&job=d2306e78-87da-4678-adf5-60495977149a&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048) |
 | Copart | Software Engineering Intern | Dallas, TX | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Copart&job=5126eb47-e46a-4741-8681-134e9e4d30a2&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
 | gianteagle | Front End Lead Trainee | Front End Lead Trainee | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=gianteagle&job=3fbe0aec-0783-477a-a5e8-511fbf4e49e4&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/5878---Howe-Ave---Supermarket/Front-End-Lead-Trainee_397061-1) |
 | Rodriguez Services | 2027 Full-Stack Software Engineer Internship - 2026111440 | Remote, U.S. | 2027 | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Rodriguez+Services&job=cf18d0d3-0a0c-4e88-8629-29271b6c4c42&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://rodriguezservicesllc.applytojob.com/apply/dHvXnc3QbA) |
@@ -123,7 +127,6 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 | NVIDIA | Developer Relations Intern, Physical AI - Summer 2027 | Santa Clara, CA | Summer 2027 | 15d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=NVIDIA&job=c5d1a5c8-2cd0-4070-b18d-d1799ff6dc09&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603) |
 | RAVE Aerospace LLC | Intern - Manufacturing Software Engineering | Brea, CA | — | 15d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=RAVE+Aerospace+LLC&job=3dfc37e4-d0cd-4bcf-97d1-459f2a7384d1&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.workable.com/view/uTQmixwRY8ELyRQn1gCy8w/intern---manufacturing-software-engineering-in-brea-at-rave-aerospace-llc) |
 | Raveaerospace | Intern - Manufacturing Software Engineering | Brea, CA | — | 15d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Raveaerospace&job=1e7f1551-1bff-4b4c-a6c0-68aff4d2e7d7&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://apply.workable.com/raveaerospace/j/D583C1C288/) |
-| Shield | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, WA | 2027 | 15d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Shield&job=4139ac33-b0d8-438e-b63b-577816227736&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) |
 | Ag | Long-term Internship - Engineering Applications Developer | Wichita, KS | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Ag&job=a583f9c9-1056-418b-b6ad-89ddc783115e&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ag.wd3.myworkdayjobs.com/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
 | Freddiemac | Software Engineering and Data Intern - Summer 2027 | McLean, VA | Summer 2027 | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Freddiemac&job=30bdacaf-115f-4066-9442-5acec5557dd4&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://freddiemac.wd5.myworkdayjobs.com/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | Keyfactor, Inc. Campus Recruiting | Software Development Intern, Analytics & AI | Remote, U.S. | — | 16d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Keyfactor%2C+Inc.+Campus+Recruiting&job=e6cfab7e-5c64-489e-9bcd-c61ab3faf21b&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) |
