@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:40:03.606Z",
+  "updatedAt": "2026-12-30T17:50:05.142Z",
   "jobs": [
     {
       "id": "4a49b479-fb1f-403e-b8a9-33caeab09c95",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Loop&job=0034d776-21f8-457a-bedd-c4211057db10&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706"
+    },
+    {
+      "id": "ffcdd07e-5ada-41db-a1e0-34b375acb349",
+      "company": "Moog",
+      "title": "Intern, Software Engineering",
+      "category": "Software Engineering",
+      "location": "Torrance, CA",
+      "season": "Not specified",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Moog&job=ffcdd07e-5ada-41db-a1e0-34b375acb349&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102"
     },
     {
       "id": "61973f61-17a5-4f76-9df5-aea58f4d2ff5",
@@ -2558,19 +2570,6 @@
       "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "23d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
