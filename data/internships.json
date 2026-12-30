@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-30T00:50:06.085Z",
+  "updatedAt": "2026-12-30T01:00:04.163Z",
   "jobs": [
+    {
+      "id": "888102ba-c197-4cce-8790-ecefbccb54a0",
+      "company": "Loop",
+      "title": "2027 Summer Intern | AI Software Engineer (NY)",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "season": "Summer 2027",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Loop&job=888102ba-c197-4cce-8790-ecefbccb54a0&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"
+    },
+    {
+      "id": "1b80ebb5-4a21-4d68-bd16-b133cf73e93a",
+      "company": "Loop",
+      "title": "2027 Summer Intern | AI Software Engineer (Chicago)",
+      "category": "Software Engineering",
+      "location": "Chicago, IL",
+      "season": "Summer 2027",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Loop&job=1b80ebb5-4a21-4d68-bd16-b133cf73e93a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"
+    },
+    {
+      "id": "0034d776-21f8-457a-bedd-c4211057db10",
+      "company": "Loop",
+      "title": "2027 Summer Intern | AI Software Engineer (SF)",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Loop&job=0034d776-21f8-457a-bedd-c4211057db10&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706"
+    },
+    {
+      "id": "d2306e78-87da-4678-adf5-60495977149a",
+      "company": "NVIDIA",
+      "title": "Developer Relations Manager Intern, CSP Team – Summer 2027",
+      "category": "Software Engineering",
+      "location": "Santa Clara, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=d2306e78-87da-4678-adf5-60495977149a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048"
+    },
     {
       "id": "5126eb47-e46a-4741-8681-134e9e4d30a2",
       "company": "Copart",
@@ -1261,18 +1309,6 @@
       "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859"
-    },
-    {
-      "id": "4139ac33-b0d8-438e-b63b-577816227736",
-      "company": "Shield",
-      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
-      "category": "Software Engineering",
-      "location": "Seattle, WA",
-      "season": "2027",
-      "posted": "2026-12-15",
-      "age": "15d",
-      "url": "https://applyguy.ai/jobs?company=Shield&job=4139ac33-b0d8-438e-b63b-577816227736&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"
     },
     {
       "id": "5dc215d5-ead8-4311-9fb4-4dc935765a39",
