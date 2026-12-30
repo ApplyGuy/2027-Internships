@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:30:03.508Z",
+  "updatedAt": "2026-12-30T15:40:03.202Z",
   "jobs": [
     {
       "id": "888102ba-c197-4cce-8790-ecefbccb54a0",
@@ -2103,18 +2103,6 @@
       "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311"
     },
     {
-      "id": "582fea1e-2288-42bc-899c-adb95900572c",
-      "company": "Bah",
-      "title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
-      "category": "Software Engineering",
-      "location": "McLean, VA",
-      "season": "Summer 2027",
-      "posted": "2026-12-09",
-      "age": "21d",
-      "url": "https://applyguy.ai/jobs?company=Bah&job=582fea1e-2288-42bc-899c-adb95900572c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033"
-    },
-    {
       "id": "df560867-4394-4a10-b1ee-5e6663d4d74c",
       "company": "Cowboy Space Corp.",
       "title": "Intern, Software Engineering, 2027",
@@ -2558,6 +2546,19 @@
       "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
+    },
+    {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "23d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
