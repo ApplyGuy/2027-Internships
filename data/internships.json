@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:20:03.936Z",
+  "updatedAt": "2026-12-30T18:30:05.419Z",
   "jobs": [
     {
       "id": "4a49b479-fb1f-403e-b8a9-33caeab09c95",
@@ -60,6 +60,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Moog&job=ffcdd07e-5ada-41db-a1e0-34b375acb349&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102"
+    },
+    {
+      "id": "7352cd13-2893-49dc-85f4-2521645cd62c",
+      "company": "Muon Space",
+      "title": "Product Management Intern-Information Systems (Summer 2027)",
+      "category": "Product",
+      "location": "San Jose, CA",
+      "season": "Summer 2027",
+      "posted": "2026-12-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Muon+Space&job=7352cd13-2893-49dc-85f4-2521645cd62c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007"
     },
     {
       "id": "61973f61-17a5-4f76-9df5-aea58f4d2ff5",
