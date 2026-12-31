@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:50:03.410Z",
+  "updatedAt": "2026-12-31T09:00:05.768Z",
   "jobs": [
     {
       "id": "4e40724e-a304-4bd3-9887-15f2e22a5b44",
@@ -554,30 +554,6 @@
       "listingUrl": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712"
     },
     {
-      "id": "8f6d51f3-ce60-4668-b75c-da33a69d0816",
-      "company": "Baxter",
-      "title": "Intern - Embedded Software - R&D",
-      "category": "Software Engineering",
-      "location": "Raleigh, NC",
-      "season": "Not specified",
-      "posted": "2026-12-21",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=Baxter&job=8f6d51f3-ce60-4668-b75c-da33a69d0816&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1"
-    },
-    {
-      "id": "734ab065-4e2d-4370-a9fd-af17e4bbda11",
-      "company": "Baxter",
-      "title": "Intern - R&D - Embedded Software",
-      "category": "Software Engineering",
-      "location": "Round Lake, IL",
-      "season": "Not specified",
-      "posted": "2026-12-21",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=Baxter&job=734ab065-4e2d-4370-a9fd-af17e4bbda11&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1"
-    },
-    {
       "id": "d8021068-c9a8-4365-afed-ccfa67a4ab20",
       "company": "Centerfield",
       "title": "Software Engineer Intern (6-Month)",
@@ -588,18 +564,6 @@
       "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Centerfield&job=d8021068-c9a8-4365-afed-ccfa67a4ab20&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb"
-    },
-    {
-      "id": "10dc265d-207e-418e-b0a2-5fb3f5f83e7d",
-      "company": "Cisco",
-      "title": "Site Reliability Engineer I (Intern) - United States",
-      "category": "Software Engineering",
-      "location": "Rtp, NC",
-      "season": "Not specified",
-      "posted": "2026-12-21",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=Cisco&job=10dc265d-207e-418e-b0a2-5fb3f5f83e7d&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867"
     },
     {
       "id": "feeddd8c-29b0-4834-9f06-3aec92c4a947",
@@ -1525,18 +1489,6 @@
       "age": "19d",
       "url": "https://applyguy.ai/jobs?company=Alliance+Laundry+Systems&job=225a7629-a565-4ad3-b64d-a9ffd5813eef&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://uscareeropenings-alliancelaundry.icims.com/jobs/13348/embedded-firmware-co-op/job"
-    },
-    {
-      "id": "40ffd01b-62ee-4b57-9b9c-0aaaf3918f79",
-      "company": "Asml",
-      "title": "Internship-EUV Software Engineer",
-      "category": "Software Engineering",
-      "location": "San Diego, CA",
-      "season": "Not specified",
-      "posted": "2026-12-12",
-      "age": "19d",
-      "url": "https://applyguy.ai/jobs?company=Asml&job=40ffd01b-62ee-4b57-9b9c-0aaaf3918f79&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439"
     },
     {
       "id": "75ed7d9f-7a7e-49a9-9672-2b7be1aba593",
@@ -2596,19 +2548,6 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "24d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
-    },
-    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3137,18 +3076,6 @@
       "listingUrl": "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252"
     },
     {
-      "id": "ac611450-3088-41a1-ab36-d77eac1c286c",
-      "company": "Asml",
-      "title": "Internship-Firmware Engineer",
-      "category": "Software Engineering",
-      "location": "San Jose, CA",
-      "season": "Not specified",
-      "posted": "2026-12-01",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Asml&job=ac611450-3088-41a1-ab36-d77eac1c286c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390"
-    },
-    {
       "id": "962a6f06-8ad2-4de7-992e-2b0b7b5876fb",
       "company": "Blueorigin",
       "title": "Summer 2027 TeraWave Product Management Internship - MBA",
@@ -3219,18 +3146,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Simonsfoundation&job=4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
-    },
-    {
-      "id": "67c74d90-7b03-4806-91d0-a0b47f96aa51",
-      "company": "Statestreet",
-      "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
-      "category": "Software Engineering",
-      "location": "Quincy, MA",
-      "season": "2027",
-      "posted": "2026-12-01",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Statestreet&job=67c74d90-7b03-4806-91d0-a0b47f96aa51&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732"
     },
     {
       "id": "b52a4522-8274-4eac-bd48-69f4d632f979",
