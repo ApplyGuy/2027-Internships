@@ -1,6 +1,6 @@
 # 2027 SWE Internships & Product Management Internships
 
-[![Active internships](https://img.shields.io/badge/active%20internships-258-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
+[![Active internships](https://img.shields.io/badge/active%20internships-259-C26300?style=flat-square)](data/internships.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/internships?utm_source=github&utm_medium=repository&utm_campaign=internships)
 
 A continuously verified list of **Summer 2027 software engineering (SWE) internships**, **product management internships**, and current 2026/2027 co-ops in the United States. Use the **Season** column to distinguish recruiting cycles. Listings are sourced directly from company career pages by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=internships).
 
@@ -22,10 +22,10 @@ A continuously verified list of **Summer 2027 software engineering (SWE) interns
 
 🎓 **Graduating soon?** Browse [2027 New Grad Software Engineering Jobs →](https://github.com/ApplyGuy/2027-New-Grad-Jobs)
 
-- **258** active U.S. internships posted within the last **30 days**
+- **259** active U.S. internships posted within the last **30 days**
 - Every listing is still open and reverified every 10 minutes
 - Closed and expired internships are removed automatically
-- Last refresh: **Dec 31, 2026, 2:00 PM PST**
+- Last refresh: **Dec 31, 2026, 2:10 PM PST**
 - Machine-readable feed: [data/internships.json](data/internships.json)
 
 Orange **Apply Guy** actions support one-click apply. Blue **View** actions open the employer's career site directly.
@@ -34,12 +34,13 @@ Orange **Apply Guy** actions support one-click apply. Blue **View** actions open
 
 ## Software Engineering Internships
 
-**208 open roles**
+**209 open roles**
 
 | Company | Role | Location | Season | Posted | Actions |
 |---|---|---|---|---:|---|
 | gianteagle | Front End Lead Trainee | Front End Lead Trainee | — | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=gianteagle&job=7f083c4d-7033-48d2-8f38-e775d4387d05&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/6504---Sawmill---Market-District/Front-End-Lead-Trainee_399478) |
 | Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, CA | Summer 2027 | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Nuro&job=4e40724e-a304-4bd3-9887-15f2e22a5b44&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://nuro.ai/careersitem?gh_jid=8470421) |
+| Ttmtech | Front End Engineering Apprentice - 1st Shift | Santa Ana, CA | Apprenticeship | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Ttmtech&job=0b427c27-e314-4339-b823-f9038ce732dd&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019) |
 | Haemonetics | Internship - R&D Software Development (Hybrid, Boston) | Boston, MA | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Haemonetics&job=4f2b2a18-ac1e-43f8-a84c-17d7bbf0b5cc&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://haemonetics.wd5.myworkdayjobs.com/hae/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) |
 | Haemonetics | Internship - DevOps (Hybrid, Boston) | Boston, MA | — | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Haemonetics&job=4a49b479-fb1f-403e-b8a9-33caeab09c95&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://haemonetics.wd5.myworkdayjobs.com/hae/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353) |
 | Loop | 2027 Summer Intern \| AI Software Engineer (NY) | New York City, NY | Summer 2027 | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Loop&job=888102ba-c197-4cce-8790-ecefbccb54a0&utm_source=github&utm_medium=listing&utm_campaign=internships) [![View original listing](assets/view-listing.svg)](https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe) |
