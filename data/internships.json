@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-31T16:20:05.125Z",
+  "updatedAt": "2026-12-31T16:30:03.553Z",
   "jobs": [
+    {
+      "id": "7f083c4d-7033-48d2-8f38-e775d4387d05",
+      "company": "gianteagle",
+      "title": "Front End Lead Trainee",
+      "category": "Software Engineering",
+      "location": "Front End Lead Trainee",
+      "season": "Not specified",
+      "posted": "2026-12-31",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=gianteagle&job=7f083c4d-7033-48d2-8f38-e775d4387d05&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/6504---Sawmill---Market-District/Front-End-Lead-Trainee_399478"
+    },
     {
       "id": "4e40724e-a304-4bd3-9887-15f2e22a5b44",
       "company": "Nuro",
@@ -12,18 +24,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Nuro&job=4e40724e-a304-4bd3-9887-15f2e22a5b44&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nuro.ai/careersitem?gh_jid=8470421"
-    },
-    {
-      "id": "89ea090a-c7ed-4015-9c81-a0f270a00146",
-      "company": "gianteagle",
-      "title": "Front End Lead Trainee",
-      "category": "Software Engineering",
-      "location": "Front End Lead Trainee",
-      "season": "Not specified",
-      "posted": "2026-12-30",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=gianteagle&job=89ea090a-c7ed-4015-9c81-a0f270a00146&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://gianteagle.wd503.myworkdayjobs.com/geexternalcareers/job/0042---Seven-Fields---Supermarket/Front-End-Lead-Trainee_399413"
     },
     {
       "id": "4f2b2a18-ac1e-43f8-a84c-17d7bbf0b5cc",
@@ -2546,19 +2546,6 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "24d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
