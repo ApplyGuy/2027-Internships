@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:00:04.789Z",
+  "updatedAt": "2026-12-31T03:10:03.817Z",
   "jobs": [
     {
       "id": "4e40724e-a304-4bd3-9887-15f2e22a5b44",
@@ -2596,6 +2596,19 @@
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
     },
     {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "24d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
+    },
+    {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
       "company": "Nebo",
       "title": "Full Stack Engineering Intern",
@@ -3002,18 +3015,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Arkbluecross&job=4c095307-b6db-429b-92d6-a2f3f17677b8&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889"
-    },
-    {
-      "id": "1ee66ced-07ff-414a-bfca-c5aa08b2d1e2",
-      "company": "Firstpremier",
-      "title": "PREMIER Software Development Internship",
-      "category": "Software Engineering",
-      "location": "Sioux Falls, SD",
-      "season": "Not specified",
-      "posted": "2026-12-02",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Firstpremier&job=1ee66ced-07ff-414a-bfca-c5aa08b2d1e2&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1"
     },
     {
       "id": "48042fdb-b7b6-4f11-879e-d593af51ec72",
