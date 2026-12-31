@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:00:05.937Z",
+  "updatedAt": "2026-12-31T22:10:04.536Z",
   "jobs": [
     {
       "id": "7f083c4d-7033-48d2-8f38-e775d4387d05",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Nuro&job=4e40724e-a304-4bd3-9887-15f2e22a5b44&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nuro.ai/careersitem?gh_jid=8470421"
+    },
+    {
+      "id": "0b427c27-e314-4339-b823-f9038ce732dd",
+      "company": "Ttmtech",
+      "title": "Front End Engineering Apprentice - 1st Shift",
+      "category": "Software Engineering",
+      "location": "Santa Ana, CA",
+      "season": "Apprenticeship",
+      "posted": "2026-12-31",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Ttmtech&job=0b427c27-e314-4339-b823-f9038ce732dd&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019"
     },
     {
       "id": "4f2b2a18-ac1e-43f8-a84c-17d7bbf0b5cc",
