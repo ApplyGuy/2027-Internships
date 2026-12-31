@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:10:04.868Z",
+  "updatedAt": "2026-12-31T16:20:05.125Z",
   "jobs": [
     {
       "id": "4e40724e-a304-4bd3-9887-15f2e22a5b44",
@@ -3147,18 +3147,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Simonsfoundation&job=4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
-    },
-    {
-      "id": "b52a4522-8274-4eac-bd48-69f4d632f979",
-      "company": "West Bend",
-      "title": "Summer 2027 Intern - IT Software Engineer",
-      "category": "Software Engineering",
-      "location": "West Bend, WI",
-      "season": "Summer 2027",
-      "posted": "2026-12-01",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=West+Bend&job=b52a4522-8274-4eac-bd48-69f4d632f979&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://careers-thesilverlining.icims.com/jobs/3752/summer-2027-intern---it-software-engineer/job"
     }
   ]
 }
