@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:20:04.504Z",
+  "updatedAt": "2026-12-31T00:30:04.825Z",
   "jobs": [
     {
       "id": "89ea090a-c7ed-4015-9c81-a0f270a00146",
@@ -108,6 +108,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=61973f61-17a5-4f76-9df5-aea58f4d2ff5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048"
+    },
+    {
+      "id": "3ef75232-05c9-4bb4-ac18-f08c5a9f95e3",
+      "company": "Skydio",
+      "title": "Embedded Software Engineer Intern - Fall 2027",
+      "category": "Software Engineering",
+      "location": "San Mateo, CA",
+      "season": "Fall 2027",
+      "posted": "2026-12-30",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Skydio&job=3ef75232-05c9-4bb4-ac18-f08c5a9f95e3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260"
     },
     {
       "id": "aa76aeff-3110-421d-9c68-31f97566dd01",
@@ -2570,19 +2582,6 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
-    },
-    {
-      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "category": "Software Engineering",
-      "location": "United States, Washington, Redmond",
-      "season": "Not specified",
-      "posted": "2026-12-07",
-      "age": "24d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
