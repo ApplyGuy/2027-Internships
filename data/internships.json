@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:00:04.090Z",
+  "updatedAt": "2027-01-01T06:10:06.640Z",
   "jobs": [
     {
       "id": "7f083c4d-7033-48d2-8f38-e775d4387d05",
@@ -444,18 +444,6 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Overview+Energy&job=093fc81e-e764-4aff-a63e-ccf67258a247&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849"
-    },
-    {
-      "id": "3c7a74f1-21e1-468b-bd7e-7ecbea597623",
-      "company": "Spscommerce",
-      "title": "Software Engineer Intern",
-      "category": "Software Engineering",
-      "location": "Minneapolis, MN",
-      "season": "Not specified",
-      "posted": "2026-12-23",
-      "age": "9d",
-      "url": "https://applyguy.ai/jobs?company=Spscommerce&job=3c7a74f1-21e1-468b-bd7e-7ecbea597623&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "listingUrl": "https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"
     },
     {
       "id": "8b84fc03-b753-4022-83cf-f2054c190e4f",
