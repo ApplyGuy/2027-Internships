@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:40:02.738Z",
+  "updatedAt": "2027-01-01T01:50:03.818Z",
   "jobs": [
     {
       "id": "7f083c4d-7033-48d2-8f38-e775d4387d05",
@@ -24,6 +24,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Nuro&job=4e40724e-a304-4bd3-9887-15f2e22a5b44&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://nuro.ai/careersitem?gh_jid=8470421"
+    },
+    {
+      "id": "298ff0db-9d16-4bec-9619-bff937ee263e",
+      "company": "Setpoint Medical Corporation",
+      "title": "Quality, Software Validation Internship/Co-Op",
+      "category": "Software Engineering",
+      "location": "Valencia, CA",
+      "season": "Co-op",
+      "posted": "2026-12-31",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Setpoint+Medical+Corporation&job=298ff0db-9d16-4bec-9619-bff937ee263e&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207"
     },
     {
       "id": "0b427c27-e314-4339-b823-f9038ce732dd",
@@ -2558,6 +2570,19 @@
       "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "listingUrl": "https://careers-iridium.icims.com/jobs/5358/product-management-internship-%e2%80%93-summer-2027%e2%80%af/job"
+    },
+    {
+      "id": "custom:microsoft:3b2bd8cb2e36ab2fdb70",
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "category": "Software Engineering",
+      "location": "United States, Washington, Redmond",
+      "season": "Not specified",
+      "posted": "2026-12-07",
+      "age": "25d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "applySupported": false
     },
     {
       "id": "d9a201f3-9bb3-4d63-9a11-6c488d01b235",
